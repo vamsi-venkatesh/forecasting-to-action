@@ -1,0 +1,98 @@
+{
+ "name": "rq3_windows_m5",
+ "kind": "rq3_windows",
+ "_caveat": "STATED SIMULATION INPUTS, NOT DATA: M5 has no stock, costs, lead times, pack sizes, budgets or storage; every such value below is an assumption. M5 sales are censored by stockouts and are used as demand only with that caveat. Savings are simulated savings. Development period only. P3b: the P3a matrix in 4 non-overlapping development windows (the last = the P3a dates), one item set drawn for the earliest window.",
+ "dataset": {
+  "id": "m5",
+  "subset": {
+   "n_items": 100,
+   "seed": 20261112
+  }
+ },
+ "frequency": "daily",
+ "horizons": [
+  20
+ ],
+ "origins": {
+  "count": 12,
+  "spacing": 7
+ },
+ "gap": 0,
+ "models": [
+  "snaive7",
+  "ets_ana7",
+  "lgbm_tuned"
+ ],
+ "seed": 20261112,
+ "hierarchy": false,
+ "params": {
+  "n_series": 300,
+  "train_days": 730,
+  "pool": 56,
+  "data_lag_periods": 1,
+  "n_jobs": 4,
+  "review_period": 7,
+  "holding_cost": 1.0,
+  "order_cost": 5.0,
+  "safety_k": 1.0,
+  "pack_size": 1,
+  "min_order": 0,
+  "backlog": false,
+  "target_service": 0.9,
+  "base": {
+   "shortage_to_holding": 10,
+   "lead_time": 7
+  },
+  "sensitivity": {
+   "shortage_to_holding": [
+    2,
+    5,
+    10,
+    20
+   ],
+   "lead_times": [
+    3,
+    7,
+    14
+   ]
+  },
+  "dm_lags": 2,
+  "n_boot": 2000,
+  "lgbm_grid": {
+   "lag_sets": {
+    "product": [
+     1,
+     2,
+     3,
+     7,
+     14
+    ],
+    "weekly": [
+     1,
+     7,
+     14,
+     21,
+     28
+    ]
+   },
+   "transforms": [
+    "none",
+    "log1p"
+   ],
+   "param_sets": {
+    "product": {},
+    "shallow": {
+     "num_leaves": 7,
+     "n_estimators": 400,
+     "learning_rate": 0.03
+    }
+   },
+   "inner_windows": 3,
+   "inner_step": 7
+  },
+  "windows": {
+   "count": 4,
+   "spacing_days": 105
+  }
+ }
+}

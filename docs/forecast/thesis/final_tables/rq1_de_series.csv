@@ -1,0 +1,5 @@
+horizon,a,b,series,origins,mean_d,median_d,series_a_lower,series_b_lower,wilcoxon_p,wilcoxon_p_bh,exploratory_reading
+1,lgbm:realtime,lgbm:history,24,1,0.100978,0.101924,9,15,0.187501,0.263171,not distinguishable
+3,lgbm:realtime,lgbm:history,24,1,-0.0938728,-0.215214,15,9,0.330505,0.330505,not distinguishable
+6,lgbm:realtime,lgbm:history,24,1,-0.151292,-0.123061,15,9,0.0526408,0.210563,not distinguishable
+12,lgbm:realtime,lgbm:history,24,1,0.155182,0.154912,10,14,0.197378,0.263171,not distinguishable

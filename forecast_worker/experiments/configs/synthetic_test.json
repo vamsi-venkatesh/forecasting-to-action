@@ -1,0 +1,10 @@
+{
+ "name": "synthetic-test",
+ "dataset": {"id": "synthetic_monthly", "subset": {"seed": 7}},
+ "frequency": "monthly",
+ "horizons": [1, 3, 6],
+ "origins": {"count": 3, "spacing": 2},
+ "gap": 0,
+ "models": ["naive", "seasonal_naive", "ets"],
+ "seed": 1
+}

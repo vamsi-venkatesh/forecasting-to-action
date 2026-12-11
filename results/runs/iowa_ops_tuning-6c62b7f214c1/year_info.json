@@ -1,0 +1,13 @@
+{
+ "T": 52,
+ "dollar_share_of_year": 0.8083049009617503,
+ "dropped_no_pack": 0,
+ "dropped_no_price": 0,
+ "eligible": 1714,
+ "end": 669,
+ "end_week": "2024-10-28",
+ "items_simulated": 1714,
+ "start": 618,
+ "start_week": "2023-11-06",
+ "year": "tuning"
+}

@@ -1,0 +1,11 @@
+{
+ "name": "smoke-m4-monthly",
+ "dataset": {"id": "m4_monthly", "subset": {"n_series": 1000, "seed": 20261112}},
+ "frequency": "monthly",
+ "horizons": [1, 3, 6, 12],
+ "origins": {"count": 3, "spacing": 6},
+ "gap": 0,
+ "models": ["naive", "seasonal_naive", "ets"],
+ "metrics": ["mae", "mase", "rmsse", "scaled_bias", "skill_mase_vs_snaive", "coverage_80"],
+ "seed": 20261112
+}

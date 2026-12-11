@@ -1,0 +1,119 @@
+{
+ "config_sha256": "a9bfdebfbe4a172fbe2c09c2e4eba78e5d00c1593934aba8108ac9c2daa6eb2b",
+ "config_source": "<REPO>/forecast_worker/experiments/configs/rq1_text_us.json",
+ "dataset": {
+  "id": "us_retail_alfred",
+  "levels": [
+   "series"
+  ],
+  "licence": "FRED/ALFRED: source-specific rights (Census Bureau data are US public domain); St. Louis Fed API terms of use https://fred.stlouisfed.org/docs/api/terms_of_use.html",
+  "note": "13 NSA advance retail series 1992-01..2026-09 (vintages retrieved 2026-11-13; components have vintages only from 2013-05-13, RSAFSNA from 2001-06-13). RESERVED = last 12 reference months 2025-10..2026-09.",
+  "series_nodes": 13,
+  "source_url": "https://api.stlouisfed.org/fred/series/observations (ALFRED vintages, output_type=1)",
+  "subset": {}
+ },
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "rq1_text_us",
+ "gap": {
+  "measured_gap": 2,
+  "measured_lag_days": 46.0
+ },
+ "git": {
+  "commit": "11e347f8d6378779b50239fd66da558532ae460f",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/de_auftragseingang.tone.json": "906d00145422366d3a2350db81d6adda71f3e30349cae2c4e4c9bc0f0c8464fe",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/de_auftragseingang.vol.json": "b5c0dfe2e6e176c9a525a1fe75cf5adaea030f8b31ec8898a906d633c6fd429a",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/de_kurzarbeit.tone.json": "f7af764d2cbca1329b2472041f973e9668789a68d66b674ce60db996c60a8d6d",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_consumer_spending.tone.json": "926ada268ddf3fccc602c0354a104dae914a79f0704275e41dc7f16a4a63b936",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_consumer_spending.vol.json": "8385f8907c3340e184b13d9a15dc9b178b319d25ea69c542f382ee65d458733f",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_layoffs.tone.json": "103c50e24b5fc6a627d38cc80f3d8c573194831bb38f550bf297607128ab35b1",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_layoffs.vol.json": "9116bcfc6dd0f9fc26e065a07b000de5d610824740db7eb24918873464cd1cbf",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_retail_sales.tone.json": "d3e93a019c269635393290a9224d1b5cae9335ae58eb75db738f237ebcf1884c",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_retail_sales.vol.json": "028c4e56572188fccf21c79ec5c7669169b2541c09709766fa819379fd2a9721",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/CPIAUCNS.p00.json": "9f0871b1d7575af35e0882095c17d753386d567b28a4404ff720b80a7a2bf6c4",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/INDPRO.p00.json": "03a1b7585a0c4d6bcd5f1963f6ee3b0b6829212774c8411049ce08acb478fbad",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/INDPRO.p01.json": "88b17cf5aa3de3570687258a67bec3f04bf8694e6ed7c6f51fd2b8cf3aee60fb",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/UMCSENT.p00.json": "c2cded491ad3b2bb9530c1580ee5747e15d248e5b196f9fc786dc7824d7864d5",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/UNRATE.p00.json": "77250a328a302ff7e67a6dafad1f75233f10bec58fb5b671e544352beb2705a7",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSAFSNA.p00.json": "091cdcd6f967d90c0bfae7cb41ed32dc4c49bb46073fbf7cb86eacf72119b020",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSCCASN.p00.json": "26c2b755c643dbff3eb9fb0f8988affbe5ca665fbb83a32f1243a491d88a8f15",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSDBSN.p00.json": "f8dc60b94e8256b9480d9b1fa777bcfef99c4195473ce741005f39ef8af64a2e",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSEASN.p00.json": "1a9dc57ff3ee0a064a1839c55802bb5243a29f909e5d845513c878cabe139b2c",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSFHFSN.p00.json": "f080854520420641677f5c9c702324e99a0b4f4dbc1339a17f3c50670d9b4e2f",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSFSDPN.p00.json": "36027bc41151fd8c66a80c406a4305b4e470083ad677a7f0d121bd4203a0ce54",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSGASSN.p00.json": "3f59c34fff23705e90dd62d8ae7d8ee66daf37d83c3c13f65f809601e05287ff",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSGMSN.p00.json": "657371711ea40daa5ceb69a2ba2b144b4eb1ac883b99dc5f4c96fff656c08abc",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSHPCSN.p00.json": "9b527987711b7bacb4a80c01d2a8abbe1c6e535a5bd44a75395914e9ada87637",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSMVPDN.p00.json": "74599d98e6e54a178f993620cc1292f94134262101ed334cd827afb169b14ea8",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSNSRN.p00.json": "8aee02346138b2127e6fc29fa8d44f70500ec3808b5c4e37218c343f1e214594",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSSGHBMSN.p00.json": "52a924861dd7ea481299f6493d75507e8d51c4d6640ecbee5d09d64ab5ec063b",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSXFSN.p00.json": "2ea6df949719297f27cbfa96c81a2f2dc91271da2fc38783b9a41f67b55f7abe"
+ },
+ "origins": [
+  "2020-01-01",
+  "2020-04-01",
+  "2020-07-01",
+  "2020-10-01",
+  "2021-01-01",
+  "2021-04-01",
+  "2021-07-01",
+  "2021-10-01",
+  "2022-01-01",
+  "2022-04-01",
+  "2022-07-01",
+  "2022-10-01",
+  "2023-01-01",
+  "2023-04-01",
+  "2023-07-01",
+  "2023-10-01",
+  "2024-01-01",
+  "2024-04-01",
+  "2024-07-01"
+ ],
+ "outputs": {
+  "comparisons.csv": "dc6da04489212a5df33b60eb83825dfb36a184ec753085aa533437b5d556cd3b",
+  "forecasts.parquet": "5ffd7effa7319cf8536b502a64800541e1b8159643893c02230d5fc228d2b7f5",
+  "metrics.csv": "c3349949215de453154cf130016c862109a06fa82a472285038c1078684e3e48",
+  "resolved_config.json": "6a0530c3a281cd9a7c27a235da1c77f664b59194f29bd7459be5fac5df592c83",
+  "results.json": "e1fddbd23976b8bb698cf2fed06279e84b06d062e753e8d6f5dc7f348c9df2df",
+  "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ },
+ "peak_rss_mb": 598.8,
+ "population": {
+  "methods": 17,
+  "points_per_method": 988,
+  "series": 13
+ },
+ "reserved": {
+  "development_end": "2025-09-01",
+  "final_record_sha256": null,
+  "opened": false,
+  "periods": 12,
+  "start": "2025-10-01"
+ },
+ "run": {
+  "timing_seconds": {
+   "features": 1.4,
+   "fits": 60.3
+  },
+  "workers": 6
+ },
+ "started_utc": "2026-11-13T03:47:13+00:00",
+ "wall_seconds": 63.89
+}

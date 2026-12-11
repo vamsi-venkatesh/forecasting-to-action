@@ -1,0 +1,999 @@
+{
+ "what": "D5.2 calibrated level-shift alert on the case's own data (descriptive; years 1 and 2 were seen before)",
+ "rule": "calibrated level shift v1",
+ "inputs": {
+  "warehouse_weekly_item.parquet": "d42cda3627405b1c086fa6fc26d748b85ef71aa6914acf2c47b028d824c2b603",
+  "item_attributes.parquet": "8f35b38107a8849947e543494a6c0ff075a952b1a1fa3b46ca9f2e8067ca749a"
+ },
+ "data_last_week": "2026-10-19",
+ "years": {
+  "year1": {
+   "from": "2024-11-04",
+   "to": "2025-10-27",
+   "cycles": 52,
+   "items": 1912,
+   "groups": 44,
+   "old_check": {
+    "source": "runs/iowa_ops_year1-7a649569aca2/cycle_log.csv",
+    "sha256": "694f563f3722788b1d7df25aff9041bda66d5832d624285746f8a6354d9c7c78",
+    "cycles_with_level_shift": 52,
+    "group_weeks_flagged": 687
+   },
+   "calibrated_check": {
+    "cycles_with_level_shift": 25,
+    "group_weeks_flagged": 32,
+    "flagged_per_week": {
+     "2024-11-04": 2,
+     "2024-11-11": 0,
+     "2024-11-18": 0,
+     "2024-11-25": 0,
+     "2024-12-02": 0,
+     "2024-12-09": 0,
+     "2024-12-16": 0,
+     "2024-12-23": 0,
+     "2024-12-30": 0,
+     "2025-01-06": 0,
+     "2025-01-13": 0,
+     "2025-01-20": 1,
+     "2025-01-27": 1,
+     "2025-02-03": 0,
+     "2025-02-10": 1,
+     "2025-02-17": 1,
+     "2025-02-24": 2,
+     "2025-03-03": 1,
+     "2025-03-10": 0,
+     "2025-03-17": 0,
+     "2025-03-24": 0,
+     "2025-03-31": 1,
+     "2025-04-07": 3,
+     "2025-04-14": 1,
+     "2025-04-21": 1,
+     "2025-04-28": 1,
+     "2025-05-05": 0,
+     "2025-05-12": 1,
+     "2025-05-19": 1,
+     "2025-05-26": 1,
+     "2025-06-02": 1,
+     "2025-06-09": 2,
+     "2025-06-16": 2,
+     "2025-06-23": 1,
+     "2025-06-30": 1,
+     "2025-07-07": 0,
+     "2025-07-14": 0,
+     "2025-07-21": 0,
+     "2025-07-28": 1,
+     "2025-08-04": 0,
+     "2025-08-11": 0,
+     "2025-08-18": 0,
+     "2025-08-25": 0,
+     "2025-09-01": 0,
+     "2025-09-08": 0,
+     "2025-09-15": 0,
+     "2025-09-22": 0,
+     "2025-09-29": 1,
+     "2025-10-06": 1,
+     "2025-10-13": 1,
+     "2025-10-20": 2,
+     "2025-10-27": 0
+    },
+    "rule": "calibrated level shift v1",
+    "signal": "relative gap of the last 4 weeks between the group total and its seasonal reference (8-week mean x seasonal index), two-sided",
+    "threshold_rule": "per group, set on the 104 weeks before the evaluation window (2022-11-07 to 2024-10-28) so that the signal is above it in at most 1 of 26 of them; nothing of the evaluation window enters it",
+    "alert_rule": "signal above the threshold in 2 consecutive weeks",
+    "calibration_from": "2022-11-07",
+    "calibration_to": "2024-10-28",
+    "groups": [
+     {
+      "group": "1011100",
+      "threshold": 0.170005,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1011200",
+      "threshold": 0.219721,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1011300",
+      "threshold": 1.034491,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1011400",
+      "threshold": 0.246948,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1011500",
+      "threshold": 0.351637,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 3,
+      "checked": true
+     },
+     {
+      "group": "1011600",
+      "threshold": 0.303229,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 3,
+      "checked": true
+     },
+     {
+      "group": "1011700",
+      "threshold": 0.624316,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1012100",
+      "threshold": 0.235663,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1012200",
+      "threshold": 0.246207,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1012300",
+      "threshold": 0.346329,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1012400",
+      "threshold": 0.399309,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1022100",
+      "threshold": 0.175841,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1022200",
+      "threshold": 0.15041,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1022300",
+      "threshold": 0.3513,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 0,
+      "checked": true
+     },
+     {
+      "group": "1031100",
+      "threshold": 0.124173,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1031200",
+      "threshold": 0.152204,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1032100",
+      "threshold": 0.165113,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1032200",
+      "threshold": 0.327498,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1041100",
+      "threshold": 0.290985,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1041200",
+      "threshold": 0.457724,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1041300",
+      "threshold": 0.455268,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1042100",
+      "threshold": 0.314527,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1051100",
+      "threshold": 0.149276,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1052100",
+      "threshold": 0.619698,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 3,
+      "checked": true
+     },
+     {
+      "group": "1062100",
+      "threshold": 0.235117,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1062200",
+      "threshold": 0.222005,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1062300",
+      "threshold": 0.409708,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1062400",
+      "threshold": 0.202507,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1062500",
+      "threshold": 0.218215,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1071000",
+      "threshold": 0.188377,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1081100",
+      "threshold": 0.409909,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1081200",
+      "threshold": 0.273747,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1081300",
+      "threshold": 0.195521,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1081400",
+      "threshold": 0.14082,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 3,
+      "checked": true
+     },
+     {
+      "group": "1081500",
+      "threshold": 0.19036,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1081600",
+      "threshold": 0.201241,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1082100",
+      "threshold": 0.237486,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1082200",
+      "threshold": 0.190316,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1091100",
+      "threshold": 0.293423,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1091200",
+      "threshold": 0.276425,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1091300",
+      "threshold": 0.196737,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 3,
+      "checked": true
+     },
+     {
+      "group": "1092100",
+      "threshold": 0.78798,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1701100",
+      "threshold": 2.095157,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 3,
+      "checked": true
+     },
+     {
+      "group": "1901000",
+      "threshold": 1.162079,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     }
+    ]
+   }
+  },
+  "year2": {
+   "from": "2025-11-03",
+   "to": "2026-10-19",
+   "cycles": 51,
+   "items": 1956,
+   "groups": 43,
+   "old_check": {
+    "source": "runs/iowa_ops_year2-882a69fe11a7/cycle_log.csv",
+    "sha256": "0f12d7f6a175979ebeb60b3bf3d3a27cbd31887fe7eb13b82ff35028e5f7a23d",
+    "cycles_with_level_shift": 51,
+    "group_weeks_flagged": 652
+   },
+   "calibrated_check": {
+    "cycles_with_level_shift": 32,
+    "group_weeks_flagged": 53,
+    "flagged_per_week": {
+     "2025-11-03": 0,
+     "2025-11-10": 0,
+     "2025-11-17": 0,
+     "2025-11-24": 1,
+     "2025-12-01": 0,
+     "2025-12-08": 0,
+     "2025-12-15": 0,
+     "2025-12-22": 0,
+     "2025-12-29": 0,
+     "2026-01-05": 1,
+     "2026-01-12": 2,
+     "2026-01-19": 1,
+     "2026-01-26": 0,
+     "2026-02-02": 0,
+     "2026-02-09": 1,
+     "2026-02-16": 1,
+     "2026-02-23": 0,
+     "2026-03-02": 1,
+     "2026-03-09": 0,
+     "2026-03-16": 1,
+     "2026-03-23": 1,
+     "2026-03-30": 3,
+     "2026-04-06": 3,
+     "2026-04-13": 0,
+     "2026-04-20": 1,
+     "2026-04-27": 0,
+     "2026-05-04": 1,
+     "2026-05-11": 3,
+     "2026-05-18": 4,
+     "2026-05-25": 3,
+     "2026-06-01": 2,
+     "2026-06-08": 0,
+     "2026-06-15": 1,
+     "2026-06-22": 0,
+     "2026-06-29": 0,
+     "2026-07-06": 2,
+     "2026-07-13": 2,
+     "2026-07-20": 1,
+     "2026-07-27": 1,
+     "2026-08-03": 2,
+     "2026-08-10": 1,
+     "2026-08-17": 2,
+     "2026-08-24": 2,
+     "2026-08-31": 0,
+     "2026-09-07": 1,
+     "2026-09-14": 1,
+     "2026-09-21": 0,
+     "2026-09-28": 2,
+     "2026-10-05": 1,
+     "2026-10-12": 1,
+     "2026-10-19": 3
+    },
+    "rule": "calibrated level shift v1",
+    "signal": "relative gap of the last 4 weeks between the group total and its seasonal reference (8-week mean x seasonal index), two-sided",
+    "threshold_rule": "per group, set on the 104 weeks before the evaluation window (2023-11-06 to 2025-10-27) so that the signal is above it in at most 1 of 26 of them; nothing of the evaluation window enters it",
+    "alert_rule": "signal above the threshold in 2 consecutive weeks",
+    "calibration_from": "2023-11-06",
+    "calibration_to": "2025-10-27",
+    "groups": [
+     {
+      "group": "1011100",
+      "threshold": 0.237179,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1011200",
+      "threshold": 0.156812,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1011300",
+      "threshold": 0.823923,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1011400",
+      "threshold": 0.217277,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 3,
+      "checked": true
+     },
+     {
+      "group": "1011500",
+      "threshold": 0.447771,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1011600",
+      "threshold": 0.213406,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1011700",
+      "threshold": 0.579859,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 0,
+      "checked": true
+     },
+     {
+      "group": "1012100",
+      "threshold": 0.136153,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1012200",
+      "threshold": 0.168744,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1012300",
+      "threshold": 0.219371,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1012400",
+      "threshold": 0.168353,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 0,
+      "checked": true
+     },
+     {
+      "group": "1022100",
+      "threshold": 0.140264,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1022200",
+      "threshold": 0.146188,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 0,
+      "checked": true
+     },
+     {
+      "group": "1022300",
+      "threshold": 0.340539,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1031100",
+      "threshold": 0.073156,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 0,
+      "checked": true
+     },
+     {
+      "group": "1031200",
+      "threshold": 0.120165,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 3,
+      "checked": true
+     },
+     {
+      "group": "1032100",
+      "threshold": 0.263123,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1032200",
+      "threshold": 0.231041,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1041100",
+      "threshold": 0.164439,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1041200",
+      "threshold": 0.399143,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 0,
+      "checked": true
+     },
+     {
+      "group": "1041300",
+      "threshold": 0.45869,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 0,
+      "checked": true
+     },
+     {
+      "group": "1042100",
+      "threshold": 0.231204,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1051100",
+      "threshold": 0.081035,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 0,
+      "checked": true
+     },
+     {
+      "group": "1052100",
+      "threshold": 0.202009,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 3,
+      "checked": true
+     },
+     {
+      "group": "1062100",
+      "threshold": 0.152354,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1062200",
+      "threshold": 0.111806,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1062300",
+      "threshold": 0.38751,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 0,
+      "checked": true
+     },
+     {
+      "group": "1062400",
+      "threshold": 0.177122,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1062500",
+      "threshold": 0.131507,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 3,
+      "checked": true
+     },
+     {
+      "group": "1071000",
+      "threshold": 0.21417,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1081100",
+      "threshold": 0.389726,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1081200",
+      "threshold": 0.262859,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1081300",
+      "threshold": 0.142846,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1081400",
+      "threshold": 0.104972,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1081500",
+      "threshold": 0.172302,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1081600",
+      "threshold": 0.079114,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 0,
+      "checked": true
+     },
+     {
+      "group": "1082100",
+      "threshold": 0.135096,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1082200",
+      "threshold": 0.165806,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1091100",
+      "threshold": 0.290268,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1091200",
+      "threshold": 0.212698,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1091300",
+      "threshold": 0.169059,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 2,
+      "checked": true
+     },
+     {
+      "group": "1092100",
+      "threshold": 0.769793,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 1,
+      "checked": true
+     },
+     {
+      "group": "1901000",
+      "threshold": 0.800932,
+      "calibration_weeks": 104,
+      "calibration_weeks_above": 4,
+      "calibration_alert_weeks": 0,
+      "checked": true
+     }
+    ]
+   }
+  }
+ },
+ "detection_test": {
+  "data": "year 1 kept items, categories as groups, a COPY of the demand",
+  "shift_week": "2025-03-03",
+  "synthetic": true,
+  "label": "SYNTHETIC detection test: a known shift was put into a copy of the data",
+  "seed": 20261117,
+  "groups": [
+   "1012100",
+   "1012300",
+   "1022100",
+   "1062400",
+   "1081500"
+  ],
+  "sizes": [
+   0.3,
+   -0.3
+  ],
+  "within_weeks": 4,
+  "trials": [
+   {
+    "group": "1012100",
+    "size": 0.3,
+    "checked": true,
+    "detected_within": false,
+    "delay_weeks": null,
+    "first_alert_after_shift_weeks": 5,
+    "alerts_before_shift_in_group": 0,
+    "false_alerts_untouched_groups": 32,
+    "untouched_group_weeks": 2236
+   },
+   {
+    "group": "1012100",
+    "size": -0.3,
+    "checked": true,
+    "detected_within": true,
+    "delay_weeks": 3,
+    "first_alert_after_shift_weeks": 3,
+    "alerts_before_shift_in_group": 0,
+    "false_alerts_untouched_groups": 32,
+    "untouched_group_weeks": 2236
+   },
+   {
+    "group": "1012300",
+    "size": 0.3,
+    "checked": true,
+    "detected_within": false,
+    "delay_weeks": null,
+    "first_alert_after_shift_weeks": null,
+    "alerts_before_shift_in_group": 0,
+    "false_alerts_untouched_groups": 32,
+    "untouched_group_weeks": 2236
+   },
+   {
+    "group": "1012300",
+    "size": -0.3,
+    "checked": true,
+    "detected_within": false,
+    "delay_weeks": null,
+    "first_alert_after_shift_weeks": null,
+    "alerts_before_shift_in_group": 0,
+    "false_alerts_untouched_groups": 32,
+    "untouched_group_weeks": 2236
+   },
+   {
+    "group": "1022100",
+    "size": 0.3,
+    "checked": true,
+    "detected_within": false,
+    "delay_weeks": null,
+    "first_alert_after_shift_weeks": 4,
+    "alerts_before_shift_in_group": 0,
+    "false_alerts_untouched_groups": 32,
+    "untouched_group_weeks": 2236
+   },
+   {
+    "group": "1022100",
+    "size": -0.3,
+    "checked": true,
+    "detected_within": true,
+    "delay_weeks": 2,
+    "first_alert_after_shift_weeks": 2,
+    "alerts_before_shift_in_group": 0,
+    "false_alerts_untouched_groups": 32,
+    "untouched_group_weeks": 2236
+   },
+   {
+    "group": "1062400",
+    "size": 0.3,
+    "checked": true,
+    "detected_within": true,
+    "delay_weeks": 3,
+    "first_alert_after_shift_weeks": 3,
+    "alerts_before_shift_in_group": 0,
+    "false_alerts_untouched_groups": 32,
+    "untouched_group_weeks": 2236
+   },
+   {
+    "group": "1062400",
+    "size": -0.3,
+    "checked": true,
+    "detected_within": false,
+    "delay_weeks": null,
+    "first_alert_after_shift_weeks": null,
+    "alerts_before_shift_in_group": 0,
+    "false_alerts_untouched_groups": 32,
+    "untouched_group_weeks": 2236
+   },
+   {
+    "group": "1081500",
+    "size": 0.3,
+    "checked": true,
+    "detected_within": true,
+    "delay_weeks": 3,
+    "first_alert_after_shift_weeks": 3,
+    "alerts_before_shift_in_group": 0,
+    "false_alerts_untouched_groups": 32,
+    "untouched_group_weeks": 2236
+   },
+   {
+    "group": "1081500",
+    "size": -0.3,
+    "checked": true,
+    "detected_within": true,
+    "delay_weeks": 1,
+    "first_alert_after_shift_weeks": 1,
+    "alerts_before_shift_in_group": 0,
+    "false_alerts_untouched_groups": 32,
+    "untouched_group_weeks": 2236
+   }
+  ],
+  "detected_share": 0.5,
+  "median_delay_weeks": 3.0,
+  "false_alerts_untouched_groups_total": 320,
+  "untouched_group_weeks_total": 22360
+ }
+}

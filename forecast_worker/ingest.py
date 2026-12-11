@@ -123,4 +123,3 @@ def run(data: Path, out: Path, params: dict) -> dict:
                                             "added": report["added"], "corrections": len(report["corrections"]),
                                             "max_period": report["max_period_after"], "accepted_shas": report["accepted_shas"],
                                             "observed_actuals": "forecast_vs_actual.json" in outputs}}
-

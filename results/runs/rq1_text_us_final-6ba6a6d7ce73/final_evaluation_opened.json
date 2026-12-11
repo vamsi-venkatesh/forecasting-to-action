@@ -1,0 +1,16 @@
+{
+ "config_sha256": "6ba6a6d7ce7325f855da64bc265607db73c4ed9bae4587cfd1d2d34ef69172ca",
+ "dataset": "us_retail_alfred",
+ "event": "final evaluation opened",
+ "git": {
+  "commit": "55d313ef88b1c8ebe615ce2d344d8d2a19413852",
+  "dirty_forecast_worker": false
+ },
+ "opened_utc": "2026-11-13T16:08:57+00:00",
+ "output_dir": "<THESIS_DATA_DIR>/runs/rq1_text_us_final-6ba6a6d7ce73",
+ "reserved": {
+  "periods": 12,
+  "start": "2025-10-01"
+ },
+ "sha256": "dd03519f57c776c812d96fd9adece6b8d7bb9b1b1becd8c8a717db95fe710026"
+}

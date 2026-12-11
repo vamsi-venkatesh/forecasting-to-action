@@ -6,7 +6,7 @@ result stays bit-identical.
 The confirmed mapping (the answer to question Q-columns):
     {"columns": {"date": "Order date", "date_order": "iso"|"dmy"|"mdy", "series": ["Store", "SKU"] (or [] for one
                  series), "available_at": "Loaded at" | null, "lag_days": 2 | null},
-     "quantity_columns": {"Units": "target"}, "frequency": "weekly"|"daily", "missing_weeks": "missing"|"zero"}
+     "quantity_columns": {"Units": "target"}, "frequency": "weekly"|"daily"|"monthly", "missing_weeks": "missing"|"zero"}
 
 Rules, all stated to the person before they confirm:
 - rows with the same series and period are ADDED UP (a transaction log becomes a period total);
@@ -25,7 +25,7 @@ from datetime import date, datetime, timedelta, timezone
 from itertools import combinations
 from pathlib import Path
 
-PLANNING = {"inventory.csv", "receipts.csv", "rules.csv", "context_messages.csv", "supplier_messages.csv", "issued_forecast.csv"}
+PLANNING = {"news.csv", "exposure.csv", "capacity.csv", "hierarchy.csv", "budget.csv", "indicators.csv", "inventory.csv", "receipts.csv", "rules.csv", "context_messages.csv", "supplier_messages.csv", "issued_forecast.csv", "evaluation_forecasts.csv"}
 KNOWN_HINTS = ("avail", "publish", "load", "ingest", "receiv", "arriv", "known", "export", "extract")
 ID_HINTS = ("id", "sku", "code", "product", "item", "store", "shop", "region", "country", "site", "location", "series",
             "category", "customer", "warehouse", "channel", "article", "artikel", "filiale", "branch", "segment")
@@ -33,14 +33,30 @@ ISO = re.compile(r"^\d{4}-\d{2}-\d{2}([ T]\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{
 DMY = re.compile(r"^(\d{1,2})[./-](\d{1,2})[./-](\d{2}|\d{4})$")
 
 
+SAMPLE_ROWS = 20000      # rows of all files the series suggestion is tested on
+KIND_VALUES = 300        # non-empty values of a column its kind is read from (as _kind)
+
+
 def data_files(d: Path) -> list[Path]:
-    return [p for p in sorted(d.glob("*.csv")) if p.name not in PLANNING and not p.name.startswith("batch_")]
+    return [p for p in sorted(d.glob("*.csv")) if p.name not in PLANNING and p.name!='issued_ranges.csv' and not p.name.startswith(("batch_", "archived_", "indicator_vintage_"))]
 
 
 def _read(p: Path) -> tuple[list[str], list[dict[str, str]]]:
-    with p.open(newline="", encoding="utf-8-sig") as fh:
-        r = csv.DictReader(fh)
-        return [c.strip() for c in (r.fieldnames or [])], [{(k or "").strip(): (v or "").strip() for k, v in row.items()} for row in r]
+    cols, rows = _iter_rows(p)
+    return cols, list(rows)
+
+
+def _iter_rows(p: Path):
+    """D5.3: the header and an iterator over the rows, read in parts (a large file is never held whole in memory)."""
+    fh = p.open(newline="", encoding="utf-8-sig")
+    r = csv.DictReader(fh)
+    cols = [c.strip() for c in (r.fieldnames or [])]
+
+    def rows():
+        with fh:
+            for row in r:
+                yield {(k or "").strip(): (v or "").strip() for k, v in row.items()}
+    return cols, rows()
 
 
 def is_standard(p: Path) -> bool:
@@ -120,15 +136,28 @@ def _kind(values: list[str]) -> tuple[str, str | None]:
 def propose(d: Path) -> dict:
     """The profile's SUGGESTION for an unfamiliar file: column kinds, a date column, identifying columns chosen so that
     (series, date) is unique where possible, a quantity, an arrival-time column if one is named so. A person confirms."""
-    files, cols_all, rows_all = [], None, []
+    files, cols_all, rows_all, n_all = [], None, [], 0
     for p in data_files(d):
-        cols, rows = _read(p)
-        kinds = {c: _kind([r.get(c, "") for r in rows]) for c in cols}
-        files.append({"file": p.name, "rows": len(rows), "columns": [
+        # D5.3: one pass over the rows; only what the suggestion reads is kept (the first 300 non-empty values of each
+        # column for its kind, the first 5,000 rows for distinct counts, the first 20,000 rows of all files as the sample)
+        cols, it = _iter_rows(p)
+        head, firsts, n = [], {c: [] for c in cols}, 0
+        for r in it:
+            n += 1
+            if len(head) < 5000:
+                head.append(r)
+            if len(rows_all) < SAMPLE_ROWS:
+                rows_all.append(r)
+            for c in cols:
+                v = r.get(c, "")
+                if v and len(firsts[c]) < KIND_VALUES:
+                    firsts[c].append(v)
+        kinds = {c: _kind(firsts[c]) for c in cols}
+        files.append({"file": p.name, "rows": n, "columns": [
             {"name": c, "kind": kinds[c][0], "date_order": kinds[c][1],
-             "examples": [r.get(c, "") for r in rows[:3]], "distinct": len({r.get(c, "") for r in rows[:5000]})} for c in cols]})
+             "examples": [r.get(c, "") for r in head[:3]], "distinct": len({r.get(c, "") for r in head})} for c in cols]})
         cols_all = cols if cols_all is None else [c for c in cols_all if c in cols]
-        rows_all += rows
+        n_all += n
     cols_all = cols_all or []
     meta = {c["name"]: c for f in files for c in f["columns"] if c["name"] in cols_all}
     dates = [c for c in cols_all if meta[c]["kind"] == "date"]
@@ -140,12 +169,12 @@ def propose(d: Path) -> dict:
     quantities = [c for c in numbers if not idlike(c)]
     texts = [c for c in cols_all if meta[c]["kind"] == "text"] + [c for c in numbers if idlike(c)]
     # a column with one value distinguishes nothing; one with a value per row is a row id, not a series
-    candidates = sorted([c for c in texts if 1 < meta[c]["distinct"] < max(3, len(rows_all) * .5)],
+    candidates = sorted([c for c in texts if 1 < meta[c]["distinct"] < max(3, n_all * .5)],
                         key=lambda c: (not idlike(c), meta[c]["distinct"]))[:5]
     series: list[str] = []
     if date_col:
         order = meta[date_col]["date_order"] or "iso"
-        sample = rows_all[:20000]
+        sample = rows_all[:SAMPLE_ROWS]
         for k in range(0, 3):                                     # the smallest set of columns that makes (series, date) unique
             found = None
             for combo in combinations(candidates, k):
@@ -169,7 +198,7 @@ def propose(d: Path) -> dict:
     return {"files": files, "columns": cols_all,
             "suggested": {"date": date_col, "date_order": order, "series": series, "quantity": quantity,
                           "available_at": known, "lag_days": None,
-                          "frequency": {1: "daily", 7: "weekly"}.get(step or 0, "weekly" if step and step > 1 else "daily"),
+                          "frequency": "monthly" if step and 28 <= step <= 31 else {1: "daily", 7: "weekly"}.get(step or 0, "weekly" if step and step > 1 else "daily"),
                           "step_days": step},
             "quantity_candidates": quantities, "date_candidates": dates + moments,
             "ambiguous": {"date_order": order == "ambiguous", "quantity": quantity is None, "date": date_col is None}}
@@ -210,13 +239,14 @@ def canonicalize(d: Path, answers: dict, *, files: list[Path] | None = None, kee
     for p in (files if files is not None else data_files(d)):
         if files is None and is_standard(p):
             continue
-        cols, rows = _read(p)
+        cols, rows = _iter_rows(p)                     # D5.3: read in parts
         missing = [c for c in [date_col, qcol, *series_cols, *( [known_col] if known_col else [])] if c not in cols]
         if missing:
             raise SystemExit(f"{p.name}: the confirmed mapping names columns this file does not have: {', '.join(missing)}")
         totals: dict[tuple[str, date], list] = {}
-        bad_date = bad_qty = bad_known = 0
+        bad_date = bad_qty = bad_known = n_rows = 0
         for r in rows:
+            n_rows += 1
             day = parse_date(r[date_col], order)
             if day is None:
                 bad_date += 1
@@ -225,7 +255,7 @@ def canonicalize(d: Path, answers: dict, *, files: list[Path] | None = None, kee
             if q is None:
                 bad_qty += 1
                 continue
-            start = day - timedelta(days=day.weekday()) if freq == "weekly" else day
+            start = day.replace(day=1) if freq == "monthly" else day - timedelta(days=day.weekday()) if freq == "weekly" else day
             sid = "|".join(r[c] for c in series_cols) if series_cols else "all"
             if known_col:
                 t = _moment(r[known_col])
@@ -233,7 +263,7 @@ def canonicalize(d: Path, answers: dict, *, files: list[Path] | None = None, kee
                     bad_known += 1
                     continue
             else:
-                t = datetime.combine(start + step, datetime.min.time(), tzinfo=timezone.utc) + timedelta(days=lag)
+                t = datetime.combine((start.replace(year=start.year + 1, month=1) if start.month == 12 else start.replace(month=start.month + 1)) if freq == "monthly" else start + step, datetime.min.time(), tzinfo=timezone.utc) + timedelta(days=lag)
             cur = totals.setdefault((sid, start), [0.0, t])
             cur[0] += q
             cur[1] = max(cur[1], t)
@@ -246,9 +276,8 @@ def canonicalize(d: Path, answers: dict, *, files: list[Path] | None = None, kee
                 w.writerow([sid, start.isoformat(), t.isoformat(), f"{q:g}"])
         if out != p:
             p.unlink()
-        report["files"].append({"file": p.name, "rows": len(rows), "periods": len(totals), "unread_dates": bad_date,
+        report["files"].append({"file": p.name, "rows": n_rows, "periods": len(totals), "unread_dates": bad_date,
                                 "unread_quantities": bad_qty, "unread_arrival_times": bad_known, "written_as": out.name})
     # the standard copy names the confirmed quantity "quantity": the jobs that follow read it under that name
     answers["quantity_columns"] = {**qmap, "quantity": qmap[qcol]}
     return report
-

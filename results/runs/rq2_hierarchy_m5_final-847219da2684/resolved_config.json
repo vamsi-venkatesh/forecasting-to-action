@@ -1,0 +1,47 @@
+{
+ "dataset": {
+  "id": "m5",
+  "subset": {
+   "n_items": 100,
+   "seed": 20261112
+  }
+ },
+ "frequency": "daily",
+ "gap": 0,
+ "hierarchy": true,
+ "horizons": [
+  1,
+  7,
+  14,
+  28
+ ],
+ "kind": "hierarchy",
+ "metrics": [
+  "mae",
+  "mase",
+  "rmsse",
+  "scaled_bias",
+  "skill_mase_vs_snaive",
+  "coverage_80"
+ ],
+ "models": [
+  "ets"
+ ],
+ "name": "rq2_hierarchy_m5_final",
+ "origins": {
+  "count": 1,
+  "spacing": 7
+ },
+ "params": {
+  "base": "ets_ana7",
+  "n_boot": 2000,
+  "n_jobs": 4,
+  "pool": 56,
+  "train_days": 730
+ },
+ "reserved": {
+  "periods": 28,
+  "start": "2016-05-23"
+ },
+ "seed": 20261112
+}

@@ -1,0 +1,683 @@
+{
+ "schema": "scale-path-3",
+ "rule": {
+  "id": "scale-rule-3",
+  "version": "scale-3",
+  "metric": "rmsse (guard only; nothing is ranked)",
+  "segments": "demand class per series, as scale-rule-2 (Syntetos-Boylan 2005 from the history at the first backtest origin)",
+  "combinations": {
+   "smooth, erratic": "r3_fast = mean(ets, theta, lgbm_global)",
+   "intermittent, lumpy": "r3_slow = mean(tsb, imapa, lgbm_global)",
+   "no_demand": "no combination: the segment baseline (moving average)",
+   "accuracy_tier ces (option, default standard)": "smooth, erratic use r3_fast_ces = mean(ets, theta, ces, lgbm_global)"
+  },
+  "combine": "equal-weight arithmetic mean of the members' point forecasts at a point, only where every member forecast that point; no learned weights; the combined point is clipped at 0 for series whose history is non-negative",
+  "guard": "per segment the combination is used unless its RMSSE on the segment's like-for-like (combination, baseline) backtest points is more than 2 % above the baseline's (rmsse_comb > 1.02 x rmsse_base); then the baseline is kept. Combination without a valid RMSSE: baseline. No valid baseline RMSSE (nor naive): the combination, recorded as 'guard not evaluable'",
+  "guard_max_worse": 0.02,
+  "baseline": "as scale-rule-2: smooth, erratic seasonal naive; intermittent, lumpy, no_demand moving average (weekly 13, daily 28, monthly 12); naive if the baseline has no valid RMSSE",
+  "excluded": "CrostonSBA (biased about 30 % low on M5 in 3a), ADIDA (IMAPA already aggregates over levels), ETS + Theta in the slow classes (3a: no better than TSB / IMAPA there), CES by default (point-only AutoCES about 58 series/s)",
+  "rmsse": "as scale-rule-2: mean over series of sqrt(mean squared error / mean squared lag-1 difference of the series' published history before the holdout)",
+  "ranges": "calibration v9 recency conformal on the combination's own out-of-sample backtest + tail errors (batched fastcal, unchanged arithmetic); lower bounds clipped at 0 for non-negative series",
+  "shadows": "scale-rule-1 and scale-rule-2 choices computed by their own functions on their own candidates in the same run (same backtest, same holdout points)",
+  "holdout": "tail forecasts after the frozen choice; evaluated once",
+  "derived_from": "SCALE_RESEARCH \u00a73.3 / \u00a73.5 (combination over selection), the 3a measurements (SCALE_PATH \u00a77.5) and the 3b diagnosis (\u00a78.1); NOT the frozen product rule v2",
+  "accuracy_tier": "standard"
+ },
+ "segments": {
+  "smooth": {
+   "series": 997,
+   "candidates": [
+    "naive",
+    "seasonal_naive_52",
+    "ets",
+    "theta",
+    "ets_theta",
+    "lgbm_global",
+    "r3_fast",
+    "r3_slow"
+   ],
+   "selected": "r3_fast",
+   "reason": "r3_fast RMSSE 0.586 vs seasonal_naive_52 0.8299 (-29.4%, guard +2%): combination used",
+   "baseline": "seasonal_naive_52",
+   "combination": "r3_fast",
+   "guard_comparable": {
+    "r3_fast": {
+     "n": 76970,
+     "mae": 87.3964,
+     "bias": 9.6136,
+     "mase": 0.6779,
+     "rmsse": 0.586,
+     "coverage": null,
+     "mean_width": null
+    },
+    "seasonal_naive_52": {
+     "n": 76970,
+     "mae": 124.549,
+     "bias": 16.8837,
+     "mase": 0.9609,
+     "rmsse": 0.8299,
+     "coverage": null,
+     "mean_width": null
+    }
+   },
+   "comparable_population": {
+    "points": 76970,
+    "series": 964
+   },
+   "cv_comparable": {
+    "ets": {
+     "n": 76970,
+     "mae": 89.2072,
+     "bias": -9.7927,
+     "mase": 0.6885,
+     "rmsse": 0.5989,
+     "coverage": null,
+     "mean_width": null
+    },
+    "ets_theta": {
+     "n": 76970,
+     "mae": 87.5616,
+     "bias": -4.3457,
+     "mase": 0.6796,
+     "rmsse": 0.5914,
+     "coverage": null,
+     "mean_width": null
+    },
+    "lgbm_global": {
+     "n": 76970,
+     "mae": 99.8819,
+     "bias": 37.5323,
+     "mase": 0.7418,
+     "rmsse": 0.629,
+     "coverage": null,
+     "mean_width": null
+    },
+    "naive": {
+     "n": 76970,
+     "mae": 122.6201,
+     "bias": -3.5716,
+     "mase": 0.9285,
+     "rmsse": 0.8044,
+     "coverage": null,
+     "mean_width": null
+    },
+    "r3_fast": {
+     "n": 76970,
+     "mae": 87.3964,
+     "bias": 9.6136,
+     "mase": 0.6779,
+     "rmsse": 0.586,
+     "coverage": null,
+     "mean_width": null
+    },
+    "seasonal_naive_52": {
+     "n": 76970,
+     "mae": 124.549,
+     "bias": 16.8837,
+     "mase": 0.9609,
+     "rmsse": 0.8299,
+     "coverage": null,
+     "mean_width": null
+    },
+    "theta": {
+     "n": 76970,
+     "mae": 92.2236,
+     "bias": 1.1013,
+     "mase": 0.7142,
+     "rmsse": 0.6186,
+     "coverage": null,
+     "mean_width": null
+    }
+   }
+  },
+  "erratic": {
+   "series": 848,
+   "candidates": [
+    "naive",
+    "seasonal_naive_52",
+    "ets",
+    "theta",
+    "ets_theta",
+    "lgbm_global",
+    "r3_fast",
+    "r3_slow"
+   ],
+   "selected": "r3_fast",
+   "reason": "r3_fast RMSSE 0.5156 vs seasonal_naive_52 0.7325 (-29.6%, guard +2%): combination used",
+   "baseline": "seasonal_naive_52",
+   "combination": "r3_fast",
+   "guard_comparable": {
+    "r3_fast": {
+     "n": 62930,
+     "mae": 59.2571,
+     "bias": 1.5935,
+     "mase": 0.684,
+     "rmsse": 0.5156,
+     "coverage": null,
+     "mean_width": null
+    },
+    "seasonal_naive_52": {
+     "n": 62930,
+     "mae": 73.1396,
+     "bias": -0.5767,
+     "mase": 0.9445,
+     "rmsse": 0.7325,
+     "coverage": null,
+     "mean_width": null
+    }
+   },
+   "comparable_population": {
+    "points": 62930,
+    "series": 792
+   },
+   "cv_comparable": {
+    "ets": {
+     "n": 62930,
+     "mae": 59.9494,
+     "bias": -6.8973,
+     "mase": 0.6966,
+     "rmsse": 0.5278,
+     "coverage": null,
+     "mean_width": null
+    },
+    "ets_theta": {
+     "n": 62930,
+     "mae": 59.8162,
+     "bias": -4.0373,
+     "mase": 0.6905,
+     "rmsse": 0.525,
+     "coverage": null,
+     "mean_width": null
+    },
+    "lgbm_global": {
+     "n": 62930,
+     "mae": 63.4328,
+     "bias": 12.8549,
+     "mase": 0.7218,
+     "rmsse": 0.5343,
+     "coverage": null,
+     "mean_width": null
+    },
+    "naive": {
+     "n": 62930,
+     "mae": 85.9847,
+     "bias": 0.5873,
+     "mase": 0.9351,
+     "rmsse": 0.7193,
+     "coverage": null,
+     "mean_width": null
+    },
+    "r3_fast": {
+     "n": 62930,
+     "mae": 59.2571,
+     "bias": 1.5935,
+     "mase": 0.684,
+     "rmsse": 0.5156,
+     "coverage": null,
+     "mean_width": null
+    },
+    "seasonal_naive_52": {
+     "n": 62930,
+     "mae": 73.1396,
+     "bias": -0.5767,
+     "mase": 0.9445,
+     "rmsse": 0.7325,
+     "coverage": null,
+     "mean_width": null
+    },
+    "theta": {
+     "n": 62930,
+     "mae": 63.8267,
+     "bias": -1.1774,
+     "mase": 0.7252,
+     "rmsse": 0.5494,
+     "coverage": null,
+     "mean_width": null
+    }
+   }
+  },
+  "intermittent": {
+   "series": 6,
+   "candidates": [
+    "naive",
+    "seasonal_naive_52",
+    "ets",
+    "theta",
+    "ets_theta",
+    "moving_average_13",
+    "croston_sba",
+    "tsb",
+    "adida",
+    "imapa",
+    "lgbm_global",
+    "r3_fast",
+    "r3_slow"
+   ],
+   "selected": "r3_slow",
+   "reason": "r3_slow RMSSE 0.8409 vs moving_average_13 0.9014 (-6.7%, guard +2%): combination used",
+   "baseline": "moving_average_13",
+   "combination": "r3_slow",
+   "guard_comparable": {
+    "moving_average_13": {
+     "n": 480,
+     "mae": 72.321,
+     "bias": -38.1864,
+     "mase": 1.6255,
+     "rmsse": 0.9014,
+     "coverage": null,
+     "mean_width": null
+    },
+    "r3_slow": {
+     "n": 480,
+     "mae": 65.2291,
+     "bias": -19.6308,
+     "mase": 1.5071,
+     "rmsse": 0.8409,
+     "coverage": null,
+     "mean_width": null
+    }
+   },
+   "comparable_population": {
+    "points": 480,
+    "series": 6
+   },
+   "cv_comparable": {
+    "adida": {
+     "n": 480,
+     "mae": 69.5559,
+     "bias": -32.4783,
+     "mase": 1.6026,
+     "rmsse": 0.8842,
+     "coverage": null,
+     "mean_width": null
+    },
+    "croston_sba": {
+     "n": 480,
+     "mae": 75.3269,
+     "bias": -46.4029,
+     "mase": 1.7231,
+     "rmsse": 0.9499,
+     "coverage": null,
+     "mean_width": null
+    },
+    "ets": {
+     "n": 480,
+     "mae": 63.6041,
+     "bias": -17.9343,
+     "mase": 1.5141,
+     "rmsse": 0.8532,
+     "coverage": null,
+     "mean_width": null
+    },
+    "ets_theta": {
+     "n": 480,
+     "mae": 64.6458,
+     "bias": -15.4068,
+     "mase": 1.522,
+     "rmsse": 0.8559,
+     "coverage": null,
+     "mean_width": null
+    },
+    "imapa": {
+     "n": 480,
+     "mae": 68.956,
+     "bias": -30.2332,
+     "mase": 1.5584,
+     "rmsse": 0.872,
+     "coverage": null,
+     "mean_width": null
+    },
+    "lgbm_global": {
+     "n": 480,
+     "mae": 64.1212,
+     "bias": -9.4954,
+     "mase": 1.5111,
+     "rmsse": 0.8379,
+     "coverage": null,
+     "mean_width": null
+    },
+    "moving_average_13": {
+     "n": 480,
+     "mae": 72.321,
+     "bias": -38.1864,
+     "mase": 1.6255,
+     "rmsse": 0.9014,
+     "coverage": null,
+     "mean_width": null
+    },
+    "naive": {
+     "n": 480,
+     "mae": 72.9771,
+     "bias": 13.9979,
+     "mase": 2.2039,
+     "rmsse": 1.1561,
+     "coverage": null,
+     "mean_width": null
+    },
+    "r3_fast": {
+     "n": 480,
+     "mae": 63.4017,
+     "bias": -13.4364,
+     "mase": 1.4905,
+     "rmsse": 0.8351,
+     "coverage": null,
+     "mean_width": null
+    },
+    "r3_slow": {
+     "n": 480,
+     "mae": 65.2291,
+     "bias": -19.6308,
+     "mase": 1.5071,
+     "rmsse": 0.8409,
+     "coverage": null,
+     "mean_width": null
+    },
+    "seasonal_naive_52": {
+     "n": 480,
+     "mae": 107.0792,
+     "bias": -45.8292,
+     "mase": 3.2864,
+     "rmsse": 1.6352,
+     "coverage": null,
+     "mean_width": null
+    },
+    "theta": {
+     "n": 480,
+     "mae": 69.1104,
+     "bias": -12.8794,
+     "mase": 1.6063,
+     "rmsse": 0.8976,
+     "coverage": null,
+     "mean_width": null
+    },
+    "tsb": {
+     "n": 480,
+     "mae": 66.6099,
+     "bias": -19.1638,
+     "mase": 1.5496,
+     "rmsse": 0.8654,
+     "coverage": null,
+     "mean_width": null
+    }
+   }
+  },
+  "lumpy": {
+   "series": 107,
+   "candidates": [
+    "naive",
+    "seasonal_naive_52",
+    "ets",
+    "theta",
+    "ets_theta",
+    "moving_average_13",
+    "croston_sba",
+    "tsb",
+    "adida",
+    "imapa",
+    "lgbm_global",
+    "r3_fast",
+    "r3_slow"
+   ],
+   "selected": "r3_slow",
+   "reason": "r3_slow RMSSE 0.704 vs moving_average_13 0.7308 (-3.7%, guard +2%): combination used",
+   "baseline": "moving_average_13",
+   "combination": "r3_slow",
+   "guard_comparable": {
+    "moving_average_13": {
+     "n": 8560,
+     "mae": 42.4399,
+     "bias": 2.5853,
+     "mase": 1.4076,
+     "rmsse": 0.7308,
+     "coverage": null,
+     "mean_width": null
+    },
+    "r3_slow": {
+     "n": 8560,
+     "mae": 42.3825,
+     "bias": 8.0067,
+     "mase": 1.3342,
+     "rmsse": 0.704,
+     "coverage": null,
+     "mean_width": null
+    }
+   },
+   "comparable_population": {
+    "points": 8480,
+    "series": 106
+   },
+   "cv_comparable": {
+    "adida": {
+     "n": 8480,
+     "mae": 42.2617,
+     "bias": 3.9078,
+     "mase": 1.3432,
+     "rmsse": 0.7108,
+     "coverage": null,
+     "mean_width": null
+    },
+    "croston_sba": {
+     "n": 8480,
+     "mae": 41.8447,
+     "bias": 0.618,
+     "mase": 1.354,
+     "rmsse": 0.7195,
+     "coverage": null,
+     "mean_width": null
+    },
+    "ets": {
+     "n": 8480,
+     "mae": 43.2732,
+     "bias": 4.8948,
+     "mase": 1.3892,
+     "rmsse": 0.7268,
+     "coverage": null,
+     "mean_width": null
+    },
+    "ets_theta": {
+     "n": 8480,
+     "mae": 41.4125,
+     "bias": 4.1926,
+     "mase": 1.3717,
+     "rmsse": 0.7189,
+     "coverage": null,
+     "mean_width": null
+    },
+    "imapa": {
+     "n": 8480,
+     "mae": 42.3941,
+     "bias": 4.3154,
+     "mase": 1.3591,
+     "rmsse": 0.716,
+     "coverage": null,
+     "mean_width": null
+    },
+    "lgbm_global": {
+     "n": 8480,
+     "mae": 44.2334,
+     "bias": 14.2295,
+     "mase": 1.3635,
+     "rmsse": 0.7203,
+     "coverage": null,
+     "mean_width": null
+    },
+    "moving_average_13": {
+     "n": 8480,
+     "mae": 42.7877,
+     "bias": 2.6362,
+     "mase": 1.4163,
+     "rmsse": 0.7345,
+     "coverage": null,
+     "mean_width": null
+    },
+    "naive": {
+     "n": 8480,
+     "mae": 57.9159,
+     "bias": 7.2117,
+     "mase": 1.7726,
+     "rmsse": 0.9642,
+     "coverage": null,
+     "mean_width": null
+    },
+    "r3_fast": {
+     "n": 8480,
+     "mae": 41.185,
+     "bias": 7.5382,
+     "mase": 1.3386,
+     "rmsse": 0.704,
+     "coverage": null,
+     "mean_width": null
+    },
+    "r3_slow": {
+     "n": 8480,
+     "mae": 42.7293,
+     "bias": 8.0964,
+     "mase": 1.3422,
+     "rmsse": 0.7077,
+     "coverage": null,
+     "mean_width": null
+    },
+    "seasonal_naive_52": {
+     "n": 8480,
+     "mae": 48.2597,
+     "bias": 5.2649,
+     "mase": 1.7226,
+     "rmsse": 0.9683,
+     "coverage": null,
+     "mean_width": null
+    },
+    "theta": {
+     "n": 8480,
+     "mae": 45.3069,
+     "bias": 3.4905,
+     "mase": 1.3964,
+     "rmsse": 0.7323,
+     "coverage": null,
+     "mean_width": null
+    },
+    "tsb": {
+     "n": 8480,
+     "mae": 43.8174,
+     "bias": 5.7444,
+     "mase": 1.3949,
+     "rmsse": 0.7318,
+     "coverage": null,
+     "mean_width": null
+    }
+   }
+  }
+ },
+ "selected_by_segment": {
+  "smooth": "r3_fast",
+  "erratic": "r3_fast",
+  "intermittent": "r3_slow",
+  "lumpy": "r3_slow"
+ },
+ "demand_classes": {
+  "series": 1958,
+  "cut_offs": {
+   "adi": 1.32,
+   "cv2": 0.49
+  },
+  "count": {
+   "smooth": 997,
+   "erratic": 848,
+   "intermittent": 6,
+   "lumpy": 107,
+   "no_demand": 0
+  },
+  "share": {
+   "smooth": 0.5092,
+   "erratic": 0.4331,
+   "intermittent": 0.0031,
+   "lumpy": 0.0546,
+   "no_demand": 0.0
+  }
+ },
+ "demand_classes_sha256": "aea3097227a82212f026915afcd6b00bf955dd281aa4eea17424a3398914e5d5",
+ "rule1_shadow": {
+  "rule": "scale-rule-1",
+  "models": [
+   "naive",
+   "seasonal_naive_52",
+   "ets",
+   "theta",
+   "ets_theta"
+  ],
+  "selected": "ets_theta",
+  "reason": "MASE 0.7264 vs naive 0.9835 (26.1% better)",
+  "comparable_population": {
+   "points": 148860,
+   "series": 1868
+  }
+ },
+ "settings": {
+  "origins": 8,
+  "refit": 8,
+  "spacing": 1,
+  "ets_search": "restricted",
+  "context": null,
+  "issue_refit": true,
+  "intermittent_classes": [
+   "intermittent",
+   "lumpy",
+   "no_demand"
+  ]
+ },
+ "models": [
+  "naive",
+  "seasonal_naive_52",
+  "ets",
+  "theta",
+  "ets_theta",
+  "moving_average_13",
+  "croston_sba",
+  "tsb",
+  "adida",
+  "imapa",
+  "lgbm_global",
+  "r3_fast",
+  "r3_slow"
+ ],
+ "lgbm_objective": {
+  "objective": "tweedie",
+  "rule": "tweedie if every value >= 0, every value an integer and at least one zero (data published before the first backtest origin); else regression (L2)",
+  "nonnegative": true,
+  "integer": true,
+  "has_zeros": true,
+  "values": 999333,
+  "tweedie_variance_power": 1.1
+ },
+ "calendar": {
+  "frequency": "weekly",
+  "season": 52,
+  "horizon": 10,
+  "gap": 0
+ },
+ "origins": [
+  "2026-04-13",
+  "2026-04-20",
+  "2026-04-27",
+  "2026-05-04",
+  "2026-05-11",
+  "2026-05-18",
+  "2026-05-25",
+  "2026-06-01"
+ ],
+ "refit_at": [
+  0
+ ],
+ "uncertainty_policy": 9,
+ "rule2_shadow": {
+  "rule": "scale-rule-2",
+  "selected_by_segment": {
+   "smooth": "ets_theta",
+   "erratic": "ets_theta",
+   "intermittent": "lgbm_global",
+   "lumpy": "moving_average_13"
+  }
+ },
+ "accuracy_tier": "standard",
+ "calibration": "scale-calibration-v3",
+ "sha256": "cd1e09400b4882f8789e93d9170ee2c425a608cec1c23fc5a472ca765b6c90e8"
+}

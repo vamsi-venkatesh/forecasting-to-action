@@ -1,0 +1,23 @@
+{
+ "end": "2026-11-23",
+ "seal2_categories_note": "seal 2's category totals are the history forecast H (no own price for a category)",
+ "seal_categories": 42,
+ "seal_items": 1958,
+ "seal_items_with_zero_demand_in_all_scored_weeks": 33,
+ "seal_items_without_any_row_in_the_table": 0,
+ "warehouse": {
+  "item_weeks": 1629474,
+  "negative_bottles_removed": 1859.0,
+  "negative_item_weeks_set_to_zero": 261,
+  "rows_after_data_end_dropped": 0,
+  "source_rows": 34928026,
+  "source_sha256": "4ab8db5e6ac4f6195611cc69a3d493ac837d03e0261dfe98c1d8c19cb38db843"
+ },
+ "weeks_scored": [
+  "2026-10-26",
+  "2026-11-02",
+  "2026-11-09",
+  "2026-11-16",
+  "2026-11-23"
+ ]
+}

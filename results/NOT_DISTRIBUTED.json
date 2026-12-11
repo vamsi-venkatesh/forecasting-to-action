@@ -1,0 +1,81 @@
+{
+ "about": "Result files listed in run manifests that are not distributed in this repository. The run manifests are left unchanged (they record what each run produced); verify cannot pass on this repository in any case, because forecasts.parquet and the input data are not included.",
+ "files": {
+  "runs/iowa_factors2_seal2-802f62254670/scale_items/scale_issue_calibration.json": {
+   "sha256": "82742d30b62cb9674d500dfcd14013bc11d9838731640ef1984b3b957d48061e",
+   "reason": "working file over 8 MB"
+  },
+  "runs/iowa_leading_f7-037c3b22f6ff/points.csv": {
+   "sha256": "01d5e56d9579fd10725033736b9325982e615659929e36b00581125fd6427ae1",
+   "reason": "over 5 MB"
+  },
+  "runs/iowa_leading_main-d9d586e5567f/points.csv": {
+   "sha256": "8b59a4468ddf4f1267cca0124ab31b1fed77170d2be919ea8cf7ccc5ee4a94fd",
+   "reason": "over 5 MB"
+  },
+  "runs/iowa_ops_seal-b89b64284d5f/scale_categories/evaluation_forecasts.csv": {
+   "sha256": "307b0f2351502e9d78411618046ef2a35696db7a16b5a88b8a02bd4170f29af7",
+   "reason": "over 5 MB"
+  },
+  "runs/iowa_ops_seal-b89b64284d5f/scale_items/evaluation_forecasts.csv": {
+   "sha256": "c34f907d97c89161c3c2aadd41452c7c937fed2e3b7d715b81594e24dc1e6f95",
+   "reason": "working file over 8 MB"
+  },
+  "runs/iowa_ops_seal-b89b64284d5f/scale_items/prequential_ranges.csv": {
+   "sha256": "ddc743bf6353cab342181a45fc586910fe2853f8ae3ad250cde173a9976e1368",
+   "reason": "working file over 8 MB"
+  },
+  "runs/iowa_ops_seal-b89b64284d5f/scale_items/scale_issue_calibration.json": {
+   "sha256": "a58933437350d6913c3ebf83e672e9eb5e90019680c896f949f39a3fa2a48f12",
+   "reason": "working file over 8 MB"
+  },
+  "runs/rq1_early-a5fc20b6e0c6/forecasts_dev.csv": {
+   "sha256": "8619a9304ff2d01ab639b94479ceeef900349f0b074e9e4750b6cc8960955ba3",
+   "reason": "working file over 8 MB"
+  },
+  "runs/rq1_load_temp-155df5d10ad8/cost_zone_day.csv": {
+   "sha256": "402fde8423b1aca70209d08ff28c0d155306664e885616351eb97efd25906726",
+   "reason": "working file over 8 MB"
+  },
+  "runs/rq1_load_temp-155df5d10ad8/errors_zone_day.csv": {
+   "sha256": "1cc59db6899211336cfa149a1b2f154f05ec35822de091b5467ea2225fec28e8",
+   "reason": "working file over 8 MB"
+  },
+  "runs/rq1_load_temp_small-99b62bfaab08/cost_zone_day.csv": {
+   "sha256": "1a3fabc9899537f4b2aefb832421103783c40efa781b1a5dbb5a8b33d8aed343",
+   "reason": "holds GEFCom2012 load values (y_sum per zone and day); not redistributed"
+  },
+  "runs/rq1_m5_levels-21cc3786a730/rmsse_series_origin.csv": {
+   "sha256": "d9420ef7599bad6cb5cd170c6a98ddbe5ee444ff4adc68dc04d084e9a4342491",
+   "reason": "holds M5 dollar sales per series (column dollars); not redistributed"
+  },
+  "runs/rq1_m5_levels_check-cbc2cd3726a1/rmsse_series_origin.csv": {
+   "sha256": "716e1d724bce77cd679ad617b5832446d31db4d7ef30693dc62d0785af5e3dfe",
+   "reason": "holds M5 dollar sales per series (column dollars); not redistributed"
+  },
+  "runs/rq1_m5_levels_replication-e9905128a267/rmsse_series_origin.csv": {
+   "sha256": "407d2f3c3998739862dad40e26b235a9c002154b051a1d6bc230165bee720982",
+   "reason": "holds M5 dollar sales per series (column dollars); not redistributed"
+  },
+  "runs/rq1_m5_levels_small-c2ba08f69c48/rmsse_series_origin.csv": {
+   "sha256": "9efa5bb0278a36945e8817ebd400a5e25cec53c0b247221dda6d3967459157d4",
+   "reason": "holds M5 dollar sales per series (column dollars); not redistributed"
+  },
+  "runs/rq1_m5_snap_cost-9b75b4c253ec/cost_series_origin.csv": {
+   "sha256": "622cfa37177729b2adce806153a7675ec84fea9c016bc1ba9e5d554bfee1a251",
+   "reason": "over 5 MB; holds M5 source-series values (y_sum)"
+  },
+  "runs/rq1_m5_snap_cost-9b75b4c253ec/rmsse_series_origin.csv": {
+   "sha256": "d65fb939b567c018e6bd127e11f2fe65e27a47eaf09d9dd4ae6c3ed66ef0a26a",
+   "reason": "holds M5 dollar sales per series (column dollars); not redistributed"
+  },
+  "runs/rq1_m5_snap_cost_small-f64abd840928/cost_series_origin.csv": {
+   "sha256": "3e595d525d212d15d8884586dcfe6dcf15bf00052d38000d436d1c455e87ee1d",
+   "reason": "holds M5 sales values (y_sum per series and origin); not redistributed"
+  },
+  "runs/rq1_m5_snap_cost_small-f64abd840928/rmsse_series_origin.csv": {
+   "sha256": "9af4a0f59212fca1ff4c2c0c289d48be78c5817a50823aaacff6e848c6a48365",
+   "reason": "holds M5 dollar sales per series (column dollars); not redistributed"
+  }
+ }
+}

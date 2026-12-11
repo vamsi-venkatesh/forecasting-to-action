@@ -1,0 +1,135 @@
+{
+ "config_sha256": "9b75b4c253ec0e6af60646e2c77ea4e165d01f386add2ff711e2b19217a0e2a0",
+ "config_source": "<REPO>/forecast_worker/experiments/configs/rq1_m5_snap_cost.json",
+ "dataset": {
+  "id": "m5_levels",
+  "levels": [
+   "m5_level_node"
+  ],
+  "licence": "As m5 (same files, same checksums).",
+  "note": "M5 levels 1-9 (154 nodes for the full set), summed from all 30,490 item x store series (PROTOCOL \u00a718.1). RESERVED as m5: d_1942-d_1969 (2016-05-23..2016-06-19).",
+  "series_nodes": 154,
+  "source_url": "https://github.com/Nixtla/m5-forecasts/raw/main/datasets/m5.zip",
+  "subset": {}
+ },
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "rq1_m5_snap_cost",
+ "gap": {
+  "measured_gap": 0,
+  "measured_lag_days": 0.0
+ },
+ "git": {
+  "commit": "3f1a5a75dabb0cfdfe7c416c448b0c2a00531e44",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<THESIS_DATA_DIR>/m5/extracted/calendar.csv": "568d0fe5f41790142379698732908e4e57432c1c6396f3f59fb880a9c2b54231",
+  "<THESIS_DATA_DIR>/m5/extracted/sales_test_evaluation.csv": "73773250dd7f7464f7a1bf3a54874dc7fc8cbb49885cd0bf1efe09bf48fd930d",
+  "<THESIS_DATA_DIR>/m5/extracted/sales_train_evaluation.csv": "c21a519596680feb86f27a9e62f6c8b583f8be60c2c195f080ae8ca2990af2b7",
+  "<THESIS_DATA_DIR>/m5/extracted/sell_prices.csv": "5c7cf045b1abbdc8d5007809c40b3682c5216075937f93e2cef01caddc4a30d9",
+  "<THESIS_DATA_DIR>/m5/raw/m5.zip": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774"
+ },
+ "origins": [
+  "2015-02-01",
+  "2015-03-01",
+  "2015-03-29",
+  "2015-04-26",
+  "2015-05-24",
+  "2015-06-21",
+  "2015-07-19",
+  "2015-08-16",
+  "2015-09-13",
+  "2015-10-11",
+  "2015-11-08",
+  "2015-12-06",
+  "2016-01-03",
+  "2016-01-31",
+  "2016-02-28",
+  "2016-03-27",
+  "2016-04-24"
+ ],
+ "outputs": {
+  "arima_orders.jsonl": "d1f1a4178128257544aada2de45d78a8461deceb7cc315a468ec9522a67ef3f4",
+  "comparisons.csv": "f0c804b6443913533e7ea6ca2759c0b470bd80f461dfb17f656819d74ae052ac",
+  "cost_series_origin.csv": "622cfa37177729b2adce806153a7675ec84fea9c016bc1ba9e5d554bfee1a251",
+  "coverage.csv": "908749a4b809ce53c51ddecab0f63c4ee7bf97e362909531b41a6d818122d8c0",
+  "food_specific.csv": "d16103685f82ec2834aff7f89131dfcdba325e4ef2f126539b73a55d1d10f303",
+  "forecasts.parquet": "8c36c9552d4f7658c057581c6a485cbdef55b4c2c74605698cc485d69785fec9",
+  "lgbm_inner_scores.csv": "6f7b165fb5261a9feb412db4f460e366eccfcad67ef4c4eeea9f41aa1e19b9c2",
+  "metrics.csv": "3abd85cb5534edeca15f38e3b90bbfb990b30ffbf9f0b7d148d3cfcf4ba8189a",
+  "resolved_config.json": "8fade566efa1654d37c95e229dfb643e3f7bfded55548989831f70887121d706",
+  "results.json": "d8594406ba68c7a4a0131fe5177eafce68897bac3f328229425f1cecff2fb725",
+  "rmsse_series_origin.csv": "d65fb939b567c018e6bd127e11f2fe65e27a47eaf09d9dd4ae6c3ed66ef0a26a",
+  "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ },
+ "peak_rss_mb": 2343.7,
+ "population": {
+  "methods": 14,
+  "points_per_method": 61404,
+  "series": 129,
+  "series_origin_dropped": 0
+ },
+ "reserved": {
+  "development_end": "2016-05-22",
+  "final_record_sha256": null,
+  "opened": false,
+  "periods": 28,
+  "start": "2016-05-23"
+ },
+ "run": {
+  "tasks": {
+   "lgbm": 918,
+   "stat": 2193
+  },
+  "timing_seconds": {
+   "lgbm": 1286.8,
+   "lgbm_task_seconds_max": 50.3,
+   "lgbm_task_seconds_mean": 11.12,
+   "note": "resumed runs: task seconds are those of the run that fitted the task",
+   "prep": 0.2,
+   "seconds_per_fit": {
+    "arima": {
+     "max": 115.92,
+     "mean": 21.4,
+     "n": 2193
+    },
+    "arimax_s": {
+     "max": 141.19,
+     "mean": 24.93,
+     "n": 2193
+    },
+    "arimax_s~perm": {
+     "max": 140.97,
+     "mean": 25.5,
+     "n": 2193
+    },
+    "ets": {
+     "max": 4.38,
+     "mean": 0.71,
+     "n": 2193
+    }
+   },
+   "stat": 19953.4,
+   "stat_task_seconds_max": 317.23,
+   "stat_task_seconds_mean": 72.54,
+   "total_kind": 21291.5
+  },
+  "workers": 8
+ },
+ "started_utc": "2026-11-20T23:11:10+00:00",
+ "wall_seconds": 21295.97
+}

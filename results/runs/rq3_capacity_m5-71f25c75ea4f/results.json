@@ -1,0 +1,394 @@
+{
+ "base_level": 1.5,
+ "capacity_rule": {
+  "_rule": "C = round(level x D), D = sum of the items' 28-day mean sales visible at the window's first decision; O = round(0.5 x C), hard cap; overtime 2 per unit",
+  "base_level": 1.5,
+  "levels": [
+   2.0,
+   1.5,
+   1.25
+  ],
+  "overtime_cost": 2.0,
+  "overtime_fraction": 0.5
+ },
+ "capacity_used": [
+  {
+   "D_units_per_day": 374.46428571428567,
+   "level": 2.0,
+   "overtime_capacity": 374.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 749.0,
+   "window": "w1"
+  },
+  {
+   "D_units_per_day": 374.46428571428567,
+   "level": 1.5,
+   "overtime_capacity": 281.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 562.0,
+   "window": "w1"
+  },
+  {
+   "D_units_per_day": 374.46428571428567,
+   "level": 1.25,
+   "overtime_capacity": 234.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 468.0,
+   "window": "w1"
+  },
+  {
+   "D_units_per_day": 364.03571428571433,
+   "level": 2.0,
+   "overtime_capacity": 364.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 728.0,
+   "window": "w2"
+  },
+  {
+   "D_units_per_day": 364.03571428571433,
+   "level": 1.5,
+   "overtime_capacity": 273.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 546.0,
+   "window": "w2"
+  },
+  {
+   "D_units_per_day": 364.03571428571433,
+   "level": 1.25,
+   "overtime_capacity": 228.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 455.0,
+   "window": "w2"
+  },
+  {
+   "D_units_per_day": 351.8571428571429,
+   "level": 2.0,
+   "overtime_capacity": 352.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 704.0,
+   "window": "w3"
+  },
+  {
+   "D_units_per_day": 351.8571428571429,
+   "level": 1.5,
+   "overtime_capacity": 264.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 528.0,
+   "window": "w3"
+  },
+  {
+   "D_units_per_day": 351.8571428571429,
+   "level": 1.25,
+   "overtime_capacity": 220.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 440.0,
+   "window": "w3"
+  },
+  {
+   "D_units_per_day": 463.2857142857143,
+   "level": 2.0,
+   "overtime_capacity": 464.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 927.0,
+   "window": "w4"
+  },
+  {
+   "D_units_per_day": 463.2857142857143,
+   "level": 1.5,
+   "overtime_capacity": 348.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 695.0,
+   "window": "w4"
+  },
+  {
+   "D_units_per_day": 463.2857142857143,
+   "level": 1.25,
+   "overtime_capacity": 290.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 579.0,
+   "window": "w4"
+  }
+ ],
+ "caveat": "STATED SIMULATION INPUTS: M5 records no stock, costs, lead times, pack sizes, budgets or storage; every such value here is an assumption set in the config. Observed M5 sales are censored by stockouts and are used as demand ONLY under that caveat: a policy cannot sell more than the historical sales path, and sales lost in history are invisible. All savings are simulated savings on development data.",
+ "item_rule": "P3a rule (selling since before the training window, random.Random(seed).sample) applied to the earliest window's training start; the same items in every window",
+ "kind": "rq3_capacity",
+ "max_conservation_error_units": 0.0,
+ "ordering_checks_by_level": {
+  "1.25": {
+   "w1": {
+    "cheapest_deployable": "quantile_cycle|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   },
+   "w2": {
+    "cheapest_deployable": "point|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   },
+   "w3": {
+    "cheapest_deployable": "point|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   },
+   "w4": {
+    "cheapest_deployable": "point|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   }
+  },
+  "1.5": {
+   "w1": {
+    "cheapest_deployable": "quantile_cycle|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   },
+   "w2": {
+    "cheapest_deployable": "point|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   },
+   "w3": {
+    "cheapest_deployable": "point|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   },
+   "w4": {
+    "cheapest_deployable": "point|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   }
+  },
+  "2": {
+   "w1": {
+    "cheapest_deployable": "quantile_cycle|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   },
+   "w2": {
+    "cheapest_deployable": "point|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   },
+   "w3": {
+    "cheapest_deployable": "point|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   },
+   "w4": {
+    "cheapest_deployable": "point|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   }
+  },
+  "none": {
+   "w1": {
+    "cheapest_deployable": "quantile_cycle|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   },
+   "w2": {
+    "cheapest_deployable": "point|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   },
+   "w3": {
+    "cheapest_deployable": "point|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   },
+   "w4": {
+    "cheapest_deployable": "point|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": true
+   }
+  }
+ },
+ "series": 300,
+ "series_eligible_in_earliest_window": 777,
+ "stated_inputs": {
+  "base": {
+   "lead_time": 7,
+   "shortage_to_holding": 10
+  },
+  "holding_cost": 1.0,
+  "order_cost": 5.0,
+  "review_period": 7,
+  "safety_k": 1.0
+ },
+ "violations_capacity_periods": 0,
+ "window_spacing_days": 105,
+ "windows": [
+  {
+   "decision_origins": [
+    "2015-04-06",
+    "2015-04-13",
+    "2015-04-20",
+    "2015-04-27",
+    "2015-05-04",
+    "2015-05-11",
+    "2015-05-18",
+    "2015-05-25",
+    "2015-06-01",
+    "2015-06-08",
+    "2015-06-15",
+    "2015-06-22"
+   ],
+   "forecast_cutoffs": [
+    "2015-01-21",
+    "2015-06-22",
+    153
+   ],
+   "last_target": "2015-07-12",
+   "lgbm_chosen": {
+    "lags": "weekly",
+    "params": "shallow",
+    "transform": "log1p"
+   },
+   "sim_end": "2015-06-28",
+   "sim_start": "2015-04-06",
+   "train_start": "2013-01-21",
+   "window": "w1"
+  },
+  {
+   "decision_origins": [
+    "2015-07-20",
+    "2015-07-27",
+    "2015-08-03",
+    "2015-08-10",
+    "2015-08-17",
+    "2015-08-24",
+    "2015-08-31",
+    "2015-09-07",
+    "2015-09-14",
+    "2015-09-21",
+    "2015-09-28",
+    "2015-10-05"
+   ],
+   "forecast_cutoffs": [
+    "2015-05-06",
+    "2015-10-05",
+    153
+   ],
+   "last_target": "2015-10-25",
+   "lgbm_chosen": {
+    "lags": "weekly",
+    "params": "shallow",
+    "transform": "log1p"
+   },
+   "sim_end": "2015-10-11",
+   "sim_start": "2015-07-20",
+   "train_start": "2013-05-06",
+   "window": "w2"
+  },
+  {
+   "decision_origins": [
+    "2015-11-02",
+    "2015-11-09",
+    "2015-11-16",
+    "2015-11-23",
+    "2015-11-30",
+    "2015-12-07",
+    "2015-12-14",
+    "2015-12-21",
+    "2015-12-28",
+    "2016-01-04",
+    "2016-01-11",
+    "2016-01-18"
+   ],
+   "forecast_cutoffs": [
+    "2015-08-19",
+    "2016-01-18",
+    153
+   ],
+   "last_target": "2016-02-07",
+   "lgbm_chosen": {
+    "lags": "weekly",
+    "params": "shallow",
+    "transform": "log1p"
+   },
+   "sim_end": "2016-01-24",
+   "sim_start": "2015-11-02",
+   "train_start": "2013-08-19",
+   "window": "w3"
+  },
+  {
+   "decision_origins": [
+    "2016-02-15",
+    "2016-02-22",
+    "2016-02-29",
+    "2016-03-07",
+    "2016-03-14",
+    "2016-03-21",
+    "2016-03-28",
+    "2016-04-04",
+    "2016-04-11",
+    "2016-04-18",
+    "2016-04-25",
+    "2016-05-02"
+   ],
+   "forecast_cutoffs": [
+    "2015-12-02",
+    "2016-05-02",
+    153
+   ],
+   "last_target": "2016-05-22",
+   "lgbm_chosen": {
+    "lags": "weekly",
+    "params": "shallow",
+    "transform": "log1p"
+   },
+   "sim_end": "2016-05-08",
+   "sim_start": "2016-02-15",
+   "train_start": "2013-12-02",
+   "window": "w4"
+  }
+ ]
+}

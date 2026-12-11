@@ -1,0 +1,75 @@
+{
+ "config": {
+  "categories": "history forecast H (no own price for a category)",
+  "data_end": "2026-10-19",
+  "driver": "H+P",
+  "driver_spec": {
+   "p": "real"
+  },
+  "horizon": 10,
+  "name": "iowa_factors2_seal2",
+  "protocol": "PROTOCOL_IOWA_OPS.md addition D11 Part A (commit 16c7b87), live test",
+  "selected_sha256": "3a3e9a12a8782341d250ee45ca72b558b37bb39e22f620106f6dad69cf7063ed",
+  "system": {
+   "answers": {
+    "missing_weeks": "zero",
+    "quantity_columns": {
+     "qty": "units"
+    }
+   },
+   "frequency": "weekly",
+   "gap": 0,
+   "holdout": 10,
+   "horizon": 10
+  },
+  "weeks": [
+   "2026-10-26",
+   "2026-12-28"
+  ]
+ },
+ "config_sha256": "802f6225467068b53741428abe2511eaf997afcca33450754aab6ebbe2906653",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "iowa_factors2_seal2",
+ "git": {
+  "commit": "fcc44cd0aec2e8ec078507a01096d3a0493a96d1",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<REPO>/forecast_worker/experiments/configs/iowa_factors2_selected.json": "3a3e9a12a8782341d250ee45ca72b558b37bb39e22f620106f6dad69cf7063ed",
+  "<IOWA_DATA_DIR>/derived/item_attributes.parquet": "8f35b38107a8849947e543494a6c0ff075a952b1a1fa3b46ca9f2e8067ca749a",
+  "<IOWA_DATA_DIR>/derived/warehouse_weekly_item.parquet": "d42cda3627405b1c086fa6fc26d748b85ef71aa6914acf2c47b028d824c2b603",
+  "<IOWA_DATA_DIR>/derived/weekly_store_item.parquet": "17b6718d70c234b2e7d2ffe5b6955c56ad61f9876230b46408ec2aa5d37af5a3"
+ },
+ "outputs": {
+  "factor_table.parquet": "8e02712f07b212e61a68e7a2fee1941f78788fd7bbd91fb611b561ef3c9df572",
+  "scale_categories/evaluation_report.json": "9e9f60a748ba77398e9d9e5c9fb16cc8c5180d62c236b6cbbb81cffdb3a9888d",
+  "scale_categories/issued_forecast.csv": "42ea322f8e54bed45b895ec56c9ac6d0205e422536d2d96e3bcc011ac15a61f5",
+  "scale_categories/scale_issue_calibration.json": "4d13756c39b238d418d5a1011eb8955c5e94cf76d3cee25bdc60e571f9c1450a",
+  "scale_categories/scale_timing.json": "7568e2bc57443eb32c5f1eb644bcbdfab06d0995787c8f43153f25190c74e583",
+  "scale_categories/selection_frozen.json": "73f3c179053c95d22747cda935d3269c422772db5b28f784fc6cb9e4a0bffbbd",
+  "scale_items/evaluation_report.json": "bd2384168e1d2384e2f4766485f1efce9568bfcb79d7920fd294d84ca34c43b6",
+  "scale_items/issued_forecast.csv": "1f98ba8fcc366f3f83d0f9f2a26f4bb3908f6db94ceb606d941f995ee4036bd6",
+  "scale_items/scale_issue_calibration.json": "82742d30b62cb9674d500dfcd14013bc11d9838731640ef1984b3b957d48061e",
+  "scale_items/scale_timing.json": "a709907e354d437c776bc97670d06923f8da69cbfcde92a6fcb3deb06623ce1f",
+  "scale_items/selection_frozen.json": "cd063ffd1c85308e589e8bec6a3b132a84301b7a38173bf9675e85996efc0e98",
+  "seal_summary.json": "fe9ea388a13465b2a03aa1ba017b73a37bc10765ce07afdfc13fb0c4debe0bf3",
+  "sealed_forecast_driver.parquet": "eeecc9f261677b1c21c19e567231c2db156675e28ad073ec16774d1efd5737e6"
+ },
+ "peak_rss_mb": 1403.6,
+ "started_utc": "2026-11-18T22:28:57+00:00",
+ "wall_seconds": 245.92
+}

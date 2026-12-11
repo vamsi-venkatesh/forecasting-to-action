@@ -1,0 +1,287 @@
+{
+ "ana": {
+  "cat": "ana",
+  "chain": {
+   "chain_price_missing_share": 0.03672782874617737,
+   "chain_ratio_missing_share": 0.00013761467889908258
+  },
+  "cleaning": {
+   "prices_not_positive": 4201483,
+   "prices_outlier": 4,
+   "rows_after_duplicates": 7241655,
+   "rows_ok": 7241655,
+   "rows_raw": 7339217,
+   "sale_codes": {
+    "": 6979032,
+    "B": 220616,
+    "C": 2232,
+    "G": 387,
+    "S": 39388
+   }
+  },
+  "deal_code_share": {
+   "deal_B": 0.05302778700321045,
+   "deal_C": 0.0,
+   "deal_S": 0.022394078853726813
+  },
+  "deal_lift_ratio": 2.0554811625540803,
+  "deal_share": 0.07542186585693726,
+  "exchange_fixed_points": {
+   "1": 9,
+   "2": 9,
+   "3": 9
+  },
+  "item_stores_total": 40775,
+  "mean_units_deal_weeks": 13.721115537848606,
+  "mean_units_other_weeks": 6.675378878587801,
+  "missing_series_weeks": 2169,
+  "missing_target_points": 4,
+  "name": "analgesics",
+  "price_change_share": 0.16371716404927963,
+  "series_kept": 300,
+  "series_weeks": 65400,
+  "valid_series_weeks": 63231,
+  "weeks": [
+   156,
+   373
+  ]
+ },
+ "bjc": {
+  "cat": "bjc",
+  "chain": {
+   "chain_price_missing_share": 0.05998470948012232,
+   "chain_ratio_missing_share": 0.0
+  },
+  "cleaning": {
+   "prices_not_positive": 1829040,
+   "prices_outlier": 7,
+   "rows_after_duplicates": 6124009,
+   "rows_ok": 6124009,
+   "rows_raw": 6222806,
+   "sale_codes": {
+    "": 5281725,
+    "B": 718577,
+    "C": 516,
+    "G": 3014,
+    "S": 120177
+   }
+  },
+  "deal_code_share": {
+   "deal_B": 0.13823348135973576,
+   "deal_C": 0.0,
+   "deal_S": 0.06537920571455663
+  },
+  "deal_lift_ratio": 2.7167196656007193,
+  "deal_share": 0.2036126870742924,
+  "exchange_fixed_points": {
+   "1": 11,
+   "2": 11,
+   "3": 11
+  },
+  "item_stores_total": 36656,
+  "mean_units_deal_weeks": 127.13388699161752,
+  "mean_units_other_weeks": 46.796836862262616,
+  "missing_series_weeks": 2123,
+  "missing_target_points": 4,
+  "name": "bottled juice",
+  "price_change_share": 0.364476824122509,
+  "series_kept": 300,
+  "series_weeks": 65400,
+  "valid_series_weeks": 63277,
+  "weeks": [
+   156,
+   373
+  ]
+ },
+ "che": {
+  "cat": "che",
+  "chain": {
+   "chain_price_missing_share": 0.038073394495412846,
+   "chain_ratio_missing_share": 0.0
+  },
+  "cleaning": {
+   "prices_not_positive": 2498538,
+   "prices_outlier": 54,
+   "rows_after_duplicates": 9250866,
+   "rows_ok": 9250866,
+   "rows_raw": 9427395,
+   "sale_codes": {
+    "": 7900828,
+    "B": 992378,
+    "C": 16984,
+    "G": 3405,
+    "L": 132367,
+    "M": 725,
+    "N": 1070,
+    "S": 203109
+   }
+  },
+  "deal_code_share": {
+   "deal_B": 0.19247955885149268,
+   "deal_C": 0.0003486087342333777,
+   "deal_S": 0.1192558788109273
+  },
+  "deal_lift_ratio": 2.0399267963107683,
+  "deal_share": 0.3120840463966534,
+  "exchange_fixed_points": {
+   "1": 10,
+   "2": 10,
+   "3": 10
+  },
+  "item_stores_total": 47249,
+  "mean_units_deal_weeks": 270.0047727849708,
+  "mean_units_other_weeks": 132.36003040563887,
+  "missing_series_weeks": 2292,
+  "missing_target_points": 152,
+  "name": "cheese",
+  "price_change_share": 0.5691671420422133,
+  "series_kept": 300,
+  "series_weeks": 65400,
+  "valid_series_weeks": 63108,
+  "weeks": [
+   156,
+   373
+  ]
+ },
+ "fre": {
+  "cat": "fre",
+  "chain": {
+   "chain_price_missing_share": 0.03799694189602446,
+   "chain_ratio_missing_share": 0.0003975535168195719
+  },
+  "cleaning": {
+   "prices_not_positive": 4267495,
+   "prices_outlier": 65,
+   "rows_after_duplicates": 11439570,
+   "rows_ok": 11439570,
+   "rows_raw": 11663663,
+   "sale_codes": {
+    "": 10082784,
+    "B": 885109,
+    "C": 1070,
+    "G": 9698,
+    "S": 460909
+   }
+  },
+  "deal_code_share": {
+   "deal_B": 0.09245993297012246,
+   "deal_C": 0.0,
+   "deal_S": 0.08208777419508553
+  },
+  "deal_lift_ratio": 3.6382410659911386,
+  "deal_share": 0.174547707165208,
+  "exchange_fixed_points": {
+   "1": 25,
+   "2": 25,
+   "3": 25
+  },
+  "item_stores_total": 67383,
+  "mean_units_deal_weeks": 120.18300118300118,
+  "mean_units_other_weeks": 33.03327047413793,
+  "missing_series_weeks": 2443,
+  "missing_target_points": 1261,
+  "name": "frozen entrees",
+  "price_change_share": 0.31307082611941484,
+  "series_kept": 300,
+  "series_weeks": 65400,
+  "valid_series_weeks": 62957,
+  "weeks": [
+   156,
+   373
+  ]
+ },
+ "sdr": {
+  "cat": "sdr",
+  "chain": {
+   "chain_price_missing_share": 0.08015290519877676,
+   "chain_ratio_missing_share": 0.008149847094801222
+  },
+  "cleaning": {
+   "prices_not_positive": 6735190,
+   "prices_outlier": 495,
+   "rows_after_duplicates": 17476933,
+   "rows_ok": 17476933,
+   "rows_raw": 17730501,
+   "sale_codes": {
+    "": 14053282,
+    "B": 1651412,
+    "C": 39437,
+    "G": 71885,
+    "S": 1660917
+   }
+  },
+  "deal_code_share": {
+   "deal_B": 0.12971099004681036,
+   "deal_C": 0.0008147875960570671,
+   "deal_S": 0.2599172431422044
+  },
+  "deal_lift_ratio": 2.3420766451675212,
+  "deal_share": 0.3904430207850718,
+  "exchange_fixed_points": {
+   "1": 9,
+   "2": 9,
+   "3": 9
+  },
+  "item_stores_total": 112017,
+  "mean_units_deal_weeks": 390.17177462252954,
+  "mean_units_other_weeks": 166.59223148293756,
+  "missing_series_weeks": 2807,
+  "missing_target_points": 84,
+  "name": "soft drinks",
+  "price_change_share": 0.6674867796718483,
+  "series_kept": 300,
+  "series_weeks": 65400,
+  "valid_series_weeks": 62593,
+  "weeks": [
+   156,
+   373
+  ]
+ },
+ "sna": {
+  "cat": "sna",
+  "chain": {
+   "chain_price_missing_share": 0.07027522935779816,
+   "chain_ratio_missing_share": 3.0581039755351684e-05
+  },
+  "cleaning": {
+   "prices_not_positive": 1839296,
+   "prices_outlier": 18,
+   "rows_after_duplicates": 5326861,
+   "rows_ok": 5326861,
+   "rows_raw": 5427491,
+   "sale_codes": {
+    "": 4537941,
+    "B": 659114,
+    "C": 1465,
+    "G": 2862,
+    "S": 125479
+   }
+  },
+  "deal_code_share": {
+   "deal_B": 0.10834784322743848,
+   "deal_C": 0.0,
+   "deal_S": 0.08517034068136273
+  },
+  "deal_lift_ratio": 2.0774422696324137,
+  "deal_share": 0.1935181839088012,
+  "exchange_fixed_points": {
+   "1": 14,
+   "2": 14,
+   "3": 14
+  },
+  "item_stores_total": 30603,
+  "mean_units_deal_weeks": 73.5553857906799,
+  "mean_units_other_weeks": 35.406705093997594,
+  "missing_series_weeks": 4522,
+  "missing_target_points": 600,
+  "name": "snack crackers",
+  "price_change_share": 0.33696902000722756,
+  "series_kept": 300,
+  "series_weeks": 65400,
+  "valid_series_weeks": 60878,
+  "weeks": [
+   156,
+   373
+  ]
+ }
+}

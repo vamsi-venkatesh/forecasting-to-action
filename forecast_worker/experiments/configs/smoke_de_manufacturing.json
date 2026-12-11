@@ -1,0 +1,11 @@
+{
+ "name": "smoke-de-manufacturing",
+ "dataset": {"id": "de_manufacturing"},
+ "frequency": "monthly",
+ "horizons": [1, 3, 6, 12],
+ "origins": {"count": 12, "spacing": 3},
+ "gap": 1,
+ "models": ["naive", "seasonal_naive", "ets"],
+ "metrics": ["mae", "mase", "rmsse", "scaled_bias", "skill_mase_vs_snaive", "coverage_80"],
+ "seed": 20261112
+}

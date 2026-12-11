@@ -94,4 +94,3 @@ def rule_classify(text: str) -> dict:
 
 def parse_time(s: str) -> datetime:
     return datetime.fromisoformat(s)
-

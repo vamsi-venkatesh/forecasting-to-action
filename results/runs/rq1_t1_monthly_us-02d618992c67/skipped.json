@@ -1,0 +1,2174 @@
+[
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2016-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2016-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2016-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2016-10-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2017-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2017-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2017-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2017-10-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2018-01-01",
+  "series": "RSCCASN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2018-07-01",
+  "series": "RSCCASN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2019-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2019-10-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2020-01-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2020-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2020-10-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-01-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-04-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-04-01",
+  "series": "RSEASN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-04-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-07-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-07-01",
+  "series": "RSEASN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-07-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-07-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-07-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-10-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2022-01-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2022-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2022-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2022-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2022-10-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2023-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2023-04-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2023-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2023-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2023-07-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2023-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2023-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 1,
+  "origin": "2024-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-01-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-04-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-04-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-04-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-10-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2017-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2017-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2018-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2018-04-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2018-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2018-07-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2018-10-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2018-10-01",
+  "series": "RSDBSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2018-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2019-01-01",
+  "series": "RSDBSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2019-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2019-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2019-10-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2019-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2020-01-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2020-10-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2020-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2021-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2021-04-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2021-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2021-04-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2021-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2021-10-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2022-01-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2022-04-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2022-04-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2022-07-01",
+  "series": "RSCCASN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2022-07-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2022-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2022-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2023-01-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2023-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2023-04-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2023-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2023-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2023-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2024-01-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2024-01-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 12,
+  "origin": "2024-04-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2016-01-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2016-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2016-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2016-04-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2016-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2016-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2016-10-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2017-01-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2017-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2017-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2017-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2017-07-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2017-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2017-10-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2018-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2018-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-01-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-01-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-04-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-07-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-07-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-10-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-10-01",
+  "series": "RSDBSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-10-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2020-01-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2020-01-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2020-07-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2020-07-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2020-10-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2020-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2020-10-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-01-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-04-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-04-01",
+  "series": "RSEASN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-04-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-07-01",
+  "series": "RSEASN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-07-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-10-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2022-01-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2022-01-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2022-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2022-07-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2022-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2022-10-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2022-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2023-01-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2023-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2023-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2023-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2023-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2024-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2024-04-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2024-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 3,
+  "origin": "2024-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2016-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2016-10-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2017-01-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2017-04-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2017-07-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2017-10-01",
+  "series": "RSDBSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2017-10-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2018-10-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2019-04-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2019-07-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2019-07-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2020-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2020-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-01-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-04-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-04-01",
+  "series": "RSEASN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-04-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-10-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-10-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-01-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-01-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-04-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2023-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2023-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2023-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2023-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2024-01-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2024-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2024-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: Inadmissible",
+  "horizon": 6,
+  "origin": "2024-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:oracle: ValueError",
+  "horizon": 1,
+  "origin": "2024-04-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2016-10-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2017-01-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2017-04-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2017-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2018-10-01",
+  "series": "RSCCASN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2019-01-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2019-01-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2019-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2019-04-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2019-07-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2019-10-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2019-10-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2019-10-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2020-01-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2020-07-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2020-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2020-10-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2020-10-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-01-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-01-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-04-01",
+  "series": "RSEASN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-07-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-07-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-10-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2021-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2022-01-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2022-01-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2022-04-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2022-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2022-04-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2022-07-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2022-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2022-10-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2022-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2023-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2023-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2023-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2023-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2024-01-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2024-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2024-04-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2024-04-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2024-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2024-07-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 1,
+  "origin": "2024-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-01-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-01-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-01-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-04-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-04-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-07-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2016-10-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2017-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2017-04-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2017-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2018-01-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2018-01-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2018-04-01",
+  "series": "RSDBSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2018-07-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2018-07-01",
+  "series": "RSDBSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2018-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2019-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2019-01-01",
+  "series": "RSNSRN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2019-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2019-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2020-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2020-07-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2020-10-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2020-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2021-04-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2021-07-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2021-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2022-01-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2022-04-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2022-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2023-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2023-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2023-10-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2023-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2024-01-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 12,
+  "origin": "2024-04-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2016-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2016-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2016-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2016-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2017-07-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2017-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2017-10-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2017-10-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2017-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2018-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2018-10-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2018-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2018-10-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-01-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-04-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-07-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-10-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2019-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2020-07-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2020-10-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2020-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2020-10-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-04-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-04-01",
+  "series": "RSEASN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-07-01",
+  "series": "RSEASN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-07-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-10-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2021-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2022-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2022-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2022-07-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2022-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2023-01-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2023-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2023-07-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2023-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2023-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2024-01-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2024-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2024-04-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2024-04-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 3,
+  "origin": "2024-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2016-01-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2016-01-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2016-07-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2017-01-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2017-01-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2018-01-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2019-04-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2019-10-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2020-07-01",
+  "series": "RSAFSNA"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-04-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-04-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-07-01",
+  "series": "RSEASN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-07-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-07-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-10-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-10-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-10-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-10-01",
+  "series": "RSGMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2021-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-01-01",
+  "series": "RSFHFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-01-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-04-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-04-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-07-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-07-01",
+  "series": "RSGASSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-10-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2022-10-01",
+  "series": "RSSGHBMSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2023-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2023-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2023-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2023-10-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2023-10-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2024-01-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2024-04-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: Inadmissible",
+  "horizon": 6,
+  "origin": "2024-07-01",
+  "series": "RSMVPDN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: ValueError",
+  "horizon": 1,
+  "origin": "2021-04-01",
+  "series": "RSFSDPN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: ValueError",
+  "horizon": 1,
+  "origin": "2021-04-01",
+  "series": "RSXFSN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: ValueError",
+  "horizon": 12,
+  "origin": "2020-07-01",
+  "series": "RSCCASN"
+ },
+ {
+  "event": "fallback_fit dr:realtime: ValueError",
+  "horizon": 6,
+  "origin": "2022-01-01",
+  "series": "RSFSDPN"
+ }
+]

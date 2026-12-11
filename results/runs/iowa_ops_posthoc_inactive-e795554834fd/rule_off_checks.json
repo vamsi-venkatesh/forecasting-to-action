@@ -1,0 +1,9 @@
+{
+ "tuning_rule_off_curve_equals_recorded": true,
+ "year1_rule_off_accuracy_equals_recorded": true,
+ "year1_rule_off_comparisons_equal_recorded": true,
+ "year1_rule_off_curve_equals_recorded": true,
+ "year2_rule_off_accuracy_equals_recorded": true,
+ "year2_rule_off_comparisons_equal_recorded": true,
+ "year2_rule_off_curve_equals_recorded": true
+}

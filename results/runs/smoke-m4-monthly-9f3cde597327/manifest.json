@@ -1,0 +1,73 @@
+{
+ "config_sha256": "9f3cde59732745f095a41db2bb51674fb982b63d25353b05abe5363481a644e1",
+ "config_source": "<REPO>/forecast_worker/experiments/configs/smoke_m4_monthly.json",
+ "dataset": {
+  "id": "m4_monthly",
+  "levels": [
+   "series"
+  ],
+  "licence": "No licence file in the Mcompetitions/M4-methods repository (GitHub API: none). Published by the M4 organisers for research use (Makridakis et al. 2020, IJF 36(1)); cite the paper. Unverified beyond that.",
+  "note": "RESERVED = the official M4 18-month test block of every series (rebased dates 2018-07..2019-12). Sample drawn only from the dev pool (sealed calibration IDs excluded). The dev pool's test values were already read once in Oct 2026 development (Monthly-test-DEV-ONLY.csv).",
+  "series_nodes": 1000,
+  "source_url": "https://raw.githubusercontent.com/Mcompetitions/M4-methods/master/Dataset/",
+  "subset": {
+   "n_series": 1000,
+   "seed": 20261112
+  }
+ },
+ "environment": {
+  "PyYAML": "6.0.3",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1"
+ },
+ "experiment": "smoke-m4-monthly",
+ "gap": {
+  "measured_gap": 0,
+  "measured_lag_days": 0.0
+ },
+ "git": {
+  "commit": "0da51881b4b4a5f8326e33870b275236d7cf3db3",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<THESIS_DATA_DIR>/m4/dev-pool.json": "58a58eaa5aa06593f522bf2605bb59e0104ad6b7553b5851dbf446a765288ff0",
+  "<THESIS_DATA_DIR>/m4/raw/M4-info.csv": "26a75cc9b9f65e351b39b0bdbb7e3464ac837df0baf541ab55abdd2ba1a14c88",
+  "<THESIS_DATA_DIR>/m4/raw/Monthly-test.csv": "5e3538bf23b4a09f4078180c3e2b34859f0382e1c4f22564affc1797e8f3f48f",
+  "<THESIS_DATA_DIR>/m4/raw/Monthly-train.csv": "63aaa56198b4a22279a2fec541f56921f3bed6d8e0f84e550206df9276f2e9b9"
+ },
+ "origins": [
+  "2016-06-01",
+  "2016-12-01",
+  "2017-06-01"
+ ],
+ "outputs": {
+  "forecasts.parquet": "623f3b066b7c23e9d7e0a284302c255a244a7b4fb1a07bd581ba829242678f38",
+  "metrics.csv": "35b33c1501a2a6d37d515be7df88c602d7837ce7dc98cd1c58c4f7382c0de2d9",
+  "resolved_config.json": "2ecfb64c575fe438dc787faf698ea3addb64d9077746a37b613a2536c803eb7c",
+  "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ },
+ "peak_rss_mb": 284.7,
+ "population": {
+  "models": 3,
+  "points_like_for_like": 36000,
+  "points_total": 36000,
+  "points_undefined_scale": 0
+ },
+ "reserved": {
+  "development_end": "2018-06-01",
+  "final_record_sha256": null,
+  "opened": false,
+  "periods": 18,
+  "start": "2018-07-01"
+ },
+ "started_utc": "2026-11-12T15:14:15+00:00",
+ "wall_seconds": 405.84
+}

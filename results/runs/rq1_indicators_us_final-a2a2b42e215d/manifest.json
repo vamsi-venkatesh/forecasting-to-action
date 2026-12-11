@@ -1,0 +1,93 @@
+{
+ "config_sha256": "a2a2b42e215d755de5bd21531ed770ec0fc15d9512131fa9f5529e14f693e2be",
+ "config_source": "<REPO>/forecast_worker/experiments/configs/final_rq1_indicators_us.json",
+ "dataset": {
+  "id": "us_retail_alfred",
+  "levels": [
+   "series"
+  ],
+  "licence": "FRED/ALFRED: source-specific rights (Census Bureau data are US public domain); St. Louis Fed API terms of use https://fred.stlouisfed.org/docs/api/terms_of_use.html",
+  "note": "13 NSA advance retail series 1992-01..2026-09 (vintages retrieved 2026-11-13; components have vintages only from 2013-05-13, RSAFSNA from 2001-06-13). RESERVED = last 12 reference months 2025-10..2026-09.",
+  "series_nodes": 13,
+  "source_url": "https://api.stlouisfed.org/fred/series/observations (ALFRED vintages, output_type=1)",
+  "subset": {}
+ },
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "rq1_indicators_us_final",
+ "gap": {
+  "measured_gap": 2,
+  "measured_lag_days": 46.0
+ },
+ "git": {
+  "commit": "81d2e833fa21ed9168255401947c7ac719d2fbef",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/CPIAUCNS.p00.json": "9f0871b1d7575af35e0882095c17d753386d567b28a4404ff720b80a7a2bf6c4",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/INDPRO.p00.json": "03a1b7585a0c4d6bcd5f1963f6ee3b0b6829212774c8411049ce08acb478fbad",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/INDPRO.p01.json": "88b17cf5aa3de3570687258a67bec3f04bf8694e6ed7c6f51fd2b8cf3aee60fb",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/UMCSENT.p00.json": "c2cded491ad3b2bb9530c1580ee5747e15d248e5b196f9fc786dc7824d7864d5",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/UNRATE.p00.json": "77250a328a302ff7e67a6dafad1f75233f10bec58fb5b671e544352beb2705a7",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSAFSNA.p00.json": "091cdcd6f967d90c0bfae7cb41ed32dc4c49bb46073fbf7cb86eacf72119b020",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSCCASN.p00.json": "26c2b755c643dbff3eb9fb0f8988affbe5ca665fbb83a32f1243a491d88a8f15",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSDBSN.p00.json": "f8dc60b94e8256b9480d9b1fa777bcfef99c4195473ce741005f39ef8af64a2e",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSEASN.p00.json": "1a9dc57ff3ee0a064a1839c55802bb5243a29f909e5d845513c878cabe139b2c",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSFHFSN.p00.json": "f080854520420641677f5c9c702324e99a0b4f4dbc1339a17f3c50670d9b4e2f",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSFSDPN.p00.json": "36027bc41151fd8c66a80c406a4305b4e470083ad677a7f0d121bd4203a0ce54",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSGASSN.p00.json": "3f59c34fff23705e90dd62d8ae7d8ee66daf37d83c3c13f65f809601e05287ff",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSGMSN.p00.json": "657371711ea40daa5ceb69a2ba2b144b4eb1ac883b99dc5f4c96fff656c08abc",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSHPCSN.p00.json": "9b527987711b7bacb4a80c01d2a8abbe1c6e535a5bd44a75395914e9ada87637",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSMVPDN.p00.json": "74599d98e6e54a178f993620cc1292f94134262101ed334cd827afb169b14ea8",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSNSRN.p00.json": "8aee02346138b2127e6fc29fa8d44f70500ec3808b5c4e37218c343f1e214594",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSSGHBMSN.p00.json": "52a924861dd7ea481299f6493d75507e8d51c4d6640ecbee5d09d64ab5ec063b",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSXFSN.p00.json": "2ea6df949719297f27cbfa96c81a2f2dc91271da2fc38783b9a41f67b55f7abe"
+ },
+ "origins": [
+  "2025-07-01"
+ ],
+ "outputs": {
+  "comparisons.csv": "5704b4f632d43146c93f0180b73b5f7cfd603043f9c658901aa969d51f636e03",
+  "final_evaluation_opened.json": "dfa085c8fb2f3598f7d5143466ba0f389ff52b0009f027983f3685b8cb5e2417",
+  "forecasts.parquet": "5cb97e374b965a459d5d59dbf7ab86ef15a6d5dca0c18c0aea27fcbe376573b5",
+  "metrics.csv": "e349fe80ff32e30f64deec9fe7948a5f8da84cca11dbe4c01b0221dcfb56b1cf",
+  "resolved_config.json": "1040c0d70a8adb70f0207ce8f033ec984456c3d38a2a50a3b3dd05534128e5af",
+  "results.json": "4634d73168aa0235bdb3ba6cc9c1024e49dd74a6d2d2454c7663ef1a6a5d1976",
+  "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ },
+ "peak_rss_mb": 283.5,
+ "population": {
+  "methods": 37,
+  "points_per_method": 52,
+  "series": 13
+ },
+ "reserved": {
+  "development_end": "2025-09-01",
+  "final_record_sha256": "0cad9923f84b354aac273a3aaeb1417016be08dfedd339deb7ddf22f51ee08b6",
+  "opened": true,
+  "periods": 12,
+  "start": "2025-10-01"
+ },
+ "run": {
+  "timing_seconds": {
+   "features": 8.0,
+   "fits": 10.3
+  },
+  "workers": 6
+ },
+ "started_utc": "2026-11-13T16:08:36+00:00",
+ "wall_seconds": 19.81
+}

@@ -1,0 +1,56 @@
+{
+ "config": {
+  "end": "2026-11-23",
+  "protocol": "PROTOCOL_IOWA_OPS.md section 6 (and D11 second seal)",
+  "scoring": "WAPE and 80 % range coverage, pooled over the scored weeks, per level and method",
+  "seals": {
+   "seal1": [
+    "iowa_ops_seal-b89b64284d5f",
+    "sealed_forecast.parquet",
+    "2a955950c7deac87b88a7407891c815a783c509e83561c4b018d11714199336f"
+   ],
+   "seal2": [
+    "iowa_factors2_seal2-802f62254670",
+    "sealed_forecast_driver.parquet",
+    "eeecc9f261677b1c21c19e567231c2db156675e28ad073ec16774d1efd5737e6"
+   ]
+  },
+  "stage": "live_score",
+  "weekly": "<THESIS_DATA_DIR>/iowa_live_20261210/derived/weekly_store_item.parquet"
+ },
+ "config_sha256": "76a359812009c96267b77ae32ddb8cd2d68fd59f80c6c2f7a2021a580af203cd",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "iowa_ops_live_score",
+ "git": {
+  "commit": "2c6cd64c29530462387b89caaa85e65a2bfbf1d0",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<IOWA_DATA_DIR>/derived/item_attributes.parquet": "8f35b38107a8849947e543494a6c0ff075a952b1a1fa3b46ca9f2e8067ca749a",
+  "<THESIS_DATA_DIR>/iowa_live_20261210/derived/weekly_store_item.parquet": "4ab8db5e6ac4f6195611cc69a3d493ac837d03e0261dfe98c1d8c19cb38db843",
+  "<THESIS_DATA_DIR>/runs/iowa_factors2_seal2-802f62254670/sealed_forecast_driver.parquet": "eeecc9f261677b1c21c19e567231c2db156675e28ad073ec16774d1efd5737e6",
+  "<THESIS_DATA_DIR>/runs/iowa_ops_seal-b89b64284d5f/sealed_forecast.parquet": "2a955950c7deac87b88a7407891c815a783c509e83561c4b018d11714199336f"
+ },
+ "outputs": {
+  "live_score.csv": "31569e48dd043d171c6d9485eb8179331ad3b3062c4a3b0362bbeae6ae77ba08",
+  "live_score_by_horizon.csv": "3c48399dccbddb49b2623b544da89663f42aea1fbfc66830b75c5ef6393495c8",
+  "live_score_info.json": "8ff3c282839442ca28e77984b335447931d64a552ad1fc83ffe3f35bbf51cf42"
+ },
+ "peak_rss_mb": 3510.9,
+ "started_utc": "2026-12-10T17:34:29+00:00",
+ "wall_seconds": 5.57
+}

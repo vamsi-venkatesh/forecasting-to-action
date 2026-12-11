@@ -1,0 +1,140 @@
+{
+ "driver": "H",
+ "eligible_items_tuning": 1714,
+ "groups": {
+  "W1": {
+   "a_by_horizon": {
+    "1": false,
+    "2": false
+   },
+   "baseline": "H",
+   "baseline_pooled_error": 1.3023702818678196,
+   "condition_a": false,
+   "condition_b": false,
+   "condition_b_by_control": {
+    "H+W1~shift26": false
+   },
+   "controls": {
+    "H+W1~shift26": 1.3005452592829434
+   },
+   "passed": false,
+   "pooled_error": 1.3014557497609067,
+   "variant": "H+W1"
+  },
+  "W2": {
+   "a_by_horizon": {
+    "1": false,
+    "2": false
+   },
+   "baseline": "H+W1",
+   "baseline_pooled_error": 1.3014557497609067,
+   "condition_a": false,
+   "condition_b": false,
+   "condition_b_by_control": {
+    "H+W1+W2~placebo1": false,
+    "H+W1+W2~placebo2": false,
+    "H+W1+W2~placebo3": false,
+    "H+W1+W2~placebo4": false,
+    "H+W1+W2~placebo5": false,
+    "H+W1+W2~shift52": false
+   },
+   "controls": {
+    "H+W1+W2~placebo1": 1.2924055374041998,
+    "H+W1+W2~placebo2": 1.2943327268725067,
+    "H+W1+W2~placebo3": 1.293107073690554,
+    "H+W1+W2~placebo4": 1.2854162883251408,
+    "H+W1+W2~placebo5": 1.2962230829105863,
+    "H+W1+W2~shift52": 1.2977334745506215
+   },
+   "passed": false,
+   "pooled_error": 1.3031800301669223,
+   "variant": "H+W1+W2"
+  },
+  "W3": {
+   "a_by_horizon": {
+    "1": false,
+    "2": false
+   },
+   "baseline": "H+W1",
+   "baseline_pooled_error": 1.3014557497609067,
+   "condition_a": false,
+   "condition_b": false,
+   "condition_b_by_control": {
+    "H+W1+W3~placebo1": false,
+    "H+W1+W3~placebo2": false,
+    "H+W1+W3~placebo3": false,
+    "H+W1+W3~placebo4": false,
+    "H+W1+W3~placebo5": true,
+    "H+W1+W3~shift52": false
+   },
+   "controls": {
+    "H+W1+W3~placebo1": 1.290578461433959,
+    "H+W1+W3~placebo2": 1.2872857970094536,
+    "H+W1+W3~placebo3": 1.2827270334120189,
+    "H+W1+W3~placebo4": 1.290414146432867,
+    "H+W1+W3~placebo5": 1.2947343602918109,
+    "H+W1+W3~shift52": 1.2918392819069695
+   },
+   "passed": false,
+   "pooled_error": 1.2918729858376845,
+   "variant": "H+W1+W3"
+  },
+  "W4": {
+   "a_by_horizon": {
+    "1": false,
+    "2": false
+   },
+   "baseline": "H+W1",
+   "baseline_pooled_error": 1.3014557497609067,
+   "condition_a": false,
+   "condition_b": false,
+   "condition_b_by_control": {
+    "H+W1+W4~placebo1": false,
+    "H+W1+W4~placebo2": false,
+    "H+W1+W4~placebo3": false,
+    "H+W1+W4~placebo4": false,
+    "H+W1+W4~placebo5": false,
+    "H+W1+W4~shift52": true
+   },
+   "controls": {
+    "H+W1+W4~placebo1": 1.2960605260727276,
+    "H+W1+W4~placebo2": 1.2870201901824272,
+    "H+W1+W4~placebo3": 1.2943716528999902,
+    "H+W1+W4~placebo4": 1.2914095960789607,
+    "H+W1+W4~placebo5": 1.2914785969803917,
+    "H+W1+W4~shift52": 1.3030475789564104
+   },
+   "passed": false,
+   "pooled_error": 1.301809783282236,
+   "variant": "H+W1+W4"
+  }
+ },
+ "horizons": [
+  1,
+  2
+ ],
+ "live_test_preparation": "not done: no group passed, so no second seal and no fourth method; the first seal and the D3 settings are untouched",
+ "origins": [
+  "2023-11-06",
+  "2023-12-04",
+  "2024-01-01",
+  "2024-01-29",
+  "2024-02-26",
+  "2024-03-25",
+  "2024-04-22",
+  "2024-05-20",
+  "2024-06-17",
+  "2024-07-15",
+  "2024-08-12",
+  "2024-09-09",
+  "2024-10-07"
+ ],
+ "passed": [],
+ "reading_of_condition_a": "D9 (a): a Holm-adjusted p below 0.05 over the two horizons with a block-bootstrap interval that excludes zero. Read as: at one or more of the two horizons the Holm p < 0.05 and the interval of (variant - baseline) is entirely below zero. Both horizons are shown.",
+ "recorded": "2026-11-18, from the one D9 selection run; committed before any stage factors_run code is run (D9: none is run, no group passed)",
+ "result": "no group passed; driver forecast = H",
+ "selected_json_sha256": "8f3f119c2d75677975eab9e8d46c0fa4f240e7782d3745646fbe0b09046e23b3",
+ "selection_manifest_sha256": "c57bb5abf9a7d0ebecc279f2029cce05aca599c9464fb406c452ef4477a1866f",
+ "selection_run": "iowa_factors_select-87d207511567",
+ "stage_factors_run": "not run: no group passed; driver forecast = H (D9)"
+}

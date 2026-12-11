@@ -1,0 +1,143 @@
+{
+ "config_sha256": "4dcffdff4d64cfc21846b1301b4d9eafbbc97fd1d618332bd98e2f6f62b5fbcd",
+ "config_source": "<REPO>/forecast_worker/experiments/configs/rq1_iowa_bottles.json",
+ "dataset": {
+  "id": "iowa_monthly",
+  "levels": [
+   "category",
+   "category_county",
+   "county",
+   "group",
+   "total"
+  ],
+  "licence": "Iowa Department of Revenue, Alcohol Operations Bureau, via data.iowa.gov: CC BY 4.0 (attribution required).",
+  "note": "Sales by the Iowa state warehouse to licensed stores as a wholesaler's ledger, monthly 2012-01..2026-10, target revenue (or bottles). RESERVED = 2025-11..2026-10 (12 months). Chosen 2026-11-14 after four datasets had been evaluated; weekly store x item forecasts for 2026-08-31..2026-10-25 were scored on 2026-11-15 (scale benchmark), so the reserved block is not tuned on but not unseen at store level. Protocol: docs/forecast/thesis/PROTOCOL_IOWA.md.",
+  "series_nodes": 3524,
+  "source_url": "https://data.iowa.gov/Sales-Distribution/Iowa-Liquor-Sales/m3tr-qhgy",
+  "subset": {
+   "target": "bottles"
+  }
+ },
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "rq1_iowa_bottles",
+ "gap": {
+  "measured_gap": 1,
+  "measured_lag_days": 9.0
+ },
+ "git": {
+  "commit": "dca2256cdd57d434b95d1a14df3c3db8f24f317e",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<REPO>/docs/forecast/thesis/iowa/category_groups.csv": "5653e25872fad714d60c3ab349de52573be4ab15d8aaffb576df29620fdfeded",
+  "<IOWA_DATA_DIR>/derived/monthly/monthly_county.parquet": "2e4fae1777e39ff3ceb981d11abdf8c35c09d7d5b2736d83d9163007d97aaf00",
+  "<IOWA_DATA_DIR>/derived/monthly/panel_bottom.parquet": "ade59e2830012e7a54d7401eed7bc39956f4c4d49a1dd0647f0d5c5ff87f7b38",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_consumer_spending.tone.json": "926ada268ddf3fccc602c0354a104dae914a79f0704275e41dc7f16a4a63b936",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_consumer_spending.vol.json": "8385f8907c3340e184b13d9a15dc9b178b319d25ea69c542f382ee65d458733f",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_layoffs.tone.json": "103c50e24b5fc6a627d38cc80f3d8c573194831bb38f550bf297607128ab35b1",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_layoffs.vol.json": "9116bcfc6dd0f9fc26e065a07b000de5d610824740db7eb24918873464cd1cbf",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_retail_sales.tone.json": "d3e93a019c269635393290a9224d1b5cae9335ae58eb75db738f237ebcf1884c",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_retail_sales.vol.json": "028c4e56572188fccf21c79ec5c7669169b2541c09709766fa819379fd2a9721",
+  "<THESIS_DATA_DIR>/iowa_catalogue/raw/bls.apu00007471a.json": "72d561e704d4d639ac2866387e22c4ee79285ed2d372d0abcb33e01ed9cf90ea",
+  "<THESIS_DATA_DIR>/iowa_catalogue/raw/fred.ces0500000003.json": "ff70150a426c66182ab382eea954ba5944095985d7b6d45c621f318ae1c7709e",
+  "<THESIS_DATA_DIR>/iowa_catalogue/raw/fred.cusr0000saf116.json": "ef97123992c8cb63ffdfb5dcca6d8c1d3c1e8d3fe6bb856d726524e42391c0cf",
+  "<THESIS_DATA_DIR>/iowa_catalogue/raw/fred.cuur0200saf116.json": "cc0e3a027f15c03646aa32d5fd3a30c1018b6ac35a48587f6ce8e7dcf3a1a39b",
+  "<THESIS_DATA_DIR>/iowa_f5_alfred/raw/IANA.p00.json": "c30a0d0fa245d9af55a8fdb07af6920206cc710e248686e92156ed27d496ab20",
+  "<THESIS_DATA_DIR>/iowa_f5_alfred/raw/IAUR.p00.json": "a9d39d19af9a2c673bf698a937fec6b01d413d205ed19c2eac32d8730411f86a",
+  "<THESIS_DATA_DIR>/iowa_f5_alfred/raw/PMAIZMTUSDM.p00.json": "51707fd4bdc6611ea6928e4dc1867e3570d721557ac7953251ee2dc596659e4e",
+  "<THESIS_DATA_DIR>/iowa_f5_alfred/raw/PSOYBUSDM.p00.json": "f00db64d930c41390e80975ae6738d23bf8f5d47846f6942f7d6d4a523e60caf",
+  "<THESIS_DATA_DIR>/iowa_noaa/raw/climdiv-pcpnst-v1.0.0-20261105": "8564f830b67f7ebae9791d824fda5fa8f6f952ae8ff8b68d2b3829f596499af6",
+  "<THESIS_DATA_DIR>/iowa_noaa/raw/climdiv-tmpcst-v1.0.0-20261105": "9a5c6adaccbf2e66e6255658e065775b22c2205902b3b392a6df643b1fa7b065",
+  "<THESIS_DATA_DIR>/iowa_noaa/raw/state-readme.txt": "b77187cdddfa6ef87c5a5c8eeee2321cbda85e03c0aa6318e547c05236428416",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/CPIAUCNS.p00.json": "9f0871b1d7575af35e0882095c17d753386d567b28a4404ff720b80a7a2bf6c4",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/UMCSENT.p00.json": "c2cded491ad3b2bb9530c1580ee5747e15d248e5b196f9fc786dc7824d7864d5",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/UNRATE.p00.json": "77250a328a302ff7e67a6dafad1f75233f10bec58fb5b671e544352beb2705a7",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSAFSNA.p00.json": "091cdcd6f967d90c0bfae7cb41ed32dc4c49bb46073fbf7cb86eacf72119b020",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSDBSN.p00.json": "f8dc60b94e8256b9480d9b1fa777bcfef99c4195473ce741005f39ef8af64a2e",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSFSDPN.p00.json": "36027bc41151fd8c66a80c406a4305b4e470083ad677a7f0d121bd4203a0ce54"
+ },
+ "origins": [
+  "2021-10-01",
+  "2021-11-01",
+  "2021-12-01",
+  "2022-01-01",
+  "2022-02-01",
+  "2022-03-01",
+  "2022-04-01",
+  "2022-05-01",
+  "2022-06-01",
+  "2022-07-01",
+  "2022-08-01",
+  "2022-09-01",
+  "2022-10-01",
+  "2022-11-01",
+  "2022-12-01",
+  "2023-01-01",
+  "2023-02-01",
+  "2023-03-01",
+  "2023-04-01",
+  "2023-05-01",
+  "2023-06-01",
+  "2023-07-01",
+  "2023-08-01",
+  "2023-09-01",
+  "2023-10-01",
+  "2023-11-01",
+  "2023-12-01",
+  "2024-01-01",
+  "2024-02-01",
+  "2024-03-01",
+  "2024-04-01",
+  "2024-05-01",
+  "2024-06-01",
+  "2024-07-01",
+  "2024-08-01",
+  "2024-09-01"
+ ],
+ "outputs": {
+  "comparisons.csv": "fa792ac84f8bd79facd7380c369517c875fbdb91314aeac3fa7b21764b99c56f",
+  "forecasts.parquet": "ab3a119f746f375fc93e4a136deea7bb65628300434c5ed5de88bc0edcb96461",
+  "metrics.csv": "23545f896b6f9760d59bc772bea14e0fd11e8f3ef336c2a9edb573efd000de22",
+  "resolved_config.json": "75d1ac153ea701cc2fd517d3514e09c2d0cc654443b515d1aaded05eeeb02264",
+  "results.json": "dfbd31da2c5b64c37eb4bb863ee7d6fad2d3f6e43e82e25230299fdda02048af",
+  "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ },
+ "peak_rss_mb": 3318.7,
+ "population": {
+  "methods": 158,
+  "points": 3520640,
+  "series_nodes": 163
+ },
+ "reserved": {
+  "development_end": "2025-10-01",
+  "final_record_sha256": null,
+  "opened": false,
+  "periods": 12,
+  "start": "2025-11-01"
+ },
+ "run": {
+  "tasks": 316,
+  "timing_seconds": {
+   "external_features": 16.7,
+   "fits": 6203.3,
+   "prepare": 25.7
+  },
+  "workers": 6
+ },
+ "started_utc": "2026-11-15T14:54:48+00:00",
+ "wall_seconds": 6336.05
+}

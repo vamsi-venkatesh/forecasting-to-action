@@ -1,0 +1,564 @@
+{
+ "made_by": "P6: sha256 of every output file in each run's manifest (manifest.json itself excluded: it carries timings)",
+ "runs": {
+  "rq1_indicators_de-12b76bc3a4e0": {
+   "config_sha256": "12b76bc3a4e0005f100bf3f7c905377f73e769ad22f33070ccf5878f52819b2a",
+   "final": false,
+   "git_commit": "8792901",
+   "outputs": {
+    "comparisons.csv": "2730625ff6a9cc46aeb71168efc0742ff73baf84c46401efeac3b2c2504f6d76",
+    "forecasts.parquet": "870263cced844cbd6c8c438e9dbe60eddae7434ed3426cad49a1de0086af89fe",
+    "metrics.csv": "d7c7f34f6183999bac21c303ed232cc26a903608e692b7ca586cb8bb0c4636c3",
+    "resolved_config.json": "637ab7d3e4746736879a515e50cdbe713ea7ff804bff11f5ff923ffb1b0da54a",
+    "results.json": "89cb0261fda8607dbcaca6b88b8665eca2f5457a3c4f04b7126401fbb396201b",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq1_indicators_de_final-668d43b363a0": {
+   "config_sha256": "668d43b363a0aa52064f533b18129a2230be2dd5f9cdc37767c18238b284c2a8",
+   "final": true,
+   "git_commit": "b596f8c",
+   "outputs": {
+    "comparisons.csv": "68ac36e6f07aca21f1e839d6c4efb6496232dfb8df2142336e4fb4bb0f4079a8",
+    "final_evaluation_opened.json": "c92d14955098dfe9f150578dc454bc2f1b572e1c09017f959d2d68245fdcf8f1",
+    "forecasts.parquet": "8911a4c5734a912615641fca1de78fbd95b6a863b5c5bc2814fcf0bb8a50eb09",
+    "metrics.csv": "e805f4b4087d1cf9bd7319c7185ca9fa84d1cf34c72892c235c2afdd1e8f6291",
+    "resolved_config.json": "6ceb9213b07e2dee680d49fd443a3277fc693b0336f2c20f11bcf1cb859d1688",
+    "results.json": "652b9bac6178f20ae8a1b70c8e205e97c48114d71a071773f596f3c4acff400f",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq1_indicators_us-290aca325f13": {
+   "config_sha256": "290aca325f1331663bd6a03a026dbdc2154f419cc090a20ae6a0765bd32883dc",
+   "final": false,
+   "git_commit": "8792901",
+   "outputs": {
+    "comparisons.csv": "44e026fc59b38f3ac00225fd11e1d039eede127962abd40a3fb7f65971918e1b",
+    "forecasts.parquet": "3bf601cf100a71955d489b4d96c9cd06f4422e9fc08a04e7a24f8713ad907732",
+    "metrics.csv": "4dcf93cd7259c5c49536c26783462213c9de141605b2badeb429c2c2798f1d33",
+    "resolved_config.json": "7d0160ab7c9766c3764b5c13648a40c4c5179344e2dff8c3057ebf57074d5533",
+    "results.json": "53dcb5287f049fb470225df1154c3a5f670aec0861a5ba2041732e7427d9239f",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq1_indicators_us_final-a2a2b42e215d": {
+   "config_sha256": "a2a2b42e215d755de5bd21531ed770ec0fc15d9512131fa9f5529e14f693e2be",
+   "final": true,
+   "git_commit": "81d2e83",
+   "outputs": {
+    "comparisons.csv": "5704b4f632d43146c93f0180b73b5f7cfd603043f9c658901aa969d51f636e03",
+    "final_evaluation_opened.json": "dfa085c8fb2f3598f7d5143466ba0f389ff52b0009f027983f3685b8cb5e2417",
+    "forecasts.parquet": "5cb97e374b965a459d5d59dbf7ab86ef15a6d5dca0c18c0aea27fcbe376573b5",
+    "metrics.csv": "e349fe80ff32e30f64deec9fe7948a5f8da84cca11dbe4c01b0221dcfb56b1cf",
+    "resolved_config.json": "1040c0d70a8adb70f0207ce8f033ec984456c3d38a2a50a3b3dd05534128e5af",
+    "results.json": "4634d73168aa0235bdb3ba6cc9c1024e49dd74a6d2d2454c7663ef1a6a5d1976",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq1_text_us-a9bfdebfbe4a": {
+   "config_sha256": "a9bfdebfbe4a172fbe2c09c2e4eba78e5d00c1593934aba8108ac9c2daa6eb2b",
+   "final": false,
+   "git_commit": "11e347f",
+   "outputs": {
+    "comparisons.csv": "dc6da04489212a5df33b60eb83825dfb36a184ec753085aa533437b5d556cd3b",
+    "forecasts.parquet": "5ffd7effa7319cf8536b502a64800541e1b8159643893c02230d5fc228d2b7f5",
+    "metrics.csv": "c3349949215de453154cf130016c862109a06fa82a472285038c1078684e3e48",
+    "resolved_config.json": "6a0530c3a281cd9a7c27a235da1c77f664b59194f29bd7459be5fac5df592c83",
+    "results.json": "e1fddbd23976b8bb698cf2fed06279e84b06d062e753e8d6f5dc7f348c9df2df",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq1_text_us_final-6ba6a6d7ce73": {
+   "config_sha256": "6ba6a6d7ce7325f855da64bc265607db73c4ed9bae4587cfd1d2d34ef69172ca",
+   "final": true,
+   "git_commit": "55d313e",
+   "outputs": {
+    "comparisons.csv": "4bdb37ea1f477a06a3a9b087d8793e32283bb8572d2adda676be61382358a542",
+    "final_evaluation_opened.json": "36a6c96e086b31faf2f24958abae8e230bf1d99cbef16f7bbf5b3c7b9a671e74",
+    "forecasts.parquet": "c20bd667d9b91e6f3dd118dfee1d72d13f8b8d982e6ec73736b78fe2b1aa5f01",
+    "metrics.csv": "6f4f464f3e8c9609d78ebf51600c7cdcb729e065ac11c53183b397d4793a6c0d",
+    "resolved_config.json": "d381d5fe57f9ed6d5f83e488e32b7975b03fd24e067c35d0c0daab38d0a426a4",
+    "results.json": "0db98682a06d5f50b36aa3fe4aec33947a03be76b2d885a6e2dc2fd893bd5753",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_calibration_de_manufacturing-2b671e0bc73b": {
+   "config_sha256": "2b671e0bc73b5d161a6a65d1be90b2ea999db748ffbe928b15e7bbbd4f225436",
+   "final": false,
+   "git_commit": "f3e3210",
+   "outputs": {
+    "comparisons.csv": "ecffbb0125623f3e97b3b596680cfaa9c10b03e4e9e8f01d6aa6604c3558ada7",
+    "forecasts.parquet": "f18252ebead577417c4a11f2781e423f264e79551aefaae8d047fcc7680c5f36",
+    "metrics.csv": "28898ea99825725d3057cb356b621961a6665f2da0c3816f3c7d82848eb650e3",
+    "resolved_config.json": "93385081bcb7fe9e52aa78ad7f43d80deb3797187abf671d742659c0f986463b",
+    "results.json": "21fe1fcee5849cd147b3d7fb1f4cc6aadd3354d50da57fc2d8d566e134747e63",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_calibration_de_manufacturing_final-dfaf8177c9c0": {
+   "config_sha256": "dfaf8177c9c07735ac6b1839ce59dd54f0edd38afead208605d74ac98f15b250",
+   "final": true,
+   "git_commit": "9b00875",
+   "outputs": {
+    "comparisons.csv": "f04cad486064b8a3f4d0ec2c22e5ba125e5b96274fa65d3f20276f6c08a57c81",
+    "final_evaluation_opened.json": "31da115e9c1974086782cbcc66294ca695b149a70d17b13fff85e0201e1c365e",
+    "forecasts.parquet": "5b31d5549da2980539fa739a2bf03383e5c21eee689b58f8d67966222d0c5465",
+    "metrics.csv": "3810831d0144b21a5c146732f7c0042acdb98db181e86616da8e691ebeb42461",
+    "resolved_config.json": "c22248ae7c475531fd06e06b149b0de8f5eddc07d7c7454728198658faaf8afd",
+    "results.json": "a36f0946cc083d842b2c697d01cb4003c9f4394ebe71d489e78e7b09f638ba14",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_calibration_m4_monthly-52dbcbeaa9be": {
+   "config_sha256": "52dbcbeaa9be662a837aa3dd05e3176b0004f918f70d5544d19f640653f890a9",
+   "final": false,
+   "git_commit": "f3e3210",
+   "outputs": {
+    "comparisons.csv": "45cf6566e5188128a02a5ae959f1b0bcee4a6130787681658ccd2c49cd46a5d0",
+    "forecasts.parquet": "b2631303ebbbde210c341f7ceb1be8a81d4a6c7b7dff4a8e933d1751f5615807",
+    "metrics.csv": "0d8a6361ec3ba076faf8118843ca8644d7e42ab5f7bacfe0446f07072d6708d1",
+    "resolved_config.json": "d3ab880d005e3be925b75f9bda5fa456e598e134ea1e9c1caa6ed373f5e157f3",
+    "results.json": "9a3c6ea63f7dde434be81c0345a39d0246fd68adf1c259896c5485cc01737292",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_calibration_m4_monthly_final-17dc32c5f7fd": {
+   "config_sha256": "17dc32c5f7fda7f8a82b4c7e8162f87c598a4642ae90dea04e89654572ea4ba1",
+   "final": true,
+   "git_commit": "6cfbd3d",
+   "outputs": {
+    "comparisons.csv": "f85625aa985fc1494d10acf93d83e802f0d1cbc70268ff7e2141a50f15704eaf",
+    "final_evaluation_opened.json": "05dc867ce7f0f6628528fcaa1ab008045c1390148b21867e91fbd94d408fb35b",
+    "forecasts.parquet": "2ae8f4b95ecd432ee73c838ad84f00e597f020cc2967dbd19bde629172bb0c4a",
+    "metrics.csv": "fbbdb21f714cbc57db58a5f47d7263a3ffdd9cb0f3129a43be498776b809fc28",
+    "resolved_config.json": "0bbc6970d63124d6df3c7b1106fbd5a8453f325114c71d121745acebab3b0efa",
+    "results.json": "d8b15cc8e8b78ef72925489893d6b4c45f3193cf623c22f42dbc8a07d3c0825a",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_calibration_m4_monthly_n1000_final-c7b3ebffbab4": {
+   "config_sha256": "c7b3ebffbab497c73f9a44d1a94e652ab130e5520423237e06314dc887ed9762",
+   "final": true,
+   "git_commit": "a100585",
+   "outputs": {
+    "comparisons.csv": "242553b66c988138a1814e1643819c4c35106e5944eb2c102b90dccb08c4a772",
+    "final_evaluation_opened.json": "bb0216138d8668e598b1ff7d8abcca8faad586b73f7cf8f6a1b120fb0c53ee76",
+    "forecasts.parquet": "5c9385ea9e7e679cab8706cd344076554ac126b0d8d55402beaeabdba7292228",
+    "metrics.csv": "822880d9484a6af947432c1b4cfc2e425c4616acaf1ebc9dd58768e0afa9a3ac",
+    "resolved_config.json": "fa486f71d0bea0f5f9b60bd719bbd1fb451701417689f9d00225bb53f88a4ba4",
+    "results.json": "ce6765b5e58e3dd6b1eddaf50e05eafd21464358fdae22897316a79d6d507295",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_calibration_v8_de_manufacturing-e5c9cf1e3f59": {
+   "config_sha256": "e5c9cf1e3f59aa0ba27b4ed91f935fbd418d13898760b8d1ab19db4160c8a210",
+   "final": false,
+   "git_commit": "e5bb27a",
+   "outputs": {
+    "comparisons.csv": "58001b9a6812f0bd7d36eb2513a1bf8ab854170ba0018bad0ae49690c023fe0a",
+    "forecasts.parquet": "01afa6d03848e8b2870e5ecd288625390bc7d3790f2219eb809098943931f8e5",
+    "metrics.csv": "d69b7ff30d3490618938a2a20cd2e0b379489f0ad750574e9ae7fd30adeb9da1",
+    "resolved_config.json": "0b4272e7e6ed5516e4ed8ff6000864d58b66b365e4bf54f693776b688e3b3f43",
+    "results.json": "0c52e167f768767e2699f4410b4ff3da0bc00367336ad1b1d280f2bca0c7f3f5",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_calibration_v8_de_manufacturing-e5c9cf1e3f59-rerun": {
+   "config_sha256": "e5c9cf1e3f59aa0ba27b4ed91f935fbd418d13898760b8d1ab19db4160c8a210",
+   "final": false,
+   "git_commit": "d357047",
+   "outputs": {
+    "comparisons.csv": "58001b9a6812f0bd7d36eb2513a1bf8ab854170ba0018bad0ae49690c023fe0a",
+    "forecasts.parquet": "01afa6d03848e8b2870e5ecd288625390bc7d3790f2219eb809098943931f8e5",
+    "metrics.csv": "d69b7ff30d3490618938a2a20cd2e0b379489f0ad750574e9ae7fd30adeb9da1",
+    "resolved_config.json": "0b4272e7e6ed5516e4ed8ff6000864d58b66b365e4bf54f693776b688e3b3f43",
+    "results.json": "0c52e167f768767e2699f4410b4ff3da0bc00367336ad1b1d280f2bca0c7f3f5",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_calibration_v8_de_manufacturing_final-55601e343fb1": {
+   "config_sha256": "55601e343fb1e2d726a732534e69ca878cf705167ecf00add443ef8ff86a705b",
+   "final": true,
+   "git_commit": "043d0d7",
+   "outputs": {
+    "comparisons.csv": "ef8222f23322c2037edfc19e8c5cb882f6986e38e7712f0a3c201fc5e72c1962",
+    "final_evaluation_opened.json": "ee7cb40362388a614a7a057cd5febada0fc0c5e02bd1d74f22e4bbaaeaccc2cc",
+    "forecasts.parquet": "d9993e0a36efc4530d847f2f673a2d654fa06ebb07f1c3d1a9125e8bda615de8",
+    "metrics.csv": "97d5f6d8d6c6a11e003b48c4de5238a4b2c00df2a05fddd6355b93a4f974d823",
+    "resolved_config.json": "4f44bfbb6ac547d0ef54074cf1de62df64fdd82a5e5d71ab66efcb1f55611c5d",
+    "results.json": "588d523eef184fbcac9c90b000eb9942121a88c94cf2b79b2e7347af126a723d",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_calibration_v8_m4_monthly-747f6e6c7f1e": {
+   "config_sha256": "747f6e6c7f1e0d63efcd76e4fe54babd1577258ec39271862cc05cfea726e961",
+   "final": false,
+   "git_commit": "e5bb27a",
+   "outputs": {
+    "comparisons.csv": "a7b8d37ba71a19d8e3d310f3ccc9bd51aa6d01947a7374cd385219b1ab21f867",
+    "forecasts.parquet": "530084f8df29115ee06737c71b427b465676684fc5acd9bdb9a3f668084ebe20",
+    "metrics.csv": "6c947d55b1d56ca7346844a98e9cba8822a0801038c944e9af9c1c03c4d171cf",
+    "resolved_config.json": "ff36ac18d3c719ee60dc7823e1927a7d55f30ee20dd7ec8401cc1e27c91be737",
+    "results.json": "079a46e88505604046844e5d9cfd164886a699ec3b5cdd772499cb18662c88f2",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_calibration_v8_m4_monthly_final-e7f908aabbae": {
+   "config_sha256": "e7f908aabbae6780cda4b3409c981a9dac63250b6d061a1f4113da4f42be9c71",
+   "final": true,
+   "git_commit": "2691aa0",
+   "outputs": {
+    "comparisons.csv": "2053cc2ed2a95aa897c910e797b4857643593126ab59389e4f56f1b478e04d82",
+    "final_evaluation_opened.json": "1a275afa98b194e4dabff617090bf184f307bad6620afcbc064a80639f606e40",
+    "forecasts.parquet": "60fcb2dbc32ad37e8f1dab2a94468c645d270168466c8f6f60db40ba3e9ebd67",
+    "metrics.csv": "ecd28da2fe2a548a75782c3bec94d6b4aee8a7d51dce3095eaaf36e8879e5aba",
+    "resolved_config.json": "4ce7ced606b5add2168c92b32603a275bf98c84f5d603774ddbb9edadb396929",
+    "results.json": "8f36fbff3a1d1716d99cd7b3234789d37bb0ffa3692f66e35873f9df1c0a16ed",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_calibration_v9_de_manufacturing-374089217c54": {
+   "config_sha256": "374089217c5450601f6de879c92a642a8742c785afb3dcc7f876a270b6ff4cfc",
+   "final": false,
+   "git_commit": "fd60b45",
+   "outputs": {
+    "comparisons.csv": "cea9ee5bba769395a0f4f388e1b1807ae76a46afe672cc448ff3fd9f133ed301",
+    "forecasts.parquet": "729d4a93cc63c7f3cb2dad2e4207af6d21578e617e0043238d6b9ebf3da4b776",
+    "metrics.csv": "11fe3f3b9e371888c2b55ca78274eb31a102e13d9db6139bc3da8348d78e555d",
+    "resolved_config.json": "8ff20c28dce8687a054ba6e696639a9fdcf1d87d7ba8f536331daba4d7cc61f5",
+    "results.json": "fd6c76db55368a8492aa8c84e060e29bcb1039ea7a41f153565bcf4b06eadeb3",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_calibration_v9_de_manufacturing_final-26f86838fd49": {
+   "config_sha256": "26f86838fd49d6a28f746e9181a9b33b61418a2e0fb8073526096a67a875dbc9",
+   "final": true,
+   "git_commit": "9e6b9f1",
+   "outputs": {
+    "comparisons.csv": "9c3b7ade0c85df5debcf6fff89cdd0dbdcae11d437696a7dd7533d3fad0a0c75",
+    "final_evaluation_opened.json": "ce772fffc8840dce60abe105d90f71a0777768b212e55a579d97c4455dbdcf24",
+    "forecasts.parquet": "23d7f0aece12c0b27c582b6a675b10bff33d4229a7f44ecd1a4140efb7e7b0ee",
+    "metrics.csv": "d5edc14158a2896afe6ac7360f0712bea4aa6e6af83f93be97c5337ce7c338f7",
+    "resolved_config.json": "77ba67ccf0cf6876f1463c4438f7ea4c70b63b982bdb6506486595864f457ff6",
+    "results.json": "13292c336041b9b080fdba33fa56d1f06dbca61084357783aa94bb14ccef98c1",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_calibration_v9_m4_monthly-41427668a6e0": {
+   "config_sha256": "41427668a6e047f70f4c71772eaa5aa154ee11a4213880944c50caca1fc636fe",
+   "final": false,
+   "git_commit": "fd60b45",
+   "outputs": {
+    "comparisons.csv": "d3e8fcdc42b9fa5400cd4b230fe410f7cc9419e61702781cfafdec124cc9f601",
+    "forecasts.parquet": "52b35980c73a8b4ee8ce2902e476a235a34f3a8c73b419d0dfccd0aa334a0f92",
+    "metrics.csv": "9d63732f92ab7bc9230ca944a4682f4dfd70a4685e059ba88e868d3a5332e1d5",
+    "resolved_config.json": "ef23444b961c44b68f8d46fa63a63c8f00304de6700c041f4b8d7c6cb2953ced",
+    "results.json": "aafaf1584d89675491d2c59e3d4bb9e8d66544cb624846fe2370b23d42324ef9",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_calibration_v9_m4_monthly_final-4a9406bbca59": {
+   "config_sha256": "4a9406bbca59320f5774f75be32083cf660da4ea815f88ccad9e79ae7c175b82",
+   "final": true,
+   "git_commit": "97ee40f",
+   "outputs": {
+    "comparisons.csv": "1a2a412f2a9a3f9d44593101d6dd5c2e9494bb08a2e4db482dfd82d3755b367a",
+    "final_evaluation_opened.json": "4084eb3573f3c3d20c3948ab2232c843c5b2ee9f46c4fdf5b684c46d5823bc72",
+    "forecasts.parquet": "467d546738042518114dc8a8946139b91e078bb13b68cdcd4622164899877956",
+    "metrics.csv": "e07a5c80d7d9cc78fb685bb609799e6c22ea35f21401d7d56b65b6144aa676ae",
+    "resolved_config.json": "df35f7cf0692bfffbbaf0446dc225e44c3b2cd5d6e45ba88e25cb38d17581e05",
+    "results.json": "9e500f3e83108687a78ff543bae0798a6d7d99777d1aa0716c4eda4833d953b2",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_foundation-a822e85b868b": {
+   "config_sha256": "a822e85b868ba0ffc9b3b0b6257b80086620b04126040b79d0f39c765bf0261c",
+   "final": false,
+   "git_commit": "118a190",
+   "outputs": {
+    "comparisons.csv": "41b3046704dc74d280f63e7dbacc76df603f87e5babadb23e3a15e29204388ce",
+    "forecasts.parquet": "f0e0e21ad58ebcfb95f910dd705ce52d46bb34b1b40f04b1a5ae13f6a15c2e87",
+    "metrics.csv": "ad8e87bf42be953378d553039fc1ff05eb41ed0cb1281f3f39f30fdc1211a8b3",
+    "resolved_config.json": "a15db14fb64b72a2d35bc97a3231d5c041615a4b2326973a2590d5604346f808",
+    "results.json": "2a9148aee0386de2ea8462c032dea5847b26b9fb86f6af8583a02392e13f3399",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_foundation_final-984c8046debb": {
+   "config_sha256": "984c8046debb54f8ab660ceb00cdb121582ad8acf382765e1fcfcbebfefe2515",
+   "final": true,
+   "git_commit": "bf1df2e",
+   "outputs": {
+    "comparisons.csv": "30b3dc881fe9aaf24050a9b9fceab8bbf108f9aafd88137df6c40a155660ce28",
+    "final_evaluation_opened.json": "66efc3bfd11724dea50240e547224bef1174968e205ac96d4085a2476440804d",
+    "forecasts.parquet": "5c101fe8e0c4ecff761550d1e7bad05b81a838a7d526fbaaab5462a4356dcf60",
+    "metrics.csv": "c369685453db57cfd22c0cc6a991dd50fe91f6257c27648fbe50051e8bd1f2f2",
+    "resolved_config.json": "7b090be105775e16b05b3f9d9bf1b7ac01dcdb21ae942948634223031d877976",
+    "results.json": "328a689ba18c99975b52884cc05988b2adaeb3f943077a832b4943af185fd5b8",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_hierarchy_m5-edc372fbc003": {
+   "config_sha256": "edc372fbc0039cd9b86899f4b21d50f5f133bcdef0555524bf0f6848fbb3a311",
+   "final": false,
+   "git_commit": "f3e3210",
+   "outputs": {
+    "comparisons.csv": "077699e0f4eba8b2dc5d77712b8e1b729357472019021ffc1d72ec85e35d88e3",
+    "endpoint_demo.csv": "910919458f0d54264e1acb01a9e9705f2694785e2ddcf3ae18332744561f2972",
+    "forecasts.parquet": "301b69a90bcd7b1db3d1121a44d4698ecbc0b74454d11fbd7ba9928f69f363e6",
+    "metrics.csv": "323f16c670542c6e34e0bc3422f0e1d4d091ab6b9c7cac02cf97a2c69d2be576",
+    "resolved_config.json": "4994d4c3f07e24e5167ee42206c590be3a851b2e49735ac3c681944f70905c84",
+    "results.json": "74e7ff963c042c2d62cce018b1c8dd9a0783fd9e7fd84f6ebd5b57b6d4220e58",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_hierarchy_m5_final-847219da2684": {
+   "config_sha256": "847219da26844191fcef05954721bedc515ada105451feb6d69a8abf03d8cfb5",
+   "final": true,
+   "git_commit": "504be42",
+   "outputs": {
+    "comparisons.csv": "fb856ecafa983c95b43aa8b733063592cd14a5447f87fff62216ca5f18150c2f",
+    "endpoint_demo.csv": "670f3f36b98b7755c5737270177dcaeda867f8346737c78601ac59e712aaf6cd",
+    "final_evaluation_opened.json": "004f90c9cde8acacc07305bf9fd98f53e96d92b012d0e3c22c2d29b486b6a790",
+    "forecasts.parquet": "7514a9c9a57c6a0923fb1a66aced40d002cc7975fac66e4a682ef26e659087bc",
+    "metrics.csv": "16dfe6665073e7484db6ca5bc2a10766721333e7b221009158eaeb20fd6b65ff",
+    "resolved_config.json": "12c303648562c6e426ae219d5d310caf56a5ebde6b03aaa6b74052de1874efdc",
+    "results.json": "3a15fc23c821f3525abf137bb49f0e89c39734becf8ab7bbec9aefad3563496b",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_inner_validation-f8ece9543780": {
+   "config_sha256": "f8ece9543780c735b55375aac6e23fe2362c432ae4a5637b523de80e65704f34",
+   "final": false,
+   "git_commit": "f3e3210",
+   "outputs": {
+    "comparisons.csv": "1e153117acde79b6007e97833bbeffa83a74a103371597c4908361fcce3517e4",
+    "forecasts.parquet": "bc0868314bf5c3db02e85e99c1393558b23ca16a7e6b6f5afd88ee29c2d9df1a",
+    "metrics.csv": "0d5a192bdfb4f943040def608c7c7c4825b7a4be0fe1ac104539d36e1aa67e8b",
+    "resolved_config.json": "8e71d1a6c7864f7eb821c52dd466a4ebfb46ec4e14befe1690928dc846eb6c7c",
+    "results.json": "475fe5c27ca7ab4a7c547d73e7d1916d8727c788c16278b3595a0e4d24142f42",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq2_inner_validation_final-7ff612ee8eed": {
+   "config_sha256": "7ff612ee8eed659a137699f56281d295ed31bcf9130d067619bcb5ca113af26e",
+   "final": true,
+   "git_commit": "b9fb59b",
+   "outputs": {
+    "comparisons.csv": "ad91717d63003fced9fbb4acf98f9f68a819f19a1a98aa906b791f2e07051957",
+    "final_evaluation_opened.json": "6a7adfcb096f8667357ae40e85ca3273df85844b484aef5199a6a510a804155e",
+    "forecasts.parquet": "a58476b92493b19390e1e0499e6eb0f1502d04dca04e6947aa007be3e0ccfe60",
+    "metrics.csv": "a4d7f64bb5aaa9231c9f7a5fbc940bcb3a148b00b1dc92ecdcf8f6a0ebe508f5",
+    "resolved_config.json": "44160dd30796f5c1de4ce0c007dc48c16e546c2223b64baebd673fd57b42080d",
+    "results.json": "76f4c666a91532a8e7d1a2859e5519b16a0713bf510dedb05b3513a98f48165c",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq3_capacity_m5-71f25c75ea4f": {
+   "config_sha256": "71f25c75ea4ffe81457649e2a518dd9ff5164421bb34e9cca535e030dc03382b",
+   "final": false,
+   "git_commit": "6df0f4b",
+   "outputs": {
+    "comparisons.csv": "fd3eb4bf730279cb6545160495cb74afdef5a78d905ebc25e392fe6444fa79ce",
+    "forecasts.parquet": "945e25728eb9e0a0cab3cbb6baf26116d55e840bd34d5855d595a18eb6127ce3",
+    "metrics.csv": "bac7633b6d28746272996c925e44758bf3d9a71c5134944426083091284fc509",
+    "resolved_config.json": "d406505eef62b2b9cea4b831b4c965202cddfde0e22cda2d5b295752dff99120",
+    "results.json": "a46aeb28b33ea57ecdffe9ce39680026d8002172a028641e8fa71d35a864080b",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "spread.csv": "f27beb8933e871039f044032bacb184cc35df816df23d66ebe239ad849284909"
+   }
+  },
+  "rq3_capacity_m5-71f25c75ea4f-rerun": {
+   "config_sha256": "71f25c75ea4ffe81457649e2a518dd9ff5164421bb34e9cca535e030dc03382b",
+   "final": false,
+   "git_commit": "6df0f4b",
+   "outputs": {
+    "comparisons.csv": "fd3eb4bf730279cb6545160495cb74afdef5a78d905ebc25e392fe6444fa79ce",
+    "forecasts.parquet": "945e25728eb9e0a0cab3cbb6baf26116d55e840bd34d5855d595a18eb6127ce3",
+    "metrics.csv": "bac7633b6d28746272996c925e44758bf3d9a71c5134944426083091284fc509",
+    "resolved_config.json": "d406505eef62b2b9cea4b831b4c965202cddfde0e22cda2d5b295752dff99120",
+    "results.json": "a46aeb28b33ea57ecdffe9ce39680026d8002172a028641e8fa71d35a864080b",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "spread.csv": "f27beb8933e871039f044032bacb184cc35df816df23d66ebe239ad849284909"
+   }
+  },
+  "rq3_capacity_m5_final-6b8b56408e63": {
+   "config_sha256": "6b8b56408e63d8de17380adc761f248ce164c75db77e294c82e4c81146e95825",
+   "final": true,
+   "git_commit": "b08e0bf",
+   "outputs": {
+    "comparisons.csv": "68e7de53e26e49fddaecad61869301496f1be7a483fb80a42fffe9e4428a9849",
+    "final_evaluation_opened.json": "4182d7f2386aa68d57a701ffd8eae1f16f27db3717eed4121c72bfa35ef89758",
+    "forecasts.parquet": "0384c38c68bb9f586fddbfc1479e24b762ef63248577ec9957b037b8b6408f8e",
+    "metrics.csv": "ec41fe139063fde49402ee87330ce00943bfcc5589dc13f15cdedb2e71be7333",
+    "resolved_config.json": "a05bf22b8e22ff95b3c64a30dd0e88fb741348358309550e71d00da6879a1853",
+    "results.json": "3766481cf8f5bd1263e1dc808dc58c4448dc0895bda00419eb0828c3b080ceda",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "spread.csv": "81625716fb4befb323ff39a8065f8344997521ce7f6f62e140a8af2fb9a90e92"
+   }
+  },
+  "rq3_chronos_m5-ff5414736683": {
+   "config_sha256": "ff54147366837fe3efa19d2e52ae1906446cd9c7744a9774f9b5cf7e0dd67c38",
+   "final": false,
+   "git_commit": "b5b7c21",
+   "outputs": {
+    "comparisons.csv": "46adbfd3cf129622eb124ce9a759634cb2e6d7987ba6e14c3bd90ff2c60a80a8",
+    "decomposition.csv": "38e62ddc4e28e176769d03aa1ecab9d0b43c043eaa08a83e70b8ccba93d5e98e",
+    "forecasts.parquet": "5922f9a11654037f4617879da4bafec6817093f40355b3dcca2e56b71241f6c0",
+    "metrics.csv": "34f9c0842c101fadbda8cd73326208da23148fd006378bc110c219c6604102e7",
+    "resolved_config.json": "a599c60fe4acba1f1b4aa271631199db4902fa9b6d8390c73933ef4481874736",
+    "results.json": "6896cd53d2ffa500d8ffa0fac8c136d42306810f4f0f8f77e13bbdfdb8698820",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "spread.csv": "1f7bf836f253f9e77e18dcc76a5b7d74c592458ff0a263956a1c1d1509c56d98"
+   }
+  },
+  "rq3_constrained_m5-b83c274dbe7f": {
+   "config_sha256": "b83c274dbe7fbb2244d4d7f0daf640990e78b12da749030125be674e7d5086ee",
+   "final": false,
+   "git_commit": "6df0f4b",
+   "outputs": {
+    "comparisons.csv": "aa963bc77808990737cb9cf6e0dbd6be8381dce551ecd0eea6fa49f29a7d8daf",
+    "forecasts.parquet": "945e25728eb9e0a0cab3cbb6baf26116d55e840bd34d5855d595a18eb6127ce3",
+    "metrics.csv": "6e366780da4ac7f90d7415d8f0a41e454fe21d35904a4506844a2bb9f1fe6ccc",
+    "resolved_config.json": "466f41d7bc5c43b0928d5e2520aafaa36a22baaf9bf98f64e3d1a4b81aafa033",
+    "results.json": "c1ea7c892f6494f2284e540ee3f545676bbec9c68259696eb609121f7e8e663d",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "spread.csv": "5a5ccdcac7aed0a138f83ab2d9be9c3c281cc9b19f250219d8f86a852904e02b"
+   }
+  },
+  "rq3_constrained_m5-b83c274dbe7f-rerun": {
+   "config_sha256": "b83c274dbe7fbb2244d4d7f0daf640990e78b12da749030125be674e7d5086ee",
+   "final": false,
+   "git_commit": "6df0f4b",
+   "outputs": {
+    "comparisons.csv": "aa963bc77808990737cb9cf6e0dbd6be8381dce551ecd0eea6fa49f29a7d8daf",
+    "forecasts.parquet": "945e25728eb9e0a0cab3cbb6baf26116d55e840bd34d5855d595a18eb6127ce3",
+    "metrics.csv": "6e366780da4ac7f90d7415d8f0a41e454fe21d35904a4506844a2bb9f1fe6ccc",
+    "resolved_config.json": "466f41d7bc5c43b0928d5e2520aafaa36a22baaf9bf98f64e3d1a4b81aafa033",
+    "results.json": "c1ea7c892f6494f2284e540ee3f545676bbec9c68259696eb609121f7e8e663d",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "spread.csv": "5a5ccdcac7aed0a138f83ab2d9be9c3c281cc9b19f250219d8f86a852904e02b"
+   }
+  },
+  "rq3_constrained_m5_final-4d0e4b40d9ca": {
+   "config_sha256": "4d0e4b40d9ca4df5fe8905f1226b9047408df89c335b772c84eefc79b8d71ca7",
+   "final": true,
+   "git_commit": "0150da4",
+   "outputs": {
+    "comparisons.csv": "df52b9fbc912f5e70cae4cc2be9f23f228281ec2195ea9d36bcc83c8b0623bb8",
+    "final_evaluation_opened.json": "b2ced33f4a96d1e8df3f95f4de067c225bedbec8bedd04f40b37e78fc99d8b94",
+    "forecasts.parquet": "0384c38c68bb9f586fddbfc1479e24b762ef63248577ec9957b037b8b6408f8e",
+    "metrics.csv": "db324ae1b7fc9d7507a1770e65b3444f3f4c1e3014168d65f7114f8169b14c19",
+    "resolved_config.json": "fc9a3ac6fb4ce77faaf0c54a325e29abdf5167f7b6b6acb4be7c8ede8f658066",
+    "results.json": "9453e9ce1e364850e2bf396680f813ba0e3e56a99e0dfbeda862c813e6f12ec2",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "spread.csv": "038a317b15e3e80df31bfb44565dfea6f96c9dd505649bd1e083db29bf478560"
+   }
+  },
+  "rq3_inventory_m5-52a2d124113f": {
+   "config_sha256": "52a2d124113fa24e96ac5edf4ce1c68a354f86a32b5f88f0ec458a3850d09739",
+   "final": false,
+   "git_commit": "9610da7",
+   "outputs": {
+    "comparisons.csv": "95401398d8100c66e7287b64ba312b769e3045159f9249d807bb7ea53e767579",
+    "forecasts.parquet": "322378a89966f01c52785ddc8d90b5ca9d7a2ba36b551b556762a5befcaf008c",
+    "metrics.csv": "e70d3ad57f305cc300378b6edcd25418f0bd7435f7b25af2fe640c7425ea9330",
+    "resolved_config.json": "bb3f3cc658d8a635d33ae8fdb0a0969d7babfd9fedd6363ca7f45f2b17988f62",
+    "results.json": "cb049ad3bcc98daad197ab675502360a44632862c832e9b3c8ac504aeef4069f",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq3_inventory_m5-52a2d124113f-p3b-refactor": {
+   "config_sha256": "52a2d124113fa24e96ac5edf4ce1c68a354f86a32b5f88f0ec458a3850d09739",
+   "final": false,
+   "git_commit": "73928c7",
+   "outputs": {
+    "comparisons.csv": "95401398d8100c66e7287b64ba312b769e3045159f9249d807bb7ea53e767579",
+    "forecasts.parquet": "322378a89966f01c52785ddc8d90b5ca9d7a2ba36b551b556762a5befcaf008c",
+    "metrics.csv": "e70d3ad57f305cc300378b6edcd25418f0bd7435f7b25af2fe640c7425ea9330",
+    "resolved_config.json": "bb3f3cc658d8a635d33ae8fdb0a0969d7babfd9fedd6363ca7f45f2b17988f62",
+    "results.json": "cb049ad3bcc98daad197ab675502360a44632862c832e9b3c8ac504aeef4069f",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq3_inventory_m5-52a2d124113f-rerun": {
+   "config_sha256": "52a2d124113fa24e96ac5edf4ce1c68a354f86a32b5f88f0ec458a3850d09739",
+   "final": false,
+   "git_commit": "9610da7",
+   "outputs": {
+    "comparisons.csv": "95401398d8100c66e7287b64ba312b769e3045159f9249d807bb7ea53e767579",
+    "forecasts.parquet": "322378a89966f01c52785ddc8d90b5ca9d7a2ba36b551b556762a5befcaf008c",
+    "metrics.csv": "e70d3ad57f305cc300378b6edcd25418f0bd7435f7b25af2fe640c7425ea9330",
+    "resolved_config.json": "bb3f3cc658d8a635d33ae8fdb0a0969d7babfd9fedd6363ca7f45f2b17988f62",
+    "results.json": "cb049ad3bcc98daad197ab675502360a44632862c832e9b3c8ac504aeef4069f",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq3_inventory_m5_final-70cd6373d700": {
+   "config_sha256": "70cd6373d7004d6551a3f6869f3b402a66f0cdbb11210125b919c1d36624edf8",
+   "final": true,
+   "git_commit": "256e652",
+   "outputs": {
+    "comparisons.csv": "05b4a05c0ec59aa8064d1d528391a2714f7315f0f8cc13c13ece6fb0d16a7fb5",
+    "final_evaluation_opened.json": "bfee922324a50702ab7481cba3baa8cd9dc9a8685df16a8e4d2a6bccbc2ccc0b",
+    "forecasts.parquet": "378c936a98fd4c87bbb411f55e0c972b6502754d8944d6dcf5a8ddc29e5d221d",
+    "metrics.csv": "979ab707105ac2217e886866f584d356e2dc9bdcc8d7e5e3ba07ec576d17fa42",
+    "resolved_config.json": "89ce75a2c643a6316855859743cfa318ce2c86102965f7502d6c7cc5ee2a340e",
+    "results.json": "856193527a15db74d3fd1f46bba077a83c804ae886a7e46992138aa921908de0",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "rq3_windows_m5-d4c8661645ad": {
+   "config_sha256": "d4c8661645adf0c2a4ba56b39bc7dc6ef740ae11a1c6341a17d954f62292b620",
+   "final": false,
+   "git_commit": "b5b7c21",
+   "outputs": {
+    "comparisons.csv": "33ab11a3f2955ce2caceb9443bc8f6ccdef99648e9ffa7f325f4085089855792",
+    "decomposition.csv": "26af7861c00f62f4f0b87910bd102237f072a2b37d21c23ee124f40a7e59f995",
+    "forecasts.parquet": "945e25728eb9e0a0cab3cbb6baf26116d55e840bd34d5855d595a18eb6127ce3",
+    "metrics.csv": "b87c8111e4f1da4aa568877e6332c8457e63068582c71b1b83f8b266bc93bd5a",
+    "resolved_config.json": "97ab25c05836734f0d0ffa6c0d78e945282f9aa9e21dc8de61d93c5c68b13a50",
+    "results.json": "b5d3a6b358f99fdcd3d83e13d7b336e8611e3e4d581b090b59a7311b715ff7b0",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "spread.csv": "16e62338847a70d1b497b82b879c6caee61a78f95a451788c977de0a37b5fb7d"
+   }
+  },
+  "rq3_windows_m5-d4c8661645ad-rerun": {
+   "config_sha256": "d4c8661645adf0c2a4ba56b39bc7dc6ef740ae11a1c6341a17d954f62292b620",
+   "final": false,
+   "git_commit": "b5b7c21",
+   "outputs": {
+    "comparisons.csv": "33ab11a3f2955ce2caceb9443bc8f6ccdef99648e9ffa7f325f4085089855792",
+    "decomposition.csv": "26af7861c00f62f4f0b87910bd102237f072a2b37d21c23ee124f40a7e59f995",
+    "forecasts.parquet": "945e25728eb9e0a0cab3cbb6baf26116d55e840bd34d5855d595a18eb6127ce3",
+    "metrics.csv": "b87c8111e4f1da4aa568877e6332c8457e63068582c71b1b83f8b266bc93bd5a",
+    "resolved_config.json": "97ab25c05836734f0d0ffa6c0d78e945282f9aa9e21dc8de61d93c5c68b13a50",
+    "results.json": "b5d3a6b358f99fdcd3d83e13d7b336e8611e3e4d581b090b59a7311b715ff7b0",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "spread.csv": "16e62338847a70d1b497b82b879c6caee61a78f95a451788c977de0a37b5fb7d"
+   }
+  },
+  "smoke-de-manufacturing-64bd8f08b3a0": {
+   "config_sha256": "64bd8f08b3a0857738f5f0edc251afb7324b6ec33392c92b4d4b74fc33d61fd1",
+   "final": false,
+   "git_commit": "0da5188",
+   "outputs": {
+    "forecasts.parquet": "5b1c30a58e8a0a5a5bf8c3af7836fbaad8e6ebbfba7dc3d9b57280e2e1aeac2d",
+    "metrics.csv": "402952b88568b3bc01b61896f9193ea7d129ae0922dffc138ad4a8126595099d",
+    "resolved_config.json": "4a62bed0a00970a001d8fa1269521b2debad6896c0fa0a0b779e675ecf01f61e",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  },
+  "smoke-m4-monthly-9f3cde597327": {
+   "config_sha256": "9f3cde59732745f095a41db2bb51674fb982b63d25353b05abe5363481a644e1",
+   "final": false,
+   "git_commit": "0da5188",
+   "outputs": {
+    "forecasts.parquet": "623f3b066b7c23e9d7e0a284302c255a244a7b4fb1a07bd581ba829242678f38",
+    "metrics.csv": "35b33c1501a2a6d37d515be7df88c602d7837ce7dc98cd1c58c4f7382c0de2d9",
+    "resolved_config.json": "2ecfb64c575fe438dc787faf698ea3addb64d9077746a37b613a2536c803eb7c",
+    "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+   }
+  }
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "alpha_updates": 2712,
+ "caveat": "STATED INPUTS, NOT DATA: costs, lead times and the starting stock are assumptions; the national series RSGASSN (latest vintage, US $ million per month) stands in for a fuel retailer's monthly demand. Section 15.8 follow-up: exploratory, sizes and intervals only, no pass or fail verdict.",
+ "checks": {
+  "adaptive_coverage_minus_tau": {
+   "M0|0.8": -0.10172413793103452,
+   "M0|0.85": -0.12586206896551722,
+   "M0|0.9": -0.13275862068965516,
+   "M0|0.95": -0.1396551724137931,
+   "M0|0.975": -0.10431034482758617,
+   "M0|10/11": -0.13322884012539182,
+   "M1|0.8": -0.1103448275862069,
+   "M1|0.85": -0.11724137931034484,
+   "M1|0.9": -0.14137931034482765,
+   "M1|0.95": -0.11379310344827587,
+   "M1|0.975": -0.07844827586206893,
+   "M1|10/11": -0.1418495297805642,
+   "ets|0.8": -0.006896551724137945,
+   "ets|0.85": -0.022413793103448265,
+   "ets|0.9": -0.04655172413793107,
+   "ets|0.95": -0.04482758620689653,
+   "ets|0.975": -0.043965517241379315,
+   "ets|10/11": -0.021159874608150386,
+   "snaive|0.8": 0.0017241379310344307,
+   "snaive|0.85": -0.01379310344827589,
+   "snaive|0.9": -0.04655172413793107,
+   "snaive|0.95": -0.08793103448275863,
+   "snaive|0.975": -0.10431034482758617,
+   "snaive|10/11": -0.05564263322884011
+  },
+  "adaptive_max_abs_coverage_gap": 0.1418495297805642,
+  "monotone_in_tau": {
+   "M0|adaptive": {
+    "equal_neighbours": [],
+    "fill_non_decreasing": true,
+    "stock_non_decreasing": true
+   },
+   "M0|band": {
+    "equal_neighbours": [
+     "0.9=10/11"
+    ],
+    "fill_non_decreasing": true,
+    "stock_non_decreasing": true
+   },
+   "M0|qr": {
+    "equal_neighbours": [],
+    "fill_non_decreasing": true,
+    "stock_non_decreasing": true
+   },
+   "M1|adaptive": {
+    "equal_neighbours": [],
+    "fill_non_decreasing": false,
+    "stock_non_decreasing": true
+   },
+   "M1|band": {
+    "equal_neighbours": [
+     "0.9=10/11"
+    ],
+    "fill_non_decreasing": true,
+    "stock_non_decreasing": true
+   },
+   "M1|qr": {
+    "equal_neighbours": [],
+    "fill_non_decreasing": true,
+    "stock_non_decreasing": true
+   },
+   "ets|adaptive": {
+    "equal_neighbours": [],
+    "fill_non_decreasing": false,
+    "stock_non_decreasing": true
+   },
+   "ets|band": {
+    "equal_neighbours": [
+     "0.9=10/11"
+    ],
+    "fill_non_decreasing": true,
+    "stock_non_decreasing": true
+   },
+   "snaive|adaptive": {
+    "equal_neighbours": [],
+    "fill_non_decreasing": true,
+    "stock_non_decreasing": true
+   },
+   "snaive|band": {
+    "equal_neighbours": [
+     "0.9=10/11"
+    ],
+    "fill_non_decreasing": true,
+    "stock_non_decreasing": true
+   }
+  },
+  "perfect_foresight_lowest": true,
+  "reproduce_15_7": {
+   "M0": {
+    "equal": true,
+    "run_15_7": 12451.68376068376,
+    "this_run": 12451.68376068376
+   },
+   "M1": {
+    "equal": true,
+    "run_15_7": 11186.923076923076,
+    "this_run": 11186.923076923076
+   },
+   "ets": {
+    "equal": true,
+    "run_15_7": 10378.794871794871,
+    "this_run": 10378.794871794871
+   },
+   "perfect_foresight": {
+    "run_15_7": 90.4957264957265,
+    "this_run": 90.4957264957265
+   },
+   "snaive": {
+    "equal": true,
+    "run_15_7": 20152.30769230769,
+    "this_run": 20152.30769230769
+   }
+  }
+ },
+ "error_pool_first_last": {
+  "adaptive_all_errors": [
+   23,
+   138
+  ],
+  "band": [
+   23,
+   24
+  ]
+ },
+ "forecast_file_sha256": "8619a9304ff2d01ab639b94479ceeef900349f0b074e9e4750b6cc8960955ba3",
+ "forecast_run": "<THESIS_DATA_DIR>/runs/rq1_early-a5fc20b6e0c6",
+ "max_conservation_error_units": 0.0,
+ "order_level_months": [
+  "2016-02-01",
+  "2025-09-01",
+  116
+ ],
+ "qr_ols_refit_max_rel_diff_vs_issued": 2.220446049250313e-16,
+ "qr_solver": "statsmodels QuantReg (IRLS), max_iter 5000",
+ "qr_train_rows_first_last": {
+  "M0": [
+   119,
+   234
+  ],
+  "M1": [
+   73,
+   188
+  ]
+ },
+ "qr_warnings_total": 5,
+ "reference_cost_run": "<THESIS_DATA_DIR>/runs/rq1_early_cost-cbab464b6907",
+ "simulated_months": [
+  "2016-01-01",
+  "2025-09-01",
+  117
+ ],
+ "starting_stock": 41532.0,
+ "status": "exploratory follow-up (PROTOCOL 15.8); no pass or fail verdict; the 15.7 verdict stands",
+ "targets": {
+  "0.8": 0.8,
+  "0.85": 0.85,
+  "0.9": 0.9,
+  "0.95": 0.95,
+  "0.975": 0.975,
+  "10/11": 0.9090909090909091
+ }
+}

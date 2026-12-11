@@ -1,0 +1,63 @@
+{
+ "kind": "rq1_dominicks",
+ "name": "rq1_dominicks",
+ "params": {
+  "categories": [
+   "che",
+   "sna",
+   "sdr",
+   "bjc",
+   "ana",
+   "fre"
+  ],
+  "exchange_seeds": [
+   1,
+   2,
+   3
+  ],
+  "first_target": [
+   1995,
+   12
+  ],
+  "horizon": 8,
+  "inner_weeks": 8,
+  "min_valid_share": 0.8,
+  "n_series": 300,
+  "param_sets": {
+   "deeper": {
+    "min_child_samples": 20,
+    "n_estimators": 300,
+    "num_leaves": 31
+   },
+   "fast": {
+    "learning_rate": 0.1,
+    "min_child_samples": 5,
+    "n_estimators": 100
+   },
+   "product": {},
+   "shallow": {
+    "learning_rate": 0.03,
+    "n_estimators": 400,
+    "num_leaves": 7
+   }
+  },
+  "price_outlier_factor": 5,
+  "price_outlier_min_stores": 3,
+  "regular_price_weeks": 12,
+  "shift_weeks": 26,
+  "test": {
+   "block": 8,
+   "lags": 7,
+   "n_boot": 2000,
+   "seed": 0
+  },
+  "train_start": [
+   1992,
+   9
+  ],
+  "windows": 6,
+  "workers": 8
+ },
+ "protocol": "docs/forecast/thesis/PROTOCOL.md section 16.1-16.3 (commit 112ce9b); Part A only",
+ "seed": 0
+}

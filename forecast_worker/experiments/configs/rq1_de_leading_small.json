@@ -1,0 +1,145 @@
+{
+ "name": "rq1_de_leading_small",
+ "protocol": "docs/forecast/thesis/PROTOCOL.md section 17 (commit 31379a3) and 17.3.1 (commit d57b69f)",
+ "_note": "Small check of PROTOCOL 17.3: 3 divisions (C20, C28, C10), 6 origins evenly spread over the 58; output to THESIS_DATA_DIR/logs (its error figures are not used for any decision).",
+ "frequency": "monthly",
+ "horizons": [
+  1,
+  3,
+  6,
+  12
+ ],
+ "gap": 1,
+ "models": [
+  "lasso"
+ ],
+ "seed": 20261120,
+ "hierarchy": false,
+ "kind": "rq1_de_leading",
+ "dataset": {
+  "id": "de_manufacturing"
+ },
+ "origins": {
+  "count": 58,
+  "spacing": 3
+ },
+ "params": {
+  "train_start": "2002-01-01",
+  "coverage_start": "2000-01-01",
+  "n_lags_indicator": 12,
+  "cv_folds": 10,
+  "n_alphas": 30,
+  "placebo_seeds": [
+   1,
+   2
+  ],
+  "shift_months": 24,
+  "n_boot": 2000,
+  "workers": 6,
+  "shock_window": [
+   "2020-03-01",
+   "2021-06-01"
+  ],
+  "energy_window": [
+   "2022-01-01",
+   "2023-06-01"
+  ],
+  "gain_rule": {
+   "min_gain_pct": 3.0
+  },
+  "named_divisions": [
+   "C20",
+   "C24",
+   "C25",
+   "C28",
+   "C29"
+  ],
+  "reference_run": "rq1_t1_monthly_de-09349b40dbd3-dev2",
+  "bundesbank": {
+   "name": "de_indicators_bbkrt",
+   "ids": [
+    "bbk-orders-domestic",
+    "bbk-orders-foreign",
+    "bbk-orders-industry",
+    "bbk-production"
+   ]
+  },
+  "fred": {
+   "commodities_energy": [
+    "POILBREUSDM",
+    "POILWTIUSDM",
+    "POILDUBUSDM",
+    "PNGASEUUSDM",
+    "PNGASUSUSDM",
+    "PNGASJPUSDM",
+    "PCOALAUUSDM",
+    "PCOPPUSDM",
+    "PALUMUSDM",
+    "PIORECRUSDM",
+    "PNICKUSDM",
+    "PZINCUSDM",
+    "PLEADUSDM",
+    "PTINUSDM",
+    "PRUBBUSDM",
+    "PWHEAMTUSDM",
+    "PMAIZMTUSDM",
+    "PSOYBUSDM",
+    "PSUGAISAUSDM",
+    "PCOTTINDUSDM",
+    "PPOILUSDM",
+    "PLOGSKUSDM",
+    "PSAWMALUSDM",
+    "PALLFNFINDEXM",
+    "PNRGINDEXM",
+    "PMETAINDEXM",
+    "PFOODINDEXM",
+    "PRAWMINDEXM",
+    "PINDUINDEXM",
+    "PPIACO",
+    "WPU0561",
+    "WPU101"
+   ],
+   "exchange_rates": [
+    "EXUSEU",
+    "EXCHUS",
+    "EXJPUS",
+    "EXUSUK",
+    "EXSZUS",
+    "EXKOUS",
+    "RBXMBIS",
+    "NBDEBIS"
+   ],
+   "car_registrations": [
+    "SLRTCR03DEM661N",
+    "SLRTCR03FRM661N",
+    "SLRTCR03ITM661N",
+    "SLRTCR03GBM661N",
+    "SLRTCR03EZM661N",
+    "TOTALNSA"
+   ],
+   "trade_partner_activity": [
+    "IPB50001N",
+    "IPGMFN",
+    "UMTMNO",
+    "DGORDER",
+    "USALOLITOAASTSAM",
+    "CHNLOLITOAASTSAM",
+    "FRALOLITOAASTSAM",
+    "GBRLOLITOAASTSAM",
+    "ITALOLITOAASTSAM",
+    "DEULOLITOAASTSAM",
+    "FRAPROINDMISMEI",
+    "ITAPROINDMISMEI",
+    "GBRPROINDMISMEI"
+   ]
+  },
+  "divisions": [
+   "20",
+   "28",
+   "10"
+  ],
+  "origin_subset": 6,
+  "tol": 0.001,
+  "max_iter": 10000
+ }
+}

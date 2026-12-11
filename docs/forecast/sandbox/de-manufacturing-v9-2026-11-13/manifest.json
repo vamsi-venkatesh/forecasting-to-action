@@ -1,0 +1,192 @@
+{
+ "id": "de-manufacturing-v9-2026-11-13",
+ "title": "German manufacturing turnover, 24 sectors, monthly (Eurostat): evaluation, ranges, issued forecast",
+ "dataset": "manufacturing",
+ "role": "product",
+ "ran_on": "2026-11-13",
+ "commit": "5be164e3ea207cd54023edbb6e78b9625f4a2583",
+ "dirty_product_code": false,
+ "project_id": "fp_a761576d053f7fdb",
+ "jobs": {
+  "profile": "fj_270da58e56f6be86",
+  "evaluate": "fj_21f3c5f70ea406b1",
+  "issue_1": "fj_9511bab421406a87",
+  "issue_2": "fj_be575a71896856fc",
+  "business": "fj_a949432cf3bbfaf6"
+ },
+ "seconds": {
+  "profile": 3.1,
+  "evaluate": 312.2,
+  "issue_1": 9.1,
+  "issue_2": 6.1,
+  "business": 6.1
+ },
+ "environment": "staging (not public)",
+ "provenance": {
+  "turnover": "Eurostat sts_intv_m, Germany, NACE C10-C33, not seasonally adjusted, index 2021=100 (reuse with attribution), real, Jan 2000 to Aug 2026, retrieved 22 Oct 2026",
+  "outside signals": "25 official series read live when you run it: Bundesbank real-time vintages, Eurostat, ECB, OECD, World Bank",
+  "plan": "synthetic illustration: same month of the last two years + 3%; not a company budget",
+  "actions": "none: proposals only, nothing is written anywhere"
+ },
+ "disclosure": "Real public data: Eurostat turnover for 24 German manufacturing sectors, retrieved 22 Oct 2026. The plan it is compared with is a synthetic illustration. Proposals only; nothing is written anywhere.",
+ "what_is_real": [
+  "Turnover of 24 German manufacturing divisions: Eurostat sts_intv_m, index 2021 = 100, not seasonally adjusted, real public data, January 2000 to August 2026 (retrieved 22 Oct 2026).",
+  "Every step ran the product's real pipeline on this Mac on 2026-11-13 (interval policy v9: ranges refitted on the latest published errors, judged by their out-of-sample record; tuned LightGBM among the candidates); nothing on the page is typed in by hand.",
+  "The column mapping and the model approval were given by our driver script acting as the sample visitor, not by a person reviewing the screens.",
+  "The issue time is fixed by the server at 2026-10-22 08:00 UTC, the day the data were retrieved; the last actual is August 2026.",
+  "No proposal is written for this dataset: it ends with the forecast and its evidence."
+ ],
+ "receipt": "project fp_a761576d053f7fdb, jobs profile fj_270da58e56f6be86, evaluate fj_21f3c5f70ea406b1, issue_1 fj_9511bab421406a87, issue_2 fj_be575a71896856fc, business fj_a949432cf3bbfaf6",
+ "files": [
+  {
+   "name": "evaluation_forecasts.csv",
+   "sha256": "98f6205c45be04e09360877fe46e957e3f7ffb7200ee7421864b2cd4de9ca7db",
+   "size": 4070864,
+   "job": "fj_21f3c5f70ea406b1",
+   "kind": "evaluate"
+  },
+  {
+   "name": "evaluation_report.json",
+   "sha256": "0a8d5eea8c9f6e62d7770720f0ed81c42cad40ad80c669311bc75e33d9f68719",
+   "size": 338186,
+   "job": "fj_21f3c5f70ea406b1",
+   "kind": "evaluate"
+  },
+  {
+   "name": "lgbm_settings.json",
+   "sha256": "b1b991b5bc94e811f627db16df0f6467c90684b532989e913558f6a6f068acb4",
+   "size": 4295,
+   "job": "fj_21f3c5f70ea406b1",
+   "kind": "evaluate"
+  },
+  {
+   "name": "selection_frozen.json",
+   "sha256": "c5ba0bcccaff968b11a09abc28d593e3f843fba1983de9a293ea340c24fb31bb",
+   "size": 9141,
+   "job": "fj_21f3c5f70ea406b1",
+   "kind": "evaluate"
+  },
+  {
+   "name": "uncertainty_report.json",
+   "sha256": "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3",
+   "size": 266489,
+   "job": "fj_21f3c5f70ea406b1",
+   "kind": "evaluate"
+  },
+  {
+   "name": "issued_forecast.csv",
+   "sha256": "cb3e32a2712230c6522c9ae97ac402014a0d0aa97f53ded71b92b2761af0b151",
+   "size": 29790,
+   "job": "fj_9511bab421406a87",
+   "kind": "issue"
+  },
+  {
+   "name": "issued_forecast.csv",
+   "sha256": "cb3e32a2712230c6522c9ae97ac402014a0d0aa97f53ded71b92b2761af0b151",
+   "size": 29790,
+   "job": "fj_be575a71896856fc",
+   "kind": "issue"
+  },
+  {
+   "name": "issued_ranges.csv",
+   "sha256": "1ee63a330acf5bccf4b09835ad21a975b65d4a86761bfd2c445ad84e068c583a",
+   "size": 66280,
+   "job": "fj_9511bab421406a87",
+   "kind": "issue"
+  },
+  {
+   "name": "issued_ranges.csv",
+   "sha256": "1ee63a330acf5bccf4b09835ad21a975b65d4a86761bfd2c445ad84e068c583a",
+   "size": 66280,
+   "job": "fj_be575a71896856fc",
+   "kind": "issue"
+  },
+  {
+   "name": "profile.json",
+   "sha256": "00fa1164d06a6259cf8d76fb6847a0c7d2bb81f24fad05d38a07055c3bb63ecc",
+   "size": 10303,
+   "job": "fj_270da58e56f6be86",
+   "kind": "profile"
+  },
+  {
+   "name": "sales_monthly.csv",
+   "sha256": "70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7",
+   "size": 456018,
+   "job": null,
+   "kind": "upload"
+  }
+ ],
+ "omitted": [
+  {
+   "name": "business_analysis.json",
+   "sha256": "6fe6e88428206a366a328553404f27ddbc0054791c07a95d9115a2b0301ca3be",
+   "size": 3334578,
+   "job": "fj_a949432cf3bbfaf6",
+   "kind": "business"
+  },
+  {
+   "name": "management_report.html",
+   "sha256": "70eaf705f07549b080bfa59a2604a6920f03d9515afd98c14f42de845b49d3b3",
+   "size": 10763,
+   "job": "fj_a949432cf3bbfaf6",
+   "kind": "business"
+  },
+  {
+   "name": "forecast_test_report.html",
+   "sha256": "0658caac040a58f982cf23c4c8b7c76a511a8b4259d193331bcc621d4c52d383",
+   "size": 6730,
+   "job": "fj_21f3c5f70ea406b1",
+   "kind": "evaluate"
+  },
+  {
+   "name": "prequential_ranges.csv",
+   "sha256": "d1144525a67413322cebae5f917031c632cf4897c780d615760a940880f2c5b2",
+   "size": 1643160,
+   "job": "fj_21f3c5f70ea406b1",
+   "kind": "evaluate"
+  },
+  {
+   "name": "uncertainty_frozen.json",
+   "sha256": "b366cdd67fefb9e351a3e60fadd31f6969674bfd79ad0a388aee343a1f2d8049",
+   "size": 89638,
+   "job": "fj_21f3c5f70ea406b1",
+   "kind": "evaluate"
+  },
+  {
+   "name": "issue_manifest.json",
+   "sha256": "805324ab5353034b4d851480b5607a1dd6d7d437cdffbc46534185cdbec8e856",
+   "size": 280215,
+   "job": "fj_be575a71896856fc",
+   "kind": "issue"
+  },
+  {
+   "name": "issue_manifest.json",
+   "sha256": "805324ab5353034b4d851480b5607a1dd6d7d437cdffbc46534185cdbec8e856",
+   "size": 280215,
+   "job": "fj_9511bab421406a87",
+   "kind": "issue"
+  },
+  {
+   "name": "uncertainty_report.json",
+   "sha256": "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3",
+   "size": 266489,
+   "job": "fj_be575a71896856fc",
+   "kind": "issue"
+  },
+  {
+   "name": "uncertainty_report.json",
+   "sha256": "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3",
+   "size": 266489,
+   "job": "fj_9511bab421406a87",
+   "kind": "issue"
+  },
+  {
+   "name": "budget.csv",
+   "sha256": "ccd7cf6f219208ab46fe2955a8055c3472d9d2cbba99dd88f3f9d4a772f43191",
+   "size": 7418,
+   "job": null,
+   "kind": "upload"
+  }
+ ],
+ "made_by": "tools/make_sandbox_bundle.py"
+}

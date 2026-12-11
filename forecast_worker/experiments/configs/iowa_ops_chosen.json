@@ -1,0 +1,17 @@
+{
+ "chosen": {
+  "fixed": 2.75,
+  "spreadsheet": 1.25,
+  "system": 0.85
+ },
+ "chosen_json_sha256": "05687f9833b711ce567a851d2d5094e5c436537d8dabfff296479b0cb4a636b0",
+ "fill_rates_tuning_year": {
+  "fixed": 0.9517439524698651,
+  "spreadsheet": 0.95164629423526,
+  "system": 0.9510066936822061
+ },
+ "recorded": "2026-11-17, before any year 1 or year 2 run; not to be changed afterwards (protocol section 4)",
+ "rule": "smallest setting with tuning-year fill rate >= 0.95",
+ "tuning_manifest_sha256": "72daca48d06da0bb476c8629ee3f719a7cd64968f8c571fbafb3419612ffa0ab",
+ "tuning_run": "iowa_ops_tuning-6c62b7f214c1"
+}

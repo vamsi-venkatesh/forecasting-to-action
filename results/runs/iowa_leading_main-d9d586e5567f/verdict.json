@@ -1,0 +1,45 @@
+{
+ "a_holm_and_interval_by_horizon": {
+  "1": false,
+  "2": false,
+  "3": false,
+  "4": false,
+  "5": false,
+  "6": false
+ },
+ "a_pooled_lower": false,
+ "condition_a_all_horizons": false,
+ "condition_a_any_horizon": false,
+ "condition_b": false,
+ "condition_b_by_placebo": {
+  "L+I~placebo1": false,
+  "L+I~placebo10": true,
+  "L+I~placebo2": false,
+  "L+I~placebo3": false,
+  "L+I~placebo4": true,
+  "L+I~placebo5": false,
+  "L+I~placebo6": true,
+  "L+I~placebo7": true,
+  "L+I~placebo8": false,
+  "L+I~placebo9": false
+ },
+ "label": "post hoc, exploratory, second attempt",
+ "passed": false,
+ "pooled_mase_h1_6": {
+  "AutoETS": 1.1339725480988567,
+  "L": 1.3279573114983902,
+  "L+I": 1.3282299045944876,
+  "L+I~placebo1": 1.3245030200506511,
+  "L+I~placebo10": 1.3283114639116989,
+  "L+I~placebo2": 1.3267283430528123,
+  "L+I~placebo3": 1.3275332355610063,
+  "L+I~placebo4": 1.331697358150898,
+  "L+I~placebo5": 1.3274619824272784,
+  "L+I~placebo6": 1.330533466880241,
+  "L+I~placebo7": 1.33536236889645,
+  "L+I~placebo8": 1.3260009729676443,
+  "L+I~placebo9": 1.328110792058012,
+  "seasonal naive": 1.1235946907919647
+ },
+ "reading": "D11 Part B pass rule as read with D9's reading of (a): pooled MASE over horizons 1-6 of L+I below L, and at one or more of the six horizons the Holm p < 0.05 with the bootstrap interval of (L+I - L) entirely below zero; (b) the pooled MASE of L+I below each of the ten placebo sets. The stricter all-horizons reading is shown too."
+}

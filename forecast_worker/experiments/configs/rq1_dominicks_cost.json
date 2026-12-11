@@ -1,0 +1,31 @@
+{
+ "name": "rq1_dominicks_cost",
+ "kind": "rq1_dominicks_cost",
+ "protocol": "docs/forecast/thesis/PROTOCOL.md section 16.4 with the sources of 16.5 (commit f140f0e)",
+ "_caveat": "STATED SIMULATION INPUTS, NOT DATA: costs, lead time and the starting stock are assumptions. The data record sales, not demand. Dominick's Finer Foods (Kilts Center for Marketing, University of Chicago Booth School of Business), academic research use, acknowledgement required.",
+ "seed": 0,
+ "params": {
+  "robust_run": "runs/rq1_dominicks_robust-4fd8b43a7c43",
+  "weekly_file_sha256": "b048db27bd5e199d74897d1aa30f6ee6f0b1d3c8387927d1c58701244d5363de",
+  "categories": ["che", "sna", "sdr", "bjc", "ana", "fre"],
+  "train_start": [1992, 9],
+  "first_target": [1995, 12],
+  "windows": 6,
+  "horizon": 8,
+  "n_series": 300,
+  "min_valid_share": 0.8,
+  "regular_price_weeks": 12,
+  "sources": ["H", "H+P", "H+Pchain", "ets", "seasonal_naive_52"],
+  "targets": [0.80, 0.85, 0.90, 0.95, 0.975],
+  "shortage_to_holding": 10,
+  "sensitivity": [2, 5, 20],
+  "holding_cost": 1.0,
+  "order_cost": 0.0,
+  "start_stock_trail": 28,
+  "forecast_floor": 0.1,
+  "adaptive": {"gamma": 0.05, "alpha_bounds": [0.5, 0.999], "min_errors": 12, "pool": "the source's own past log errors over the item-stores of the same category"},
+  "matched_fill_rate": 0.99,
+  "bootstrap": {"block": 8, "n_boot": 2000, "seed": 0, "dm_lags": 7},
+  "workers": 8
+ }
+}

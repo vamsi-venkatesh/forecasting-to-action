@@ -1,0 +1,9 @@
+set,a,b,level_no,level,foods_minus_hobbies_pct,ci_lo,ci_hi,interval_below_zero
+all_scored,arimax_s,arima,8,store_category,-0.1518910304,-0.2231828733,-0.09976834264,True
+all_scored,arimax_s,arima,9,store_department,-0.1096293337,-0.205558755,-0.03509672398,True
+all_scored,lgbm:Hd+S,lgbm:Hd,8,store_category,0.04845635005,-0.03112162968,0.1427175815,False
+all_scored,lgbm:Hd+S,lgbm:Hd,9,store_department,0.00539287301,-0.05067454597,0.05606555179,False
+without_25dec,arimax_s,arima,8,store_category,-0.1518910304,-0.2231828733,-0.09976834264,True
+without_25dec,arimax_s,arima,9,store_department,-0.1096293337,-0.206617891,-0.03358490108,True
+without_25dec,lgbm:Hd+S,lgbm:Hd,8,store_category,0.04845635005,-0.03112162968,0.1427175815,False
+without_25dec,lgbm:Hd+S,lgbm:Hd,9,store_department,0.00539287301,-0.05018557307,0.05664441941,False

@@ -1,0 +1,9 @@
+{
+ "source_rows": 34928026,
+ "rows_after_data_end_dropped": 0,
+ "item_weeks": 1629474,
+ "negative_item_weeks_set_to_zero": 261,
+ "negative_bottles_removed": 1859.0,
+ "sha256": "7a87204a407a927b5d96c6eb641d1bd5ab182dc46d17c46594db7231d7b98437",
+ "source_sha256": "4ab8db5e6ac4f6195611cc69a3d493ac837d03e0261dfe98c1d8c19cb38db843"
+}

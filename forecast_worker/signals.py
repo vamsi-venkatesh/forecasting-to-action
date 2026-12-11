@@ -45,4 +45,3 @@ def run(data: Path, out: Path, params: dict) -> dict:
     (out / "signals_read.json").write_text(json.dumps({"messages": reads, "cutoff": params.get("cutoff")}, indent=1) + "\n")
     return {"outputs": ["signals_read.json"],
             "summary": {"messages": len(reads), "naming_a_receipt": sum(e["status"] == "read" for e in reads)}}
-

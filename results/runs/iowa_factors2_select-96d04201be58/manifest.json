@@ -1,0 +1,112 @@
+{
+ "config": {
+  "config": {
+   "base_config": "configs/iowa_ops.json",
+   "forecasts_run": "iowa_ops_forecasts-c230a810976b",
+   "label": "post hoc, exploratory, second attempt",
+   "min_free_gb": 1.2,
+   "min_start_gb": 3.0,
+   "n_boot": 2000,
+   "name": "iowa_factors2",
+   "protocol": "docs/forecast/thesis/PROTOCOL_IOWA_OPS.md addition D11 Part A (commit 16c7b87)",
+   "seed": 20261118
+  },
+  "horizons": [
+   1,
+   2
+  ],
+  "origins": {
+   "count": 26,
+   "every": 2
+  },
+  "perm_seeds": [
+   1,
+   2,
+   3
+  ],
+  "price": {
+   "after_weeks": 8,
+   "change_feature": 0.005,
+   "change_reading": 0.02,
+   "columns": [
+    "p:log_price",
+    "p:dlog_4",
+    "p:dlog_13",
+    "p:dlog_52",
+    "p:log_rel_category",
+    "p:weeks_since_change"
+   ],
+   "weeks": 8
+  },
+  "protocol": "PROTOCOL_IOWA_OPS.md addition D11 Part A (commit 16c7b87)",
+  "shift_w1": 26,
+  "stage": "factors2_select",
+  "system": {
+   "answers": {
+    "missing_weeks": "zero",
+    "quantity_columns": {
+     "qty": "units"
+    }
+   },
+   "frequency": "weekly",
+   "gap": 0,
+   "holdout": 8,
+   "horizon": 3,
+   "scale_issue_refit": false
+  },
+  "variants": [
+   "H",
+   "H+P",
+   "H+W1",
+   "H+W1+P",
+   "H+W1~shift26",
+   "H+P~perm1",
+   "H+P~perm2",
+   "H+P~perm3",
+   "H+W1+P~perm1",
+   "H+W1+P~perm2",
+   "H+W1+P~perm3"
+  ]
+ },
+ "config_sha256": "96d04201be58457286248db9bbd39f988b0e6d08edee50887cc85e90f6a99b99",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "iowa_factors2_select",
+ "git": {
+  "commit": "587179a25bbd14eb74861ec5172aa20711acaac6",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<REPO>/forecast_worker/experiments/configs/iowa_factors2.json": "c85d89e8bae3133432296e5dbc2002e3274022e36e731d150c953172b5089820",
+  "<IOWA_DATA_DIR>/derived/item_attributes.parquet": "8f35b38107a8849947e543494a6c0ff075a952b1a1fa3b46ca9f2e8067ca749a",
+  "<IOWA_DATA_DIR>/derived/warehouse_weekly_item.parquet": "d42cda3627405b1c086fa6fc26d748b85ef71aa6914acf2c47b028d824c2b603",
+  "<IOWA_DATA_DIR>/derived/weekly_store_item.parquet": "17b6718d70c234b2e7d2ffe5b6955c56ad61f9876230b46408ec2aa5d37af5a3",
+  "<THESIS_DATA_DIR>/runs/iowa_ops_forecasts-c230a810976b/manifest.json": "626951279932658693c20e508995f945c0c986670ef0f5e76f55cf929ba898a6"
+ },
+ "outputs": {
+  "info.json": "8e75e22848e41386f0acf97e0923a7925d60bb8dffe5ef71a27c29f6a4c39be1",
+  "pooled.csv": "e19a1afbee82cf401f6e5e5a42802db9e8dd0d2c14d34156a4bc1d18e0c73410",
+  "run_parts.json": "d4a7ea7a27ef3b5562a6c56ff7167c839d12072840af8e912be8dfb348abb2b5",
+  "selected.json": "5325b62aac4759107689cbbcc62543ba28b6ed227041ddb9381bb5a34f6016ff",
+  "tests.csv": "ad6f1ea18d15954d65eb7f16a1324688e1e1071fb275f6e1587402b039c11672"
+ },
+ "peak_rss_mb": 929.4,
+ "run": {
+  "wall_seconds_parts_sum": 7502.9
+ },
+ "started_utc": "2026-11-18T21:15:49+00:00",
+ "wall_seconds": 17.85
+}

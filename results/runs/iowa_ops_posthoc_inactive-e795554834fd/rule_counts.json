@@ -1,0 +1,86 @@
+{
+ "tuning": {
+  "d61_frame_all_items_h1_2": {
+   "forecast_units_removed": 13657.196210999999,
+   "forecasts_set_to_zero": 2026,
+   "items": 2238,
+   "items_with_a_forecast_above_zero_set_to_zero": 50,
+   "of_them_above_zero": 1283,
+   "origins": 52
+  },
+  "inactive_decisions_with_order_level_above_0": {
+   "0.85": 243,
+   "0.99": 702
+  },
+  "inactive_item_decisions": 716,
+  "simulated_items_decisions_h1_3": {
+   "forecast_units_removed": 19138.066182000002,
+   "forecasts_set_to_zero": 2148,
+   "items": 1714,
+   "items_with_a_forecast_above_zero_set_to_zero": 48,
+   "of_them_above_zero": 1913,
+   "origins": 53
+  },
+  "system_levels_with_rule": {
+   "first_pool_size": 50,
+   "forecast_missing_item_decisions": 0,
+   "min_pool_size": 50
+  }
+ },
+ "year1": {
+  "d61_frame_all_items_h1_2": {
+   "forecast_units_removed": 101503.989535,
+   "forecasts_set_to_zero": 11874,
+   "items": 2238,
+   "items_with_a_forecast_above_zero_set_to_zero": 153,
+   "of_them_above_zero": 6873,
+   "origins": 52
+  },
+  "inactive_decisions_with_order_level_above_0": {
+   "0.85": 566,
+   "0.99": 1549
+  },
+  "inactive_item_decisions": 1709,
+  "simulated_items_decisions_h1_3": {
+   "forecast_units_removed": 85430.189747,
+   "forecasts_set_to_zero": 5127,
+   "items": 1912,
+   "items_with_a_forecast_above_zero_set_to_zero": 65,
+   "of_them_above_zero": 2641,
+   "origins": 53
+  },
+  "system_levels_with_rule": {
+   "first_pool_size": 52,
+   "forecast_missing_item_decisions": 0,
+   "min_pool_size": 52
+  }
+ },
+ "year2": {
+  "d61_frame_all_items_h1_2": {
+   "forecast_units_removed": 679343.729702,
+   "forecasts_set_to_zero": 22198,
+   "items": 2238,
+   "items_with_a_forecast_above_zero_set_to_zero": 193,
+   "of_them_above_zero": 10115,
+   "origins": 51
+  },
+  "inactive_decisions_with_order_level_above_0": {
+   "0.85": 412,
+   "0.99": 858
+  },
+  "inactive_item_decisions": 967,
+  "simulated_items_decisions_h1_3": {
+   "forecast_units_removed": 21177.057208,
+   "forecasts_set_to_zero": 2709,
+   "items": 1956,
+   "items_with_a_forecast_above_zero_set_to_zero": 66,
+   "of_them_above_zero": 2172,
+   "origins": 52
+  },
+  "system_levels_with_rule": {
+   "first_pool_size": 52,
+   "forecast_missing_item_decisions": 1956,
+   "min_pool_size": 52
+  }
+ }
+}

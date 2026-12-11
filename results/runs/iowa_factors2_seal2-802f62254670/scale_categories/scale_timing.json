@@ -1,0 +1,107 @@
+{
+ "seconds": {
+  "load": 0.139,
+  "classify": 0.001,
+  "pool_start": 0.977,
+  "backtest": {
+   "adida": 0.0,
+   "croston_sba": 0.0,
+   "ets": 6.644,
+   "imapa": 0.0,
+   "lgbm_global": 0.946,
+   "moving_average_13": 0.0,
+   "naive": 0.012,
+   "seasonal_naive_52": 0.011,
+   "theta": 14.688,
+   "tsb": 0.0
+  },
+  "backtest_total": 6.226,
+  "selection": 0.099,
+  "tail": {
+   "adida": 0.0,
+   "croston_sba": 0.0,
+   "ets": 0.109,
+   "imapa": 0.0,
+   "lgbm_global": 1.098,
+   "moving_average_13": 0.0,
+   "naive": 0.019,
+   "seasonal_naive_52": 0.025,
+   "theta": 1.84,
+   "tsb": 0.0
+  },
+  "tail_total": 1.182,
+  "calibration": 3.133,
+  "holdout": 0.039,
+  "write_forecasts": 0.352,
+  "issue": 4.498,
+  "write": 0.007,
+  "total": 16.661
+ },
+ "series": 42,
+ "execution": {
+  "workers": 4,
+  "start_method": "spawn",
+  "chunks": 14,
+  "pool_start_seconds": 0.977,
+  "parent_peak_rss_mb": 1403.6,
+  "worker_peak_rss_mb": [
+   204.2,
+   205.5,
+   205.5,
+   205.7
+  ],
+  "worker_peak_rss_mb_sum": 820.9,
+  "worker_threads": [
+   {
+    "env": {
+     "OMP_NUM_THREADS": "1",
+     "OPENBLAS_NUM_THREADS": "1",
+     "MKL_NUM_THREADS": "1",
+     "VECLIB_MAXIMUM_THREADS": "1",
+     "NUMEXPR_NUM_THREADS": "1",
+     "NUMBA_NUM_THREADS": "1"
+    },
+    "threadpools": []
+   },
+   {
+    "env": {
+     "OMP_NUM_THREADS": "1",
+     "OPENBLAS_NUM_THREADS": "1",
+     "MKL_NUM_THREADS": "1",
+     "VECLIB_MAXIMUM_THREADS": "1",
+     "NUMEXPR_NUM_THREADS": "1",
+     "NUMBA_NUM_THREADS": "1"
+    },
+    "threadpools": []
+   },
+   {
+    "env": {
+     "OMP_NUM_THREADS": "1",
+     "OPENBLAS_NUM_THREADS": "1",
+     "MKL_NUM_THREADS": "1",
+     "VECLIB_MAXIMUM_THREADS": "1",
+     "NUMEXPR_NUM_THREADS": "1",
+     "NUMBA_NUM_THREADS": "1"
+    },
+    "threadpools": []
+   },
+   {
+    "env": {
+     "OMP_NUM_THREADS": "1",
+     "OPENBLAS_NUM_THREADS": "1",
+     "MKL_NUM_THREADS": "1",
+     "VECLIB_MAXIMUM_THREADS": "1",
+     "NUMEXPR_NUM_THREADS": "1",
+     "NUMBA_NUM_THREADS": "1"
+    },
+    "threadpools": []
+   }
+  ],
+  "chunk_size": 3,
+  "lgbm_threads": 1,
+  "blocks": 1,
+  "block_series": 5000,
+  "work_dir_mb": 1.5
+ },
+ "note": "wall-clock seconds and execution of this run; the only output that differs between runs of the same input with different worker counts, chunk sizes or block sizes"
+}

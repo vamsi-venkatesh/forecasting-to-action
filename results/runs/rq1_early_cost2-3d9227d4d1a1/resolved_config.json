@@ -1,0 +1,73 @@
+{
+ "kind": "rq1_early_cost2",
+ "name": "rq1_early_cost2",
+ "params": {
+  "adaptive": {
+   "alpha_bounds": [
+    0.5,
+    0.999
+   ],
+   "errors": "all own past log errors known at the order date",
+   "gamma": 0.05,
+   "min_errors": 12
+  },
+  "backlog": false,
+  "band_pool": 24,
+  "bootstrap": {
+   "block": 12,
+   "n_boot": 2000,
+   "seed": 0
+  },
+  "dm_lags": 1,
+  "forecast_file_sha256": "8619a9304ff2d01ab639b94479ceeef900349f0b074e9e4750b6cc8960955ba3",
+  "forecast_run": "runs/rq1_early-a5fc20b6e0c6",
+  "holding_cost": 1.0,
+  "issue_day": 8,
+  "k": 2,
+  "matched_fill_rate": 0.99,
+  "min_order": 0,
+  "order_cost": 0.0,
+  "pack_size": 1,
+  "pair": "A",
+  "qr": {
+   "max_iter": 5000,
+   "models": [
+    "M0",
+    "M1"
+   ],
+   "signal": "GASREGW",
+   "solver": "statsmodels QuantReg",
+   "train_start": "2006-01-01",
+   "weekly": true
+  },
+  "reference_cost_run": "runs/rq1_early_cost-cbab464b6907",
+  "review_period": 1,
+  "shock_window": [
+   "2020-03-01",
+   "2021-06-01"
+  ],
+  "shortage_to_holding": 10,
+  "sim_months": [
+   "2016-01-01",
+   "2025-09-01"
+  ],
+  "sources": {
+   "M0": "M0",
+   "M1": "M1",
+   "ets": "ets",
+   "snaive": "snaive"
+  },
+  "start_stock_trail": 28,
+  "target": "RSGASSN",
+  "target_source": "us_retail_alfred",
+  "targets": [
+   0.8,
+   0.85,
+   0.9,
+   0.95,
+   0.975
+  ]
+ },
+ "protocol": "docs/forecast/thesis/PROTOCOL.md section 15.8 (commit 2b2d845)",
+ "seed": 0
+}

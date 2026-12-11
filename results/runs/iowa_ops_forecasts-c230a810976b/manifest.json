@@ -1,0 +1,55 @@
+{
+ "config": {
+  "block": 8,
+  "data_end": "2026-10-19",
+  "items": "union of the eligible items of the tuning year, year 1 and year 2",
+  "name": "iowa_ops_forecasts",
+  "protocol": "PROTOCOL_IOWA_OPS.md sections 4, D2",
+  "system": {
+   "answers": {
+    "missing_weeks": "zero",
+    "quantity_columns": {
+     "qty": "units"
+    }
+   },
+   "frequency": "weekly",
+   "gap": 0,
+   "holdout": 8,
+   "horizon": 3
+  },
+  "warmup": "2022-11-07"
+ },
+ "config_sha256": "c230a810976b2a125876dd83e9cc6cf727aeec30e21a1f0f78741cbf39f4eaf3",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "iowa_ops_forecasts",
+ "git": {
+  "commit": "46dcefd1fd3156bfca7676b9562ac66eebd95633",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<IOWA_DATA_DIR>/derived/item_attributes.parquet": "8f35b38107a8849947e543494a6c0ff075a952b1a1fa3b46ca9f2e8067ca749a",
+  "<IOWA_DATA_DIR>/derived/warehouse_weekly_item.parquet": "d42cda3627405b1c086fa6fc26d748b85ef71aa6914acf2c47b028d824c2b603",
+  "<IOWA_DATA_DIR>/derived/weekly_store_item.parquet": "17b6718d70c234b2e7d2ffe5b6955c56ad61f9876230b46408ec2aa5d37af5a3"
+ },
+ "outputs": {
+  "forecasts_summary.json": "0bd4a666e949a3bba94b2216afb66d67a46d603fc3b73087e0450cdb7362b805",
+  "system_forecasts.parquet": "ac6e6bb9e8586fbd21530da87c2406eed7c0b55d0e9ff64dbb80250769b63deb"
+ },
+ "peak_rss_mb": 1308.4,
+ "started_utc": "2026-11-17T11:52:49+00:00",
+ "wall_seconds": 3389.75
+}

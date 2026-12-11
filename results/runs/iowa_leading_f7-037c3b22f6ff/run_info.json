@@ -1,0 +1,128 @@
+{
+ "indicators": {
+  "CPIAUCNS": {
+   "group": "F2",
+   "transform": "log"
+  },
+  "IANA": {
+   "group": "F5",
+   "transform": "log"
+  },
+  "IAUR": {
+   "group": "F5",
+   "transform": "log"
+  },
+  "PMAIZMTUSDM": {
+   "group": "F5",
+   "transform": "log"
+  },
+  "PSOYBUSDM": {
+   "group": "F5",
+   "transform": "log"
+  },
+  "RSAFSNA": {
+   "group": "F4",
+   "transform": "log"
+  },
+  "RSDBSN": {
+   "group": "F4",
+   "transform": "log"
+  },
+  "RSFSDPN": {
+   "group": "F4",
+   "transform": "log"
+  },
+  "UMCSENT": {
+   "group": "F3",
+   "transform": "log"
+  },
+  "UNRATE": {
+   "group": "F3",
+   "transform": "log"
+  },
+  "bls.apu00007471a": {
+   "group": "F3",
+   "transform": "log"
+  },
+  "fred.ces0500000003": {
+   "group": "F3",
+   "transform": "log"
+  },
+  "fred.cusr0000saf116": {
+   "group": "F2",
+   "transform": "log"
+  },
+  "fred.cuur0200saf116": {
+   "group": "F2",
+   "transform": "log"
+  },
+  "noaa.ia.precip_in": {
+   "group": "F6",
+   "transform": "weather"
+  },
+  "noaa.ia.tmean_f": {
+   "group": "F6",
+   "transform": "weather"
+  },
+  "us_consumer_spending:tone": {
+   "group": "F7",
+   "transform": "diff"
+  },
+  "us_consumer_spending:vol": {
+   "group": "F7",
+   "transform": "log"
+  },
+  "us_layoffs:tone": {
+   "group": "F7",
+   "transform": "diff"
+  },
+  "us_layoffs:vol": {
+   "group": "F7",
+   "transform": "log"
+  },
+  "us_retail_sales:tone": {
+   "group": "F7",
+   "transform": "diff"
+  },
+  "us_retail_sales:vol": {
+   "group": "F7",
+   "transform": "log"
+  }
+ },
+ "origins_per_horizon": {
+  "1": 48,
+  "2": 48,
+  "3": 48,
+  "4": 48,
+  "5": 48,
+  "6": 48,
+  "9": 48,
+  "12": 48
+ },
+ "rows_first_origin_by_horizon": {
+  "1": "2018-12-01",
+  "2": "2018-11-01",
+  "3": "2018-10-01",
+  "4": "2018-09-01",
+  "5": "2018-08-01",
+  "6": "2018-07-01",
+  "9": "2018-04-01",
+  "12": "2018-01-01"
+ },
+ "series": [
+  "total",
+  "brandy",
+  "cocktails and ready-to-drink",
+  "gin",
+  "liqueurs and cordials",
+  "other",
+  "rum",
+  "tequila and mezcal",
+  "vodka",
+  "whiskey"
+ ],
+ "timing": {
+  "features_seconds": 39.5,
+  "fits_seconds": 5130.1
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "config_sha256": "7ff612ee8eed659a137699f56281d295ed31bcf9130d067619bcb5ca113af26e",
+ "config_source": "<REPO>/forecast_worker/experiments/configs/final_rq2_inner_validation.json",
+ "dataset": {
+  "id": "m4_monthly",
+  "levels": [
+   "series"
+  ],
+  "licence": "No licence file in the Mcompetitions/M4-methods repository (GitHub API: none). Published by the M4 organisers for research use (Makridakis et al. 2020, IJF 36(1)); cite the paper. Unverified beyond that.",
+  "note": "RESERVED = the official M4 18-month test block of every series (rebased dates 2018-07..2019-12). Sample drawn only from the dev pool (sealed calibration IDs excluded). The dev pool's test values were already read once in Oct 2026 development (Monthly-test-DEV-ONLY.csv).",
+  "series_nodes": 300,
+  "source_url": "https://raw.githubusercontent.com/Mcompetitions/M4-methods/master/Dataset/",
+  "subset": {
+   "n_series": 300,
+   "seed": 20261112
+  }
+ },
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "rq2_inner_validation_final",
+ "gap": {
+  "measured_gap": 0,
+  "measured_lag_days": 0.0
+ },
+ "git": {
+  "commit": "b9fb59b7bee8cdcfa761aa4b8f7f1ea54e35840d",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<THESIS_DATA_DIR>/m4/dev-pool.json": "58a58eaa5aa06593f522bf2605bb59e0104ad6b7553b5851dbf446a765288ff0",
+  "<THESIS_DATA_DIR>/m4/raw/M4-info.csv": "26a75cc9b9f65e351b39b0bdbb7e3464ac837df0baf541ab55abdd2ba1a14c88",
+  "<THESIS_DATA_DIR>/m4/raw/Monthly-test.csv": "5e3538bf23b4a09f4078180c3e2b34859f0382e1c4f22564affc1797e8f3f48f",
+  "<THESIS_DATA_DIR>/m4/raw/Monthly-train.csv": "63aaa56198b4a22279a2fec541f56921f3bed6d8e0f84e550206df9276f2e9b9"
+ },
+ "origins": [
+  "2018-06-01",
+  "2018-09-01",
+  "2018-12-01"
+ ],
+ "outputs": {
+  "comparisons.csv": "ad91717d63003fced9fbb4acf98f9f68a819f19a1a98aa906b791f2e07051957",
+  "final_evaluation_opened.json": "6a7adfcb096f8667357ae40e85ca3273df85844b484aef5199a6a510a804155e",
+  "forecasts.parquet": "a58476b92493b19390e1e0499e6eb0f1502d04dca04e6947aa007be3e0ccfe60",
+  "metrics.csv": "a4d7f64bb5aaa9231c9f7a5fbc940bcb3a148b00b1dc92ecdcf8f6a0ebe508f5",
+  "resolved_config.json": "44160dd30796f5c1de4ce0c007dc48c16e546c2223b64baebd673fd57b42080d",
+  "results.json": "76f4c666a91532a8e7d1a2859e5519b16a0713bf510dedb05b3513a98f48165c",
+  "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ },
+ "peak_rss_mb": 320.2,
+ "population": {
+  "methods": 3,
+  "points_per_method": 3600
+ },
+ "reserved": {
+  "development_end": "2018-06-01",
+  "final_record_sha256": "85b9437920521afdf3a36832a9d26b0ea6317eba3c134f09e3cc9a7d0ec2d5c3",
+  "opened": true,
+  "periods": 18,
+  "start": "2018-07-01"
+ },
+ "run": {
+  "kind_seconds": 116.9
+ },
+ "started_utc": "2026-11-13T16:19:04+00:00",
+ "wall_seconds": 118.5
+}

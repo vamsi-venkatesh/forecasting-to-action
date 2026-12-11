@@ -10,6 +10,7 @@ database. Nothing here calls a model: every number is computed.
 from __future__ import annotations
 
 import json
+import hashlib
 import shutil
 import sys
 import tempfile
@@ -34,7 +35,13 @@ COLUMNS_QUESTION = ("This file does not use the standard column names. Confirm w
 def _mapped(job: dict, data: Path) -> dict:
     """Unfamiliar files become the standard copy the pipeline reads, from the person's confirmed mapping."""
     from .mapping import canonicalize
-    return canonicalize(data, (job.get("params") or {}).get("answers") or {})
+    params = job.setdefault("params", {})
+    answers = dict(params.get("answers") or {})
+    if params.get("unit") and answers.get("columns"):
+        answers["quantity_columns"] = {column: params["unit"] if meaning == "target" else meaning
+                                        for column, meaning in (answers.get("quantity_columns") or {}).items()}
+    params["answers"] = answers
+    return canonicalize(data, answers)
 
 
 def run_profile(job: dict, out: Path) -> dict:
@@ -72,17 +79,49 @@ def run_baseline(job: dict, out: Path) -> dict:
     return baseline(data, out, job.get("params") or {})
 
 
+def _scale(job: dict) -> bool:
+    """The scale path (forecast_worker/scale, docs/forecast/SCALE_PATH.md) runs only on an explicit engine = "scale";
+    anything else leaves the default path exactly as it was."""
+    return (job.get("params") or {}).get("engine") == "scale"
+
+
+def _price_input(job: dict, data: Path, value_columns: dict | None) -> None:
+    """D12: before the mapping step replaces the raw files, the item-week revenue and quantity for the price group of the
+    outside-factors step (scale/price.py). Nothing is written when the file has no revenue column."""
+    from .scale.price import write_input
+    write_input(data, (job.get("params") or {}).get("answers") or {}, value_columns)
+
+
 def run_evaluate(job: dict, out: Path) -> dict:
     from .evaluate import evaluate
     data = _stage(job["inputs"])
+    _combine_indicators(data)
+    f = (job.get("params") or {}).get("factors") or {}
+    if _scale(job) and f.get("on"):
+        _price_input(job, data, f.get("value_columns"))
     _mapped(job, data)
+    if _scale(job):
+        from .scale import evaluate as scale_evaluate
+        return scale_evaluate(data, out, job.get("params") or {})
     return evaluate(data, out, job.get("params") or {})
 
 
 def run_issue(job: dict, out: Path) -> dict:
     from .operate import issue
     data = _stage(job["inputs"])
+    _combine_indicators(data)
+    if _scale(job) and (data / "scale_issue_calibration.json").exists():
+        e = (json.loads((data / "scale_issue_calibration.json").read_text()).get("settings") or {}).get("lgbm_exog") or {}
+        if e.get("price"):              # D12: the approved evaluation used the price group
+            _price_input(job, data, e["price"].get("value_columns"))
     _mapped(job, data)
+    if _scale(job):
+        from .scale import issue as scale_issue
+        from . import guards
+        params = job.get("params") or {}
+        result = scale_issue(data, out, params)
+        g = guards.settings(params.get("guards"))       # D6.2 / D6.3: only when the product asks (case runs never do)
+        return guards.issue_file(data, out, params, g, result) if g else result
     return issue(data, out, job.get("params") or {})
 
 
@@ -116,7 +155,85 @@ def run_ingest(job: dict, out: Path) -> dict:
     return run(data, out, job.get("params") or {})
 
 
-KINDS = {"signals": run_signals, "ingest": run_ingest, "scenario": run_scenario_job, "context": run_context, "profile": run_profile, "baseline": run_baseline, "evaluate": run_evaluate, "issue": run_issue, "plan": run_plan_job}
+def _combine_indicators(data: Path):
+    vintages=sorted(data.glob('indicator_vintage_*.csv'))
+    if vintages:
+        import pandas as pd
+        frames=[pd.read_csv(p) for p in vintages]
+        if (data/'indicators.csv').exists():frames.append(pd.read_csv(data/'indicators.csv'))
+        pd.concat(frames,ignore_index=True).drop_duplicates().to_csv(data/'indicators.csv',index=False)
+        for p in vintages:p.unlink()
+
+
+def run_indicators(job: dict, out: Path) -> dict:
+    from .indicators import run
+    return run(out, job.get("params") or {})
+
+
+def run_business(job: dict, out: Path) -> dict:
+    from .business import run
+    data = _stage(job["inputs"])
+    try:
+        vintages = sorted(data.glob("indicator_vintage_*.csv"))
+        if vintages:
+            import pandas as pd
+            frames = [pd.read_csv(p) for p in vintages]
+            if (data / "indicators.csv").exists():
+                frames.append(pd.read_csv(data / "indicators.csv"))
+            pd.concat(frames, ignore_index=True).drop_duplicates().to_csv(data / "indicators.csv", index=False)
+            (data / "indicator_vintages_manifest.json").write_text(json.dumps({p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in vintages}))
+            for p in vintages:
+                p.unlink()
+        news = sorted(data.glob("news_vintage_*.csv"))
+        if news:
+            import pandas as pd
+            pd.concat([pd.read_csv(p) for p in news]).sort_values("available_at").drop_duplicates("news_id").to_csv(data / "news.csv", index=False)
+            for p in news:
+                p.unlink()
+        _mapped(job, data)
+        return run(data, out, job.get("params") or {})
+    finally:
+        shutil.rmtree(data, ignore_errors=True)
+
+
+def run_value(job: dict, out: Path) -> dict:
+    from .value_job import run
+    data = _stage(job["inputs"])
+    try:
+        return run(data, out, job.get("params") or {})
+    finally:
+        shutil.rmtree(data, ignore_errors=True)
+
+
+def run_cycle(job: dict, out: Path) -> dict:
+    """D5.4: the weekly cycle's first step, read the new week (forecast_worker/cycle.py)."""
+    from .cycle import run
+    data = _stage(job["inputs"])
+    try:
+        return run(data, out, job.get("params") or {})
+    finally:
+        shutil.rmtree(data, ignore_errors=True)
+
+
+def run_news_review(job,out):
+    import csv
+    from datetime import datetime
+    from urllib.parse import urlsplit
+    cutoff=datetime.fromisoformat(job['params']['cutoff']);sources={}
+    for name,path in job['inputs'].items():
+        if name!='news.csv':continue
+        with Path(path).open() as f:
+            for row in csv.DictReader(f):
+                url=urlsplit(row.get('url',''))
+                if url.scheme not in ('http','https') or not url.hostname or url.username or url.password:continue
+                if datetime.fromisoformat(row['available_at'])<=cutoff and datetime.fromisoformat(row['published_at'])<=cutoff:
+                    sources[row['news_id']]={k:row[k][:1000] for k in ['news_id','title','url','published_at','available_at','source']}
+    doc={'cutoff':cutoff.isoformat(),'sources':sorted(sources.values(),key=lambda r:r['published_at'],reverse=True)[:15]}
+    (out/'news_review_inputs.json').write_text(json.dumps(doc,indent=2)+'\n')
+    return {'outputs':['news_review_inputs.json'],'summary':{'references':len(doc['sources'])}}
+
+
+KINDS = {"news_review":run_news_review,"news": lambda job, out: __import__("forecast_worker.news", fromlist=["run"]).run(out, job.get("params") or {}), "spec_draft": lambda job, out: {"outputs": [], "summary": {}}, "indicators": run_indicators, "business": run_business, "signals": run_signals, "ingest": run_ingest, "scenario": run_scenario_job, "context": run_context, "profile": run_profile, "baseline": run_baseline, "evaluate": run_evaluate, "issue": run_issue, "plan": run_plan_job, "value": run_value, "cycle": run_cycle}
 
 
 def main() -> int:
@@ -133,12 +250,11 @@ def main() -> int:
     import resource
     rss = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss      # KB on Linux, bytes on macOS
     result["summary"]["peak_rss_mb"] = round(rss / (1024 * 1024) if sys.platform == "darwin" else rss / 1024, 1)
-    if os.environ.get("VVDEX_CORRELATION_ID"):
-        result["summary"]["correlation_id"] = os.environ["VVDEX_CORRELATION_ID"][:64]
+    if os.environ.get("FORECAST_CORRELATION_ID"):
+        result["summary"]["correlation_id"] = os.environ["FORECAST_CORRELATION_ID"][:64]
     print(json.dumps(result))
     return 0
 
 
 if __name__ == "__main__":
     sys.exit(main())
-

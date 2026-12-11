@@ -1,0 +1,146 @@
+{
+ "config": {
+  "kind": "rq1_dominicks_cost2",
+  "name": "rq1_dominicks_cost2",
+  "params": {
+   "bootstrap": {
+    "block": 8,
+    "dm_lags": 7,
+    "n_boot": 2000,
+    "seed": 0
+   },
+   "categories": [
+    "che",
+    "sna",
+    "sdr",
+    "bjc",
+    "ana",
+    "fre"
+   ],
+   "first_target": [
+    1995,
+    12
+   ],
+   "holding_cost": 1.0,
+   "horizon": 8,
+   "matched_fill_rates": [
+    0.95,
+    0.99
+   ],
+   "min_valid_share": 0.8,
+   "n_series": 300,
+   "order_cost": 0.0,
+   "order_level": {
+    "additive": "point + tau-quantile (inverted cdf) of the item's own training-week additive errors (weeks 156 .. 325), level >= 0; ETS one-step in-sample residuals, seasonal naive y_m - y_(m-52)",
+    "lgbm": "LightGBM quantile objective at each tau, same features, rows and chosen param set as the h = 2 point model (robust run results.json), level >= 0"
+   },
+   "param_sets": {
+    "deeper": {
+     "min_child_samples": 20,
+     "n_estimators": 300,
+     "num_leaves": 31
+    },
+    "fast": {
+     "learning_rate": 0.1,
+     "min_child_samples": 5,
+     "n_estimators": 100
+    },
+    "product": {},
+    "shallow": {
+     "learning_rate": 0.03,
+     "n_estimators": 400,
+     "num_leaves": 7
+    }
+   },
+   "regular_price_weeks": 12,
+   "robust_run": "runs/rq1_dominicks_robust-4fd8b43a7c43",
+   "sensitivity": [
+    2,
+    5,
+    20
+   ],
+   "shortage_to_holding": 10,
+   "sources": [
+    "H",
+    "H+P",
+    "H+Pchain",
+    "ets",
+    "seasonal_naive_52"
+   ],
+   "start_stock_trail": 28,
+   "stock_check_limit": 20,
+   "targets": [
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.975
+   ],
+   "train_start": [
+    1992,
+    9
+   ],
+   "weekly_file_sha256": "b048db27bd5e199d74897d1aa30f6ee6f0b1d3c8387927d1c58701244d5363de",
+   "windows": 6,
+   "workers": 8
+  },
+  "protocol": "docs/forecast/thesis/PROTOCOL.md section 16.6 (commit b00fad8), correcting the order level of 16.4; everything else as run rq1_dominicks_cost-0b3c2a1d2845",
+  "seed": 0
+ },
+ "config_sha256": "320953a34de75a69b3c1138a18087d479d6151cc2d74c36b62ac600a73faffa4",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "rq1_dominicks_cost2",
+ "git": {
+  "commit": "6d3a7525a136e9d6e5aff6f2a45b241da6f51e69",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcana.csv": "4d9fa4839d398e56f33b8fecc973a9b2834e40aae9dc3873427fa793248846b8",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcbjc.csv": "8f5fb0c24cc03e69379c249620688d9a66535b2dfdbe1c1a3ed00f2472b52e33",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcche.csv": "318363a838f773f99c0397f1789e67f681e21c13b0929e34a3c0be982d6523ff",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcfre.csv": "b55acd3618c385173011ba959769b1637da99ee93ee6b24559d0d7d3822e57d9",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcsdr.csv": "f505c8c341d9ed29f186bbb203d7849ddfec5f2f9b41e3501de4565bbffcc277",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcsna.csv": "5ce04b56bfd5c9c71d7e3e0f799acc4fcd7253326ae3c8443bd307e0b9518f12",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wana_csv.zip": "c05413f62d60ae2db997589c1c00e41f195c2af1d8a0e6e6015c920679a0b7af",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wbjc_csv.zip": "67a5feffd941f2abd53aa70e4c560f09523a3c9ddb4396ef50f1691233fe4d7b",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wche_csv.zip": "9eed85e4af7425aaa94799659646999730ea1ba4339856ff6a4c3b38e09041d2",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wfre_csv.zip": "090791a2c2131df1ce5d2e5cc0ac9be122a57c306a5f7827141895e2c3f5d70f",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wsdr_csv.zip": "0926fb3534a4b77758f331f94d5db81ae1e2dafd650277bab85669c86921f087",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wsna_csv.zip": "9a1d3f078efa12625ef9b4b3c9d4482aa643634a7740d83d0a8f56222a1d5be6",
+  "<THESIS_DATA_DIR>/runs/rq1_dominicks_robust-4fd8b43a7c43/forecasts_h2_weekly.parquet": "b048db27bd5e199d74897d1aa30f6ee6f0b1d3c8387927d1c58701244d5363de",
+  "<THESIS_DATA_DIR>/runs/rq1_dominicks_robust-4fd8b43a7c43/manifest.json": "f4625b6f7b0468cbbbb917f200d97267c0b89306b7a54669493b54048a6dff3b",
+  "<THESIS_DATA_DIR>/runs/rq1_dominicks_robust-4fd8b43a7c43/results.json": "d45f533d8cc53e292eea950481095c0a4447efee4d93088e16ab8a141d2d6a01"
+ },
+ "outputs": {
+  "comparisons.csv": "42faa8bc06d319713057fe4bbd52cd995d35d8d63b2a9a0c1d7c4e0a7642043d",
+  "item_weekly.parquet": "169a1981959fa89688f200546bddcbdbdb94011ec037a4a52d9c12adb3c8ad31",
+  "lgbm_h2_quantiles_weekly.parquet": "f543997a72c2a2043a6df72bd38ae64568b8cf9f8d8fd156187c771c3c0770ac",
+  "matched_fill.csv": "616bea553c92facf66f4df2a98e852c312633f1c6b8bdf2850d97618411507bb",
+  "metrics.csv": "e19e40253af614ad891179ee98124b0df2ea87cada958f1a76b94250078e396b",
+  "pinball.csv": "1df719e389ff88b8782284d2ed67b12b3a2fc9c1c9d3f6024d5bbf8085190c78",
+  "resolved_config.json": "82765a2f8766cb0568aedaf9d1204af0fca317175e294fe818eeac8a5dbca0dd",
+  "stock_check.csv": "130a9f014a46a55fc6316e6ef2d306242488e0b1b2270bb694198fc33d4fc648",
+  "summary.json": "0da04f8086bb1977f27080eb63d3a3f74b050cea6b91dc79f9e7f1f037b0d747",
+  "weekly.csv": "146a956e1b58909a77aad6292c881f2b62cd6c5f10e4e0cfdd2f6c9a838dcc94"
+ },
+ "peak_rss_mb": 3500.9,
+ "run": {
+  "caveat": "STATED SIMULATION INPUTS, NOT DATA: costs, lead time and the starting stock are assumptions. The data record sales, not demand: a sell-out looks like low demand."
+ },
+ "started_utc": "2026-11-19T23:57:28+00:00",
+ "wall_seconds": 489.03
+}

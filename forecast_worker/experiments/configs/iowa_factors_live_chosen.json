@@ -1,0 +1,13 @@
+{
+ "chosen": {
+  "driver": 0.99
+ },
+ "driver": "H+P (D11 Part A, selection iowa_factors2_select-96d04201be58)",
+ "existing_settings_untouched": "iowa_ops_live_chosen.json",
+ "factors": "iowa_ops.live_test needs --factors = python -m forecast_worker.experiments.iowa_factors2 live-table <newer weekly table> <dest>",
+ "label": "setting chosen on seen year 2; the live weeks are unseen",
+ "protocol": "PROTOCOL_IOWA_OPS.md D11 Part A and D11.1 (commits 16c7b87, 6a06293)",
+ "rule": "PROTOCOL_IOWA_OPS.md D3 rule applied to the D11 driver forecast: lowest total cost in year 2 on the D3 tau grid (base costs, lead time 1); ties 0.99, 0.995, 0.999 -> the lowest (0.99)",
+ "run": "iowa_factors2_run-349810bac0d4",
+ "seal": "iowa_factors2_seal2-802f62254670"
+}

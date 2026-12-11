@@ -1,0 +1,173 @@
+{
+ "config": {
+  "kind": "rq1_dominicks_cost2",
+  "name": "rq1_dominicks_cost3",
+  "params": {
+   "bootstrap": {
+    "block": 8,
+    "dm_lags": 7,
+    "n_boot": 2000,
+    "seed": 0
+   },
+   "categories": [
+    "che",
+    "sna",
+    "sdr",
+    "bjc",
+    "ana",
+    "fre"
+   ],
+   "first_target": [
+    1995,
+    12
+   ],
+   "holding_cost": 1.0,
+   "horizon": 8,
+   "matched_fill_rates": [
+    0.95,
+    0.99
+   ],
+   "min_valid_share": 0.8,
+   "n_series": 300,
+   "order_cost": 0.0,
+   "order_level": {
+    "additive": "point + tau-quantile (inverted cdf) of the item's own training-week additive errors (weeks 156 .. 325), level >= 0; ETS one-step in-sample residuals, seasonal naive y_m - y_(m-52)",
+    "lgbm": "LightGBM quantile objective at each tau, same features, rows and chosen param set as the h = 2 point model (robust run results.json), level >= 0"
+   },
+   "pairs": [
+    [
+     "H+P",
+     "H"
+    ],
+    [
+     "H+Pchain",
+     "H"
+    ],
+    [
+     "H+P",
+     "ets"
+    ],
+    [
+     "H+Pchain",
+     "ets"
+    ],
+    [
+     "H+D",
+     "H"
+    ],
+    [
+     "H+D",
+     "ets"
+    ]
+   ],
+   "param_sets": {
+    "deeper": {
+     "min_child_samples": 20,
+     "n_estimators": 300,
+     "num_leaves": 31
+    },
+    "fast": {
+     "learning_rate": 0.1,
+     "min_child_samples": 5,
+     "n_estimators": 100
+    },
+    "product": {},
+    "shallow": {
+     "learning_rate": 0.03,
+     "n_estimators": 400,
+     "num_leaves": 7
+    }
+   },
+   "regular_price_weeks": 12,
+   "robust_run": "runs/rq1_dominicks_robust-4fd8b43a7c43",
+   "sensitivity": [
+    2,
+    5,
+    20
+   ],
+   "shortage_to_holding": 10,
+   "sources": [
+    "H",
+    "H+P",
+    "H+Pchain",
+    "H+D",
+    "ets",
+    "seasonal_naive_52"
+   ],
+   "start_stock_trail": 28,
+   "stock_check_limit": 20,
+   "targets": [
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.975
+   ],
+   "train_start": [
+    1992,
+    9
+   ],
+   "weekly_file_sha256": "b048db27bd5e199d74897d1aa30f6ee6f0b1d3c8387927d1c58701244d5363de",
+   "windows": 6,
+   "workers": 8
+  },
+  "protocol": "docs/forecast/thesis/PROTOCOL.md section 19.5 (with 19.8 item 5): the cost reading of 16.6 repeated with the source H+D (H plus the deal flag and its three codes, no price; robustness run variant H+D), same code and rule as run rq1_dominicks_cost2-320953a34de7",
+  "seed": 0
+ },
+ "config_sha256": "8c3d0e58a821e83633613e212291571f5b36a2c8d8dc58a81c741cb97b2b3c93",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "rq1_dominicks_cost3",
+ "git": {
+  "commit": "1eabf58994e23fa7c6a4b0c120348fd6c161dcad",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcana.csv": "4d9fa4839d398e56f33b8fecc973a9b2834e40aae9dc3873427fa793248846b8",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcbjc.csv": "8f5fb0c24cc03e69379c249620688d9a66535b2dfdbe1c1a3ed00f2472b52e33",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcche.csv": "318363a838f773f99c0397f1789e67f681e21c13b0929e34a3c0be982d6523ff",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcfre.csv": "b55acd3618c385173011ba959769b1637da99ee93ee6b24559d0d7d3822e57d9",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcsdr.csv": "f505c8c341d9ed29f186bbb203d7849ddfec5f2f9b41e3501de4565bbffcc277",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcsna.csv": "5ce04b56bfd5c9c71d7e3e0f799acc4fcd7253326ae3c8443bd307e0b9518f12",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wana_csv.zip": "c05413f62d60ae2db997589c1c00e41f195c2af1d8a0e6e6015c920679a0b7af",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wbjc_csv.zip": "67a5feffd941f2abd53aa70e4c560f09523a3c9ddb4396ef50f1691233fe4d7b",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wche_csv.zip": "9eed85e4af7425aaa94799659646999730ea1ba4339856ff6a4c3b38e09041d2",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wfre_csv.zip": "090791a2c2131df1ce5d2e5cc0ac9be122a57c306a5f7827141895e2c3f5d70f",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wsdr_csv.zip": "0926fb3534a4b77758f331f94d5db81ae1e2dafd650277bab85669c86921f087",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wsna_csv.zip": "9a1d3f078efa12625ef9b4b3c9d4482aa643634a7740d83d0a8f56222a1d5be6",
+  "<THESIS_DATA_DIR>/runs/rq1_dominicks_robust-4fd8b43a7c43/forecasts_h2_weekly.parquet": "b048db27bd5e199d74897d1aa30f6ee6f0b1d3c8387927d1c58701244d5363de",
+  "<THESIS_DATA_DIR>/runs/rq1_dominicks_robust-4fd8b43a7c43/manifest.json": "f4625b6f7b0468cbbbb917f200d97267c0b89306b7a54669493b54048a6dff3b",
+  "<THESIS_DATA_DIR>/runs/rq1_dominicks_robust-4fd8b43a7c43/results.json": "d45f533d8cc53e292eea950481095c0a4447efee4d93088e16ab8a141d2d6a01"
+ },
+ "outputs": {
+  "comparisons.csv": "f5dbe56ffd7d60437b3f2de524909d18e5d1780c207cd1a909556699385a24c0",
+  "item_weekly.parquet": "5a9a9013a3b72d4e3565092c4a68672c0ef2cfdbf95768063fe5778c3a2ed11c",
+  "lgbm_h2_quantiles_weekly.parquet": "ccc77b797be7e9bbea4678df4f36d46fa431026b914a1a3c6a7d761bf1b56358",
+  "matched_fill.csv": "ac876c5d5dba1cb9fef773f4a438cd79b83d533c7da3b9f47408d414262525a2",
+  "metrics.csv": "8bcb232b3cb8bfbc6df03593f8ef407a59e76bea99fcba97ca5f5066e6a7f62b",
+  "pinball.csv": "78625d615d19610b92ab5603669fded0aaae98858b1310253e257159d4bafe34",
+  "resolved_config.json": "a2136aef2ff16281d382c2760ab80a8276095b8572630d7a52c44dc7dcf1e022",
+  "stock_check.csv": "5b10fcfe26eaf3db92e776bb49f349fcc3233e45cd7442937c7fb254d5276897",
+  "summary.json": "fe06cc9d375b12fdabdf83b5d03e0bf7b45fbf70b3f7631c2fa6d17008d8d2ed",
+  "weekly.csv": "745cda68d57583cdc40116e6cc12a91af3ba6d719366765a8d482446203fb0b7"
+ },
+ "peak_rss_mb": 3095.9,
+ "run": {
+  "caveat": "STATED SIMULATION INPUTS, NOT DATA: costs, lead time and the starting stock are assumptions. The data record sales, not demand: a sell-out looks like low demand."
+ },
+ "started_utc": "2026-11-21T05:14:33+00:00",
+ "wall_seconds": 513.87
+}

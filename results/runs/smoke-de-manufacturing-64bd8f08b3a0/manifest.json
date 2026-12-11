@@ -1,0 +1,76 @@
+{
+ "config_sha256": "64bd8f08b3a0857738f5f0edc251afb7324b6ec33392c92b4d4b74fc33d61fd1",
+ "config_source": "<REPO>/forecast_worker/experiments/configs/smoke_de_manufacturing.json",
+ "dataset": {
+  "id": "de_manufacturing",
+  "levels": [
+   "series"
+  ],
+  "licence": "Eurostat: re-use permitted with acknowledgement of the source (Commission Decision 2011/833/EU; Eurostat copyright notice). File is the product's in-repo copy, sha256 70f76646...",
+  "note": "24 divisions, Jan 2000 - Aug 2026, latest published values (no target vintages); available two months after period start. Index values are not additive: no hierarchy. The last 24 months were scored by product evaluations in Oct 2026, so the RESERVED block is not unseen.",
+  "series_nodes": 24,
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/sts_intv_m/ (Germany, NETTUR, NSA, I21, C10-C33)",
+  "subset": {}
+ },
+ "environment": {
+  "PyYAML": "6.0.3",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1"
+ },
+ "experiment": "smoke-de-manufacturing",
+ "gap": {
+  "measured_gap": 1,
+  "measured_lag_days": 31.0
+ },
+ "git": {
+  "commit": "0da51881b4b4a5f8326e33870b275236d7cf3db3",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<REPO>/docs/forecast/example-files/70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7": "70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7"
+ },
+ "origins": [
+  "2021-10-01",
+  "2022-01-01",
+  "2022-04-01",
+  "2022-07-01",
+  "2022-10-01",
+  "2023-01-01",
+  "2023-04-01",
+  "2023-07-01",
+  "2023-10-01",
+  "2024-01-01",
+  "2024-04-01",
+  "2024-07-01"
+ ],
+ "outputs": {
+  "forecasts.parquet": "5b1c30a58e8a0a5a5bf8c3af7836fbaad8e6ebbfba7dc3d9b57280e2e1aeac2d",
+  "metrics.csv": "402952b88568b3bc01b61896f9193ea7d129ae0922dffc138ad4a8126595099d",
+  "resolved_config.json": "4a62bed0a00970a001d8fa1269521b2debad6896c0fa0a0b779e675ecf01f61e",
+  "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ },
+ "peak_rss_mb": 189.5,
+ "population": {
+  "models": 3,
+  "points_like_for_like": 3456,
+  "points_total": 3456,
+  "points_undefined_scale": 0
+ },
+ "reserved": {
+  "development_end": "2025-08-01",
+  "final_record_sha256": null,
+  "opened": false,
+  "periods": 12,
+  "start": "2025-09-01"
+ },
+ "started_utc": "2026-11-12T15:13:45+00:00",
+ "wall_seconds": 26.26
+}

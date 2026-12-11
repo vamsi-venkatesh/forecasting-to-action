@@ -1,0 +1,16 @@
+{
+ "config_sha256": "4d0e4b40d9ca4df5fe8905f1226b9047408df89c335b772c84eefc79b8d71ca7",
+ "dataset": "m5",
+ "event": "final evaluation opened",
+ "git": {
+  "commit": "0150da46b7a322af9d131e40629e0728e3213bd7",
+  "dirty_forecast_worker": false
+ },
+ "opened_utc": "2026-11-13T16:10:25+00:00",
+ "output_dir": "<THESIS_DATA_DIR>/runs/rq3_constrained_m5_final-4d0e4b40d9ca",
+ "reserved": {
+  "periods": 28,
+  "start": "2016-05-23"
+ },
+ "sha256": "ac9a0fb2cd313b9aa70afee03cc12b3c399e1a0deff46fa91e91068188120d0a"
+}

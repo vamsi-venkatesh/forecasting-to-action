@@ -1,0 +1,962 @@
+{
+ "artifacts": [
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:19:16.060849+01:00",
+   "kind": "upload",
+   "media_type": "text/csv",
+   "name": "budget.csv",
+   "produced_by": null,
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "ccd7cf6f219208ab46fe2955a8055c3472d9d2cbba99dd88f3f9d4a772f43191",
+   "size": 7418
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:19:16.086935+01:00",
+   "kind": "upload",
+   "media_type": "text/csv",
+   "name": "sales_monthly.csv",
+   "produced_by": null,
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7",
+   "size": 456018
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:19:18.339736+01:00",
+   "kind": "profile_output",
+   "media_type": "application/json",
+   "name": "profile.json",
+   "produced_by": "fj_270da58e56f6be86",
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "00fa1164d06a6259cf8d76fb6847a0c7d2bb81f24fad05d38a07055c3bb63ecc",
+   "size": 10303
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:24:30.380016+01:00",
+   "kind": "evaluate_output",
+   "media_type": "application/json",
+   "name": "evaluation_report.json",
+   "produced_by": "fj_21f3c5f70ea406b1",
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "0a8d5eea8c9f6e62d7770720f0ed81c42cad40ad80c669311bc75e33d9f68719",
+   "size": 338186
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:24:30.392087+01:00",
+   "kind": "evaluate_output",
+   "media_type": "application/json",
+   "name": "selection_frozen.json",
+   "produced_by": "fj_21f3c5f70ea406b1",
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "c5ba0bcccaff968b11a09abc28d593e3f843fba1983de9a293ea340c24fb31bb",
+   "size": 9141
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:24:30.399149+01:00",
+   "kind": "evaluate_output",
+   "media_type": "text/csv",
+   "name": "evaluation_forecasts.csv",
+   "produced_by": "fj_21f3c5f70ea406b1",
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "98f6205c45be04e09360877fe46e957e3f7ffb7200ee7421864b2cd4de9ca7db",
+   "size": 4070864
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:24:30.404407+01:00",
+   "kind": "evaluate_output",
+   "media_type": "application/json",
+   "name": "uncertainty_report.json",
+   "produced_by": "fj_21f3c5f70ea406b1",
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3",
+   "size": 266489
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:24:30.408521+01:00",
+   "kind": "evaluate_output",
+   "media_type": "text/html",
+   "name": "forecast_test_report.html",
+   "produced_by": "fj_21f3c5f70ea406b1",
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "0658caac040a58f982cf23c4c8b7c76a511a8b4259d193331bcc621d4c52d383",
+   "size": 6730
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:24:30.413480+01:00",
+   "kind": "evaluate_output",
+   "media_type": "application/json",
+   "name": "lgbm_settings.json",
+   "produced_by": "fj_21f3c5f70ea406b1",
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "b1b991b5bc94e811f627db16df0f6467c90684b532989e913558f6a6f068acb4",
+   "size": 4295
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:24:30.418280+01:00",
+   "kind": "evaluate_output",
+   "media_type": "application/json",
+   "name": "uncertainty_frozen.json",
+   "produced_by": "fj_21f3c5f70ea406b1",
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "b366cdd67fefb9e351a3e60fadd31f6969674bfd79ad0a388aee343a1f2d8049",
+   "size": 89638
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:24:30.423974+01:00",
+   "kind": "evaluate_output",
+   "media_type": "text/csv",
+   "name": "prequential_ranges.csv",
+   "produced_by": "fj_21f3c5f70ea406b1",
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "d1144525a67413322cebae5f917031c632cf4897c780d615760a940880f2c5b2",
+   "size": 1643160
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:24:38.712389+01:00",
+   "kind": "issue_output",
+   "media_type": "text/csv",
+   "name": "issued_forecast.csv",
+   "produced_by": "fj_9511bab421406a87",
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "cb3e32a2712230c6522c9ae97ac402014a0d0aa97f53ded71b92b2761af0b151",
+   "size": 29790
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:24:38.725444+01:00",
+   "kind": "issue_output",
+   "media_type": "application/json",
+   "name": "issue_manifest.json",
+   "produced_by": "fj_9511bab421406a87",
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "805324ab5353034b4d851480b5607a1dd6d7d437cdffbc46534185cdbec8e856",
+   "size": 280215
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:24:38.730715+01:00",
+   "kind": "issue_output",
+   "media_type": "text/csv",
+   "name": "issued_ranges.csv",
+   "produced_by": "fj_9511bab421406a87",
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "1ee63a330acf5bccf4b09835ad21a975b65d4a86761bfd2c445ad84e068c583a",
+   "size": 66280
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:24:51.055485+01:00",
+   "kind": "business_output",
+   "media_type": "application/json",
+   "name": "business_analysis.json",
+   "produced_by": "fj_a949432cf3bbfaf6",
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "6fe6e88428206a366a328553404f27ddbc0054791c07a95d9115a2b0301ca3be",
+   "size": 3334578
+  },
+  {
+   "attested_at": null,
+   "attested_by": null,
+   "created_at": "2026-11-13T16:24:51.067821+01:00",
+   "kind": "business_output",
+   "media_type": "text/html",
+   "name": "management_report.html",
+   "produced_by": "fj_a949432cf3bbfaf6",
+   "project_id": "fp_a761576d053f7fdb",
+   "sha256": "70eaf705f07549b080bfa59a2604a6920f03d9515afd98c14f42de845b49d3b3",
+   "size": 10763
+  }
+ ],
+ "blocked": {
+  "prepare": [],
+  "profile": [],
+  "train": []
+ },
+ "business_reviews": [],
+ "jobs": [
+  {
+   "attempts": 1,
+   "based_on": 0,
+   "cancel_requested": false,
+   "correlation_id": "461054adcfe7726c0b807f758519af9b",
+   "created_at": "2026-11-13T16:24:47.129348+01:00",
+   "error": null,
+   "finished_at": "2026-11-13T16:24:51.070860+01:00",
+   "inputs": [
+    "0658caac040a58f982cf23c4c8b7c76a511a8b4259d193331bcc621d4c52d383",
+    "0a8d5eea8c9f6e62d7770720f0ed81c42cad40ad80c669311bc75e33d9f68719",
+    "1ee63a330acf5bccf4b09835ad21a975b65d4a86761bfd2c445ad84e068c583a",
+    "70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7",
+    "805324ab5353034b4d851480b5607a1dd6d7d437cdffbc46534185cdbec8e856",
+    "98f6205c45be04e09360877fe46e957e3f7ffb7200ee7421864b2cd4de9ca7db",
+    "b1b991b5bc94e811f627db16df0f6467c90684b532989e913558f6a6f068acb4",
+    "b366cdd67fefb9e351a3e60fadd31f6969674bfd79ad0a388aee343a1f2d8049",
+    "c5ba0bcccaff968b11a09abc28d593e3f843fba1983de9a293ea340c24fb31bb",
+    "cb3e32a2712230c6522c9ae97ac402014a0d0aa97f53ded71b92b2761af0b151",
+    "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3",
+    "ccd7cf6f219208ab46fe2955a8055c3472d9d2cbba99dd88f3f9d4a772f43191",
+    "d1144525a67413322cebae5f917031c632cf4897c780d615760a940880f2c5b2"
+   ],
+   "job_id": "fj_a949432cf3bbfaf6",
+   "kind": "business",
+   "lease_until": null,
+   "max_attempts": 3,
+   "outputs": [
+    "6fe6e88428206a366a328553404f27ddbc0054791c07a95d9115a2b0301ca3be",
+    "70eaf705f07549b080bfa59a2604a6920f03d9515afd98c14f42de845b49d3b3"
+   ],
+   "params": {
+    "assumptions": {},
+    "currency": "EUR",
+    "current_issue_outputs": [
+     "cb3e32a2712230c6522c9ae97ac402014a0d0aa97f53ded71b92b2761af0b151",
+     "805324ab5353034b4d851480b5607a1dd6d7d437cdffbc46534185cdbec8e856",
+     "1ee63a330acf5bccf4b09835ad21a975b65d4a86761bfd2c445ad84e068c583a",
+     "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3"
+    ],
+    "fixture": false,
+    "forecast_issued_at": "2026-10-22T08:00:00+00:00",
+    "target_label": "Turnover index",
+    "unit": "index 2021=100"
+   },
+   "project_id": "fp_a761576d053f7fdb",
+   "started_at": "2026-11-13T16:24:49.939978+01:00",
+   "status": "succeeded",
+   "summary": {
+    "ai": "not_configured",
+    "budget_total": 32392.59,
+    "business_write": false,
+    "correlation_id": "461054adcfe7726c0b807f758519af9b",
+    "forecast_total": 32362.850716,
+    "model": "combo",
+    "peak_rss_mb": 202.6,
+    "series": 24,
+    "validated_drivers": 0,
+    "variance_pct": -0.091809,
+    "worker_version": "forecast-worker-1"
+   },
+   "worker": "runner-30564-104c1d"
+  },
+  {
+   "attempts": 1,
+   "based_on": 1,
+   "cancel_requested": false,
+   "correlation_id": "3a02c722da0496f08b7b10f993503fab",
+   "created_at": "2026-11-13T16:24:40.981161+01:00",
+   "error": null,
+   "finished_at": "2026-11-13T16:24:46.929383+01:00",
+   "inputs": [
+    "70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7",
+    "b1b991b5bc94e811f627db16df0f6467c90684b532989e913558f6a6f068acb4",
+    "b366cdd67fefb9e351a3e60fadd31f6969674bfd79ad0a388aee343a1f2d8049",
+    "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3"
+   ],
+   "job_id": "fj_be575a71896856fc",
+   "kind": "issue",
+   "lease_until": null,
+   "max_attempts": 3,
+   "outputs": [
+    "cb3e32a2712230c6522c9ae97ac402014a0d0aa97f53ded71b92b2761af0b151",
+    "805324ab5353034b4d851480b5607a1dd6d7d437cdffbc46534185cdbec8e856",
+    "1ee63a330acf5bccf4b09835ad21a975b65d4a86761bfd2c445ad84e068c583a",
+    "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3"
+   ],
+   "params": {
+    "frequency": "monthly",
+    "gap": 1,
+    "horizon": 12,
+    "issued_at": "2026-10-22T08:00:00+00:00",
+    "model": "combo"
+   },
+   "project_id": "fp_a761576d053f7fdb",
+   "started_at": "2026-11-13T16:24:41.746032+01:00",
+   "status": "succeeded",
+   "summary": {
+    "correlation_id": "3a02c722da0496f08b7b10f993503fab",
+    "forecast_sha256": "cb3e32a2712230c6522c9ae97ac402014a0d0aa97f53ded71b92b2761af0b151",
+    "frequency": "monthly",
+    "gap": 1,
+    "horizon": 12,
+    "issued_at": "2026-10-22T08:00:00+00:00",
+    "model": "combo",
+    "origin_week": "2026-08-01",
+    "peak_rss_mb": 206.9,
+    "replay": false,
+    "series": 24,
+    "worker_version": "forecast-worker-1"
+   },
+   "worker": "runner-30564-104c1d"
+  },
+  {
+   "attempts": 1,
+   "based_on": 0,
+   "cancel_requested": false,
+   "correlation_id": "81030bcbb399ada71d2aaf9b1eddf672",
+   "created_at": "2026-11-13T16:24:31.748957+01:00",
+   "error": null,
+   "finished_at": "2026-11-13T16:24:38.736449+01:00",
+   "inputs": [
+    "70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7",
+    "b1b991b5bc94e811f627db16df0f6467c90684b532989e913558f6a6f068acb4",
+    "b366cdd67fefb9e351a3e60fadd31f6969674bfd79ad0a388aee343a1f2d8049",
+    "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3"
+   ],
+   "job_id": "fj_9511bab421406a87",
+   "kind": "issue",
+   "lease_until": null,
+   "max_attempts": 3,
+   "outputs": [
+    "cb3e32a2712230c6522c9ae97ac402014a0d0aa97f53ded71b92b2761af0b151",
+    "805324ab5353034b4d851480b5607a1dd6d7d437cdffbc46534185cdbec8e856",
+    "1ee63a330acf5bccf4b09835ad21a975b65d4a86761bfd2c445ad84e068c583a",
+    "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3"
+   ],
+   "params": {
+    "frequency": "monthly",
+    "gap": 1,
+    "horizon": 12,
+    "issued_at": "2026-10-22T08:00:00+00:00",
+    "model": "combo"
+   },
+   "project_id": "fp_a761576d053f7fdb",
+   "started_at": "2026-11-13T16:24:33.449407+01:00",
+   "status": "succeeded",
+   "summary": {
+    "correlation_id": "81030bcbb399ada71d2aaf9b1eddf672",
+    "forecast_sha256": "cb3e32a2712230c6522c9ae97ac402014a0d0aa97f53ded71b92b2761af0b151",
+    "frequency": "monthly",
+    "gap": 1,
+    "horizon": 12,
+    "issued_at": "2026-10-22T08:00:00+00:00",
+    "model": "combo",
+    "origin_week": "2026-08-01",
+    "peak_rss_mb": 207.0,
+    "replay": false,
+    "series": 24,
+    "worker_version": "forecast-worker-1"
+   },
+   "worker": "runner-30564-104c1d"
+  },
+  {
+   "attempts": 1,
+   "based_on": 0,
+   "cancel_requested": false,
+   "correlation_id": "6b96ea56d2ddcee83f55a420c94b3f75",
+   "created_at": "2026-11-13T16:19:19.388951+01:00",
+   "error": null,
+   "finished_at": "2026-11-13T16:24:30.425663+01:00",
+   "inputs": [
+    "70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7",
+    "ccd7cf6f219208ab46fe2955a8055c3472d9d2cbba99dd88f3f9d4a772f43191"
+   ],
+   "job_id": "fj_21f3c5f70ea406b1",
+   "kind": "evaluate",
+   "lease_until": null,
+   "max_attempts": 3,
+   "outputs": [
+    "0a8d5eea8c9f6e62d7770720f0ed81c42cad40ad80c669311bc75e33d9f68719",
+    "c5ba0bcccaff968b11a09abc28d593e3f843fba1983de9a293ea340c24fb31bb",
+    "98f6205c45be04e09360877fe46e957e3f7ffb7200ee7421864b2cd4de9ca7db",
+    "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3",
+    "0658caac040a58f982cf23c4c8b7c76a511a8b4259d193331bcc621d4c52d383",
+    "b1b991b5bc94e811f627db16df0f6467c90684b532989e913558f6a6f068acb4",
+    "b366cdd67fefb9e351a3e60fadd31f6969674bfd79ad0a388aee343a1f2d8049",
+    "d1144525a67413322cebae5f917031c632cf4897c780d615760a940880f2c5b2"
+   ],
+   "params": {
+    "allow_drivers": true,
+    "frequency": "monthly",
+    "holdout": 24,
+    "horizon": 12
+   },
+   "project_id": "fp_a761576d053f7fdb",
+   "started_at": "2026-11-13T16:19:21.362468+01:00",
+   "status": "succeeded",
+   "summary": {
+    "correlation_id": "6b96ea56d2ddcee83f55a420c94b3f75",
+    "cv_comparable": {
+     "ces": {
+      "bias": 4.3449,
+      "coverage": 0.7624,
+      "mae": 6.6955,
+      "mase": 0.7947,
+      "mase_seasonal": 0.9848,
+      "mean_width": 19.4917,
+      "n": 3456
+     },
+     "combo": {
+      "bias": 4.3417,
+      "coverage": null,
+      "mae": 6.7484,
+      "mase": 0.7884,
+      "mase_seasonal": 0.9816,
+      "mean_width": null,
+      "n": 3456
+     },
+     "ets": {
+      "bias": 4.3916,
+      "coverage": 0.7671,
+      "mae": 6.8241,
+      "mase": 0.7884,
+      "mase_seasonal": 0.9844,
+      "mean_width": 19.6662,
+      "n": 3456
+     },
+     "lgbm_lags": {
+      "bias": 4.289,
+      "coverage": 0.6808,
+      "mae": 7.6944,
+      "mase": 0.8924,
+      "mase_seasonal": 1.1307,
+      "mean_width": 19.8119,
+      "n": 3456
+     },
+     "naive": {
+      "bias": 3.1705,
+      "coverage": 0.9699,
+      "mae": 11.4188,
+      "mase": 1.2529,
+      "mase_seasonal": 1.6827,
+      "mean_width": 84.9444,
+      "n": 3456
+     },
+     "seasonal_naive_12": {
+      "bias": 3.9531,
+      "coverage": 0.8177,
+      "mae": 7.4435,
+      "mase": 0.8655,
+      "mase_seasonal": 1.0785,
+      "mean_width": 24.8969,
+      "n": 3456
+     },
+     "theta": {
+      "bias": 4.2885,
+      "coverage": 0.7532,
+      "mae": 7.0428,
+      "mase": 0.8073,
+      "mase_seasonal": 1.0154,
+      "mean_width": 19.0595,
+      "n": 3456
+     }
+    },
+    "driver_validation": null,
+    "frequency": "monthly",
+    "frozen_sha256": "f79bc8d8f05905625f38d82125817be288b704bba1e683d8c2a8e8eb6a483709",
+    "gap": 1,
+    "holdout_comparable": {
+     "combo": {
+      "bias": 0.8952,
+      "coverage": 0.9427,
+      "mae": 6.3096,
+      "mase": 0.7631,
+      "mase_seasonal": 0.7842,
+      "mean_width": 32.9441,
+      "n": 576
+     },
+     "naive": {
+      "bias": 3.183,
+      "coverage": 0.967,
+      "mae": 10.7302,
+      "mase": 1.2488,
+      "mase_seasonal": 1.3886,
+      "mean_width": 89.2938,
+      "n": 576
+     },
+     "seasonal_naive_12": {
+      "bias": -0.0398,
+      "coverage": 0.8993,
+      "mae": 7.1134,
+      "mase": 0.8379,
+      "mase_seasonal": 0.8748,
+      "mean_width": 28.6728,
+      "n": 576
+     }
+    },
+    "horizon": 12,
+    "lgbm_tuning": {
+     "chosen": {
+      "lag_list": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "lags": "full12",
+      "params": "deeper",
+      "transform": "diff1"
+     },
+     "method": "inner_validation",
+     "reason": "lowest inner MASE 0.703003 of 18 scored settings",
+     "seconds": 4.51
+    },
+    "origins": 12,
+    "peak_rss_mb": 244.3,
+    "promotion_eligible": true,
+    "reason": "MASE 0.7884 vs seasonal_naive_12 0.8655 (8.9% better)",
+    "selected": "combo",
+    "uncertainty_status": "not validated on every horizon",
+    "worker_version": "forecast-worker-1"
+   },
+   "worker": "runner-30564-104c1d"
+  },
+  {
+   "attempts": 1,
+   "based_on": 0,
+   "cancel_requested": false,
+   "correlation_id": "2dd1d1e6025f28cd2989225b36a15dd4",
+   "created_at": "2026-11-13T16:19:16.223673+01:00",
+   "error": null,
+   "finished_at": "2026-11-13T16:19:18.344720+01:00",
+   "inputs": [
+    "70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7",
+    "ccd7cf6f219208ab46fe2955a8055c3472d9d2cbba99dd88f3f9d4a772f43191"
+   ],
+   "job_id": "fj_270da58e56f6be86",
+   "kind": "profile",
+   "lease_until": null,
+   "max_attempts": 3,
+   "outputs": [
+    "00fa1164d06a6259cf8d76fb6847a0c7d2bb81f24fad05d38a07055c3bb63ecc"
+   ],
+   "params": {},
+   "project_id": "fp_a761576d053f7fdb",
+   "started_at": "2026-11-13T16:19:18.218488+01:00",
+   "status": "succeeded",
+   "summary": {
+    "correlation_id": "2dd1d1e6025f28cd2989225b36a15dd4",
+    "duplicate_keys": 0,
+    "inputs_sha256": "d8e4b64a0dfed9d4023e797f3af54f49351a935db49679f5e18cfe016722e06a",
+    "peak_rss_mb": 27.3,
+    "questions": [
+     "Q-mapping"
+    ],
+    "series": 24,
+    "unparsed_rows": 0,
+    "worker_version": "forecast-worker-1"
+   },
+   "worker": "runner-30564-104c1d"
+  }
+ ],
+ "latest_spec": null,
+ "project": {
+  "case_ref": {
+   "public_dataset": "manufacturing"
+  },
+  "created_at": "2026-11-13T16:19:16.049903+01:00",
+  "fixture": false,
+  "mode": "evaluation",
+  "name": "German manufacturing: 24 sectors, monthly turnover since 2000 (Eurostat)",
+  "project_id": "fp_a761576d053f7fdb",
+  "updated_at": "2026-11-13T16:19:16.049903+01:00",
+  "workspace_id": "pub_bf62694ef4124f3b"
+ },
+ "promotion": {
+  "approved_at": "2026-11-13T16:24:31.650704+01:00",
+  "approved_by": "sample visitor bf62694ef4124f3b",
+  "frozen_sha256": "f79bc8d8f05905625f38d82125817be288b704bba1e683d8c2a8e8eb6a483709",
+  "job_id": "fj_21f3c5f70ea406b1",
+  "model": "combo",
+  "note": "sample approval: applies to this session only",
+  "project_id": "fp_a761576d053f7fdb",
+  "status": "active",
+  "version": 1
+ },
+ "questions": [
+  {
+   "answer": {
+    "frequency": "monthly",
+    "missing_weeks": "missing",
+    "quantity_columns": {
+     "quantity": "net_units"
+    }
+   },
+   "answered_at": "2026-11-13T16:19:19.327879+01:00",
+   "answered_by": "sample visitor bf62694ef4124f3b",
+   "blocks": [
+    "prepare",
+    "train"
+   ],
+   "created_at": "2026-11-13T16:19:18.344720+01:00",
+   "evidence": {
+    "ambiguous": false,
+    "measured_step_days": 31,
+    "missing_periods": 0,
+    "suggested": {
+     "date": "period_start",
+     "frequency": "monthly",
+     "series": "series_id",
+     "target": "quantity",
+     "unit": "index 2021=100"
+    },
+    "target_candidates": [
+     "quantity"
+    ]
+   },
+   "project_id": "fp_a761576d053f7fdb",
+   "question": "Confirm what to forecast. The profile SUGGESTS a mapping below; nothing trains until a person confirms it.",
+   "question_id": "Q-mapping",
+   "source_job": "fj_270da58e56f6be86"
+  }
+ ],
+ "selected": {
+  "business": {
+   "attempts": 1,
+   "based_on": 0,
+   "cancel_requested": false,
+   "correlation_id": "461054adcfe7726c0b807f758519af9b",
+   "created_at": "2026-11-13T16:24:47.129348+01:00",
+   "error": null,
+   "finished_at": "2026-11-13T16:24:51.070860+01:00",
+   "inputs": [
+    "0658caac040a58f982cf23c4c8b7c76a511a8b4259d193331bcc621d4c52d383",
+    "0a8d5eea8c9f6e62d7770720f0ed81c42cad40ad80c669311bc75e33d9f68719",
+    "1ee63a330acf5bccf4b09835ad21a975b65d4a86761bfd2c445ad84e068c583a",
+    "70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7",
+    "805324ab5353034b4d851480b5607a1dd6d7d437cdffbc46534185cdbec8e856",
+    "98f6205c45be04e09360877fe46e957e3f7ffb7200ee7421864b2cd4de9ca7db",
+    "b1b991b5bc94e811f627db16df0f6467c90684b532989e913558f6a6f068acb4",
+    "b366cdd67fefb9e351a3e60fadd31f6969674bfd79ad0a388aee343a1f2d8049",
+    "c5ba0bcccaff968b11a09abc28d593e3f843fba1983de9a293ea340c24fb31bb",
+    "cb3e32a2712230c6522c9ae97ac402014a0d0aa97f53ded71b92b2761af0b151",
+    "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3",
+    "ccd7cf6f219208ab46fe2955a8055c3472d9d2cbba99dd88f3f9d4a772f43191",
+    "d1144525a67413322cebae5f917031c632cf4897c780d615760a940880f2c5b2"
+   ],
+   "job_id": "fj_a949432cf3bbfaf6",
+   "kind": "business",
+   "lease_until": null,
+   "max_attempts": 3,
+   "outputs": [
+    "6fe6e88428206a366a328553404f27ddbc0054791c07a95d9115a2b0301ca3be",
+    "70eaf705f07549b080bfa59a2604a6920f03d9515afd98c14f42de845b49d3b3"
+   ],
+   "params": {
+    "assumptions": {},
+    "currency": "EUR",
+    "current_issue_outputs": [
+     "cb3e32a2712230c6522c9ae97ac402014a0d0aa97f53ded71b92b2761af0b151",
+     "805324ab5353034b4d851480b5607a1dd6d7d437cdffbc46534185cdbec8e856",
+     "1ee63a330acf5bccf4b09835ad21a975b65d4a86761bfd2c445ad84e068c583a",
+     "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3"
+    ],
+    "fixture": false,
+    "forecast_issued_at": "2026-10-22T08:00:00+00:00",
+    "target_label": "Turnover index",
+    "unit": "index 2021=100"
+   },
+   "project_id": "fp_a761576d053f7fdb",
+   "started_at": "2026-11-13T16:24:49.939978+01:00",
+   "status": "succeeded",
+   "summary": {
+    "ai": "not_configured",
+    "budget_total": 32392.59,
+    "business_write": false,
+    "correlation_id": "461054adcfe7726c0b807f758519af9b",
+    "forecast_total": 32362.850716,
+    "model": "combo",
+    "peak_rss_mb": 202.6,
+    "series": 24,
+    "validated_drivers": 0,
+    "variance_pct": -0.091809,
+    "worker_version": "forecast-worker-1"
+   },
+   "version": 1,
+   "worker": "runner-30564-104c1d"
+  },
+  "evaluate": {
+   "attempts": 1,
+   "based_on": 0,
+   "cancel_requested": false,
+   "correlation_id": "6b96ea56d2ddcee83f55a420c94b3f75",
+   "created_at": "2026-11-13T16:19:19.388951+01:00",
+   "error": null,
+   "finished_at": "2026-11-13T16:24:30.425663+01:00",
+   "inputs": [
+    "70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7",
+    "ccd7cf6f219208ab46fe2955a8055c3472d9d2cbba99dd88f3f9d4a772f43191"
+   ],
+   "job_id": "fj_21f3c5f70ea406b1",
+   "kind": "evaluate",
+   "lease_until": null,
+   "max_attempts": 3,
+   "outputs": [
+    "0a8d5eea8c9f6e62d7770720f0ed81c42cad40ad80c669311bc75e33d9f68719",
+    "c5ba0bcccaff968b11a09abc28d593e3f843fba1983de9a293ea340c24fb31bb",
+    "98f6205c45be04e09360877fe46e957e3f7ffb7200ee7421864b2cd4de9ca7db",
+    "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3",
+    "0658caac040a58f982cf23c4c8b7c76a511a8b4259d193331bcc621d4c52d383",
+    "b1b991b5bc94e811f627db16df0f6467c90684b532989e913558f6a6f068acb4",
+    "b366cdd67fefb9e351a3e60fadd31f6969674bfd79ad0a388aee343a1f2d8049",
+    "d1144525a67413322cebae5f917031c632cf4897c780d615760a940880f2c5b2"
+   ],
+   "params": {
+    "allow_drivers": true,
+    "frequency": "monthly",
+    "holdout": 24,
+    "horizon": 12
+   },
+   "project_id": "fp_a761576d053f7fdb",
+   "started_at": "2026-11-13T16:19:21.362468+01:00",
+   "status": "succeeded",
+   "summary": {
+    "correlation_id": "6b96ea56d2ddcee83f55a420c94b3f75",
+    "cv_comparable": {
+     "ces": {
+      "bias": 4.3449,
+      "coverage": 0.7624,
+      "mae": 6.6955,
+      "mase": 0.7947,
+      "mase_seasonal": 0.9848,
+      "mean_width": 19.4917,
+      "n": 3456
+     },
+     "combo": {
+      "bias": 4.3417,
+      "coverage": null,
+      "mae": 6.7484,
+      "mase": 0.7884,
+      "mase_seasonal": 0.9816,
+      "mean_width": null,
+      "n": 3456
+     },
+     "ets": {
+      "bias": 4.3916,
+      "coverage": 0.7671,
+      "mae": 6.8241,
+      "mase": 0.7884,
+      "mase_seasonal": 0.9844,
+      "mean_width": 19.6662,
+      "n": 3456
+     },
+     "lgbm_lags": {
+      "bias": 4.289,
+      "coverage": 0.6808,
+      "mae": 7.6944,
+      "mase": 0.8924,
+      "mase_seasonal": 1.1307,
+      "mean_width": 19.8119,
+      "n": 3456
+     },
+     "naive": {
+      "bias": 3.1705,
+      "coverage": 0.9699,
+      "mae": 11.4188,
+      "mase": 1.2529,
+      "mase_seasonal": 1.6827,
+      "mean_width": 84.9444,
+      "n": 3456
+     },
+     "seasonal_naive_12": {
+      "bias": 3.9531,
+      "coverage": 0.8177,
+      "mae": 7.4435,
+      "mase": 0.8655,
+      "mase_seasonal": 1.0785,
+      "mean_width": 24.8969,
+      "n": 3456
+     },
+     "theta": {
+      "bias": 4.2885,
+      "coverage": 0.7532,
+      "mae": 7.0428,
+      "mase": 0.8073,
+      "mase_seasonal": 1.0154,
+      "mean_width": 19.0595,
+      "n": 3456
+     }
+    },
+    "driver_validation": null,
+    "frequency": "monthly",
+    "frozen_sha256": "f79bc8d8f05905625f38d82125817be288b704bba1e683d8c2a8e8eb6a483709",
+    "gap": 1,
+    "holdout_comparable": {
+     "combo": {
+      "bias": 0.8952,
+      "coverage": 0.9427,
+      "mae": 6.3096,
+      "mase": 0.7631,
+      "mase_seasonal": 0.7842,
+      "mean_width": 32.9441,
+      "n": 576
+     },
+     "naive": {
+      "bias": 3.183,
+      "coverage": 0.967,
+      "mae": 10.7302,
+      "mase": 1.2488,
+      "mase_seasonal": 1.3886,
+      "mean_width": 89.2938,
+      "n": 576
+     },
+     "seasonal_naive_12": {
+      "bias": -0.0398,
+      "coverage": 0.8993,
+      "mae": 7.1134,
+      "mase": 0.8379,
+      "mase_seasonal": 0.8748,
+      "mean_width": 28.6728,
+      "n": 576
+     }
+    },
+    "horizon": 12,
+    "lgbm_tuning": {
+     "chosen": {
+      "lag_list": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "lags": "full12",
+      "params": "deeper",
+      "transform": "diff1"
+     },
+     "method": "inner_validation",
+     "reason": "lowest inner MASE 0.703003 of 18 scored settings",
+     "seconds": 4.51
+    },
+    "origins": 12,
+    "peak_rss_mb": 244.3,
+    "promotion_eligible": true,
+    "reason": "MASE 0.7884 vs seasonal_naive_12 0.8655 (8.9% better)",
+    "selected": "combo",
+    "uncertainty_status": "not validated on every horizon",
+    "worker_version": "forecast-worker-1"
+   },
+   "version": 1,
+   "worker": "runner-30564-104c1d"
+  },
+  "issue": {
+   "attempts": 1,
+   "based_on": 1,
+   "cancel_requested": false,
+   "correlation_id": "3a02c722da0496f08b7b10f993503fab",
+   "created_at": "2026-11-13T16:24:40.981161+01:00",
+   "error": null,
+   "finished_at": "2026-11-13T16:24:46.929383+01:00",
+   "inputs": [
+    "70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7",
+    "b1b991b5bc94e811f627db16df0f6467c90684b532989e913558f6a6f068acb4",
+    "b366cdd67fefb9e351a3e60fadd31f6969674bfd79ad0a388aee343a1f2d8049",
+    "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3"
+   ],
+   "job_id": "fj_be575a71896856fc",
+   "kind": "issue",
+   "lease_until": null,
+   "max_attempts": 3,
+   "outputs": [
+    "cb3e32a2712230c6522c9ae97ac402014a0d0aa97f53ded71b92b2761af0b151",
+    "805324ab5353034b4d851480b5607a1dd6d7d437cdffbc46534185cdbec8e856",
+    "1ee63a330acf5bccf4b09835ad21a975b65d4a86761bfd2c445ad84e068c583a",
+    "cc48038e6c42da3d79b4b7372df6c9cacf4bd8f99b6b50ecf41c161f4907c5b3"
+   ],
+   "params": {
+    "frequency": "monthly",
+    "gap": 1,
+    "horizon": 12,
+    "issued_at": "2026-10-22T08:00:00+00:00",
+    "model": "combo"
+   },
+   "project_id": "fp_a761576d053f7fdb",
+   "started_at": "2026-11-13T16:24:41.746032+01:00",
+   "status": "succeeded",
+   "summary": {
+    "correlation_id": "3a02c722da0496f08b7b10f993503fab",
+    "forecast_sha256": "cb3e32a2712230c6522c9ae97ac402014a0d0aa97f53ded71b92b2761af0b151",
+    "frequency": "monthly",
+    "gap": 1,
+    "horizon": 12,
+    "issued_at": "2026-10-22T08:00:00+00:00",
+    "model": "combo",
+    "origin_week": "2026-08-01",
+    "peak_rss_mb": 206.9,
+    "replay": false,
+    "series": 24,
+    "worker_version": "forecast-worker-1"
+   },
+   "version": 2,
+   "worker": "runner-30564-104c1d"
+  },
+  "profile": {
+   "attempts": 1,
+   "based_on": 0,
+   "cancel_requested": false,
+   "correlation_id": "2dd1d1e6025f28cd2989225b36a15dd4",
+   "created_at": "2026-11-13T16:19:16.223673+01:00",
+   "error": null,
+   "finished_at": "2026-11-13T16:19:18.344720+01:00",
+   "inputs": [
+    "70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7",
+    "ccd7cf6f219208ab46fe2955a8055c3472d9d2cbba99dd88f3f9d4a772f43191"
+   ],
+   "job_id": "fj_270da58e56f6be86",
+   "kind": "profile",
+   "lease_until": null,
+   "max_attempts": 3,
+   "outputs": [
+    "00fa1164d06a6259cf8d76fb6847a0c7d2bb81f24fad05d38a07055c3bb63ecc"
+   ],
+   "params": {},
+   "project_id": "fp_a761576d053f7fdb",
+   "started_at": "2026-11-13T16:19:18.218488+01:00",
+   "status": "succeeded",
+   "summary": {
+    "correlation_id": "2dd1d1e6025f28cd2989225b36a15dd4",
+    "duplicate_keys": 0,
+    "inputs_sha256": "d8e4b64a0dfed9d4023e797f3af54f49351a935db49679f5e18cfe016722e06a",
+    "peak_rss_mb": 27.3,
+    "questions": [
+     "Q-mapping"
+    ],
+    "series": 24,
+    "unparsed_rows": 0,
+    "worker_version": "forecast-worker-1"
+   },
+   "version": 1,
+   "worker": "runner-30564-104c1d"
+  }
+ },
+ "spec": null
+}

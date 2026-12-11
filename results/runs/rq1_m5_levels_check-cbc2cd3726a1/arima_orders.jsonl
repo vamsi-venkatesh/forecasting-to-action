@@ -1,0 +1,7 @@
+{"series":"total\/total","origin":"2016-04-24","method":"arima","order_p_q_P_Q_s_d_D":[2,2,2,1,7,0,1],"aicc":36174.202177,"constant_regressors_dropped":0}
+{"series":"total\/total","origin":"2016-04-24","method":"arimax","order_p_q_P_Q_s_d_D":[1,2,1,1,7,0,1],"aicc":35677.299982,"constant_regressors_dropped":0}
+{"series":"total\/total","origin":"2016-04-24","method":"arimax~shift14","order_p_q_P_Q_s_d_D":[2,2,1,1,7,0,1],"aicc":36133.108929,"constant_regressors_dropped":0}
+{"series":"total\/total","origin":"2016-04-24","method":"arimax~rand0","order_p_q_P_Q_s_d_D":[1,2,0,2,7,0,1],"aicc":35733.823012,"constant_regressors_dropped":0}
+{"series":"total\/total","origin":"2016-04-24","method":"arimax2","order_p_q_P_Q_s_d_D":[1,1,0,2,7,0,1],"aicc":35719.843186,"constant_regressors_dropped":0}
+{"series":"total\/total","origin":"2016-04-24","method":"arimax_s","order_p_q_P_Q_s_d_D":[1,2,0,2,7,0,1],"aicc":35731.785054,"constant_regressors_dropped":0}
+{"series":"total\/total","origin":"2016-04-24","method":"arimax_e","order_p_q_P_Q_s_d_D":[1,2,2,1,7,0,1],"aicc":36109.210513,"constant_regressors_dropped":0}

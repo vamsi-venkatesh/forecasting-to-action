@@ -1,0 +1,45 @@
+{
+ "W2": {
+  "days_missing": {
+   "prcp_sum": 5,
+   "snow_sum": 5,
+   "tmax_mean": 5,
+   "tmin_mean": 5
+  },
+  "first_week": "2010-12-27",
+  "last_week": "2026-10-19",
+  "weeks": 826
+ },
+ "W3": {
+  "columns": 70,
+  "series": [
+   "CPIAUCNS",
+   "IANA",
+   "IAUR",
+   "PMAIZMTUSDM",
+   "PSOYBUSDM",
+   "RSAFSNA",
+   "RSDBSN",
+   "RSFSDPN",
+   "UMCSENT",
+   "UNRATE",
+   "bls.apu00007471a",
+   "fred.ces0500000003",
+   "fred.cusr0000saf116",
+   "fred.cuur0200saf116"
+  ],
+  "timing_violations": 0
+ },
+ "W4": {
+  "columns": 30,
+  "series": [
+   "us_consumer_spending:tone",
+   "us_consumer_spending:vol",
+   "us_layoffs:tone",
+   "us_layoffs:vol",
+   "us_retail_sales:tone",
+   "us_retail_sales:vol"
+  ],
+  "timing_violations": 0
+ }
+}

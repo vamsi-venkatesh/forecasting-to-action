@@ -111,4 +111,3 @@ def plan(series_id: str, weeks: list[date], requirement: list[Decimal], *, usabl
             value = (qty * rule.unit_cost).quantize(Decimal("0.01"))
     return Plan(series_id, [w.isoformat() for w in weeks], trajectory, shortfall, first, qty, value, rule.currency,
                 qualified, excluded)
-

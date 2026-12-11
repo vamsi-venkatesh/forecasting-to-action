@@ -1,0 +1,16 @@
+{
+ "config_sha256": "e9905128a2670c2b8bd57b54f35372aae8f19ce036ed2d09d4306dfc87f0d81b",
+ "dataset": "m5_levels",
+ "event": "final evaluation opened",
+ "git": {
+  "commit": "a0e024e3033fe8cfc88cb4a2b3d49d6c6712e330",
+  "dirty_forecast_worker": false
+ },
+ "opened_utc": "2026-11-20T20:47:34+00:00",
+ "output_dir": "<THESIS_DATA_DIR>/runs/rq1_m5_levels_replication-e9905128a267",
+ "reserved": {
+  "periods": 28,
+  "start": "2016-05-23"
+ },
+ "sha256": "6713b6e160bc910c5d48f220cccababf801ae3c0159db6ae02dea8899d97a26c"
+}

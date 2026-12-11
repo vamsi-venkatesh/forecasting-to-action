@@ -1,0 +1,191 @@
+{
+ "config": {
+  "chosen_recorded": {
+   "fixed": 2.75,
+   "spreadsheet": 1.25,
+   "system": 0.85
+  },
+  "config": {
+   "forecasts_run": "iowa_ops_forecasts-c230a810976b",
+   "grids": {
+    "fixed_k": [
+     2.0,
+     2.25,
+     2.5,
+     2.75,
+     3.0,
+     3.25,
+     3.5,
+     3.75,
+     4.0,
+     4.25,
+     4.5,
+     4.75,
+     5.0,
+     5.25,
+     5.5,
+     5.75,
+     6.0
+    ],
+    "spreadsheet_z": [
+     0.0,
+     0.25,
+     0.5,
+     0.75,
+     1.0,
+     1.25,
+     1.5,
+     1.75,
+     2.0,
+     2.25,
+     2.5,
+     2.75,
+     3.0
+    ],
+    "system_tau": [
+     0.5,
+     0.6,
+     0.7,
+     0.8,
+     0.85,
+     0.9,
+     0.925,
+     0.95,
+     0.975,
+     0.99
+    ]
+   },
+   "hold_rate": 0.25,
+   "lead_time": 1,
+   "n_boot": 2000,
+   "name": "iowa_ops",
+   "price": "dollars / bottles over the item's last 8 weeks with sales before the decision; cost = price / 1.5 (D2.1)",
+   "protocol": "docs/forecast/thesis/PROTOCOL_IOWA_OPS.md sections 2-5 with deviations D1, D2",
+   "seed": 20261117,
+   "sensitivity": {
+    "hold_rates": [
+     0.15,
+     0.35
+    ],
+    "lead_time": 2
+   },
+   "system_pool_weeks": 52,
+   "target_fill": 0.95,
+   "years": {
+    "tuning": [
+     "2023-11-06",
+     "2024-10-28"
+    ],
+    "year1": [
+     "2024-11-04",
+     "2025-10-27"
+    ],
+    "year2": [
+     "2025-11-03",
+     "2026-10-19"
+    ]
+   }
+  },
+  "posthoc": {
+   "base_config": "configs/iowa_ops.json",
+   "baseline_settings": {
+    "fill": {
+     "fixed": 2.75,
+     "spreadsheet": 1.25
+    },
+    "lowest_cost": {
+     "fixed": 4.0,
+     "spreadsheet": 3.0
+    }
+   },
+   "choices_on_ambiguous_points": {
+    "baselines": "recorded settings, not re-chosen: fill rule fixed 2.75 / spreadsheet 1.25 (iowa_ops_chosen.json); lowest tuning-year cost fixed 4.0 / spreadsheet 3.0 (RESULTS_IOWA_OPS.md section 12b)",
+    "comparisons": "the section 5 test (confirm: DM-HLN lags 1, block bootstrap block 2, n_boot 2000, seed 20261117, Holm over the two) in every period: system with the rule at the fill-rule tau vs spreadsheet 1.25 and fixed 2.75; system with the rule at the lowest-cost tau vs spreadsheet 3.0 and fixed 4.0",
+    "error_pool": "window_errors of the changed forecasts (D7)",
+    "order_level_of_an_inactive_item": "unchanged existing year-1 code path (value.system_levels): point forecast 0 plus the tau-quantile of the item's past two-week errors, floored at 0. D7 names only the forecast; the product's extra 'no order at an inactive decision' (value.run_window) is not applied. The count of inactive decisions with an order level above 0 is reported.",
+    "origins": "the rule is applied to every origin of the forecast file; each period uses its decisions t = -1 .. T-1 (origins start-1 .. end) as in the recorded runs",
+    "ranges_of_changed_forecasts": "lo_80 and hi_80 set to missing where the rule applies (guards.apply: 'range not available'); coverage is computed on the rest and its n is reported",
+    "rule_off_check": "every period is also run with the rule off; the run stops unless the rule-off system and the baselines equal the recorded curve.csv rows (and, for year 1 and year 2, the recorded comparisons.csv and accuracy.csv)",
+    "selection_fill": "smallest tau with tuning-year fill rate >= 0.95 (section 4 rule)",
+    "selection_lowest_cost": "tau with the lowest tuning-year total cost on the section 4 grid",
+    "system_grid": "section 4 grid tau 0.50-0.99 for both selections (the D3 extended grid is not used)"
+   },
+   "forecasts_run": "iowa_ops_forecasts-c230a810976b",
+   "inactive_weeks": 26,
+   "name": "iowa_ops_posthoc_inactive",
+   "protocol": "docs/forecast/thesis/PROTOCOL_IOWA_OPS.md addition D7 (commit 2d38611); post hoc, exploratory",
+   "recorded_runs": {
+    "tuning": "iowa_ops_tuning-6c62b7f214c1",
+    "year1": "iowa_ops_year1-7a649569aca2",
+    "year2": "iowa_ops_year2-882a69fe11a7"
+   },
+   "rule": "system only: a recorded forecast (yhat, every horizon 1-3) at origin o is set to 0 when the item has no week with demand > 0 in the 26 weeks o-25 .. o (weeks without a row count as 0; the D6.2 definition of forecast_worker.guards); forecasts that were missing stay missing"
+  },
+  "stage": "posthoc_inactive"
+ },
+ "config_sha256": "e795554834fd461af0ddabca43390e5327d024c768206264e4f99d32bc07791d",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "iowa_ops_posthoc_inactive",
+ "git": {
+  "commit": "a71b20b2569b4fe2b4f7ce0ba4c4cedb2d594568",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<REPO>/forecast_worker/experiments/configs/iowa_ops.json": "7ba2b183e7e7b1ed550d5371a22c3b17a96d03834b2c8bb0a5b25b52fce54cb9",
+  "<REPO>/forecast_worker/experiments/configs/iowa_ops_chosen.json": "416d369870f96df90cb0fc240a5e1d0818cf59ae6b16269287e07e151c54e11a",
+  "<REPO>/forecast_worker/experiments/configs/iowa_ops_posthoc_inactive.json": "078affb1a4b515e4e7b8fde5028ed41829a7682edc4657057cd7f87cbd3f10f2",
+  "<IOWA_DATA_DIR>/derived/item_attributes.parquet": "8f35b38107a8849947e543494a6c0ff075a952b1a1fa3b46ca9f2e8067ca749a",
+  "<IOWA_DATA_DIR>/derived/item_cost_history.parquet": "a7f53772c7f5fbbf4020bf0a1ec2a378de0d1ac6ecc022a8a3895a127649f8a9",
+  "<IOWA_DATA_DIR>/derived/warehouse_weekly_item.parquet": "d42cda3627405b1c086fa6fc26d748b85ef71aa6914acf2c47b028d824c2b603",
+  "<IOWA_DATA_DIR>/derived/weekly_store_item.parquet": "17b6718d70c234b2e7d2ffe5b6955c56ad61f9876230b46408ec2aa5d37af5a3",
+  "<THESIS_DATA_DIR>/runs/iowa_ops_forecasts-c230a810976b/system_forecasts.parquet": "ac6e6bb9e8586fbd21530da87c2406eed7c0b55d0e9ff64dbb80250769b63deb",
+  "<THESIS_DATA_DIR>/runs/iowa_ops_tuning-6c62b7f214c1/manifest.json": "72daca48d06da0bb476c8629ee3f719a7cd64968f8c571fbafb3419612ffa0ab",
+  "<THESIS_DATA_DIR>/runs/iowa_ops_year1-7a649569aca2/manifest.json": "3b4242873338130c7e1321bbfd42df8832e8afefd92ea1f6c475aa56ae210e2a",
+  "<THESIS_DATA_DIR>/runs/iowa_ops_year2-882a69fe11a7/manifest.json": "3b2c9bf7b9522b687ffd85042769c6c1afbdbaa95e94d6bf3a589157ce2e62bc"
+ },
+ "outputs": {
+  "accuracy_with_rule.csv": "c161b4bd160e6bfc3fec989b2db1e224840d51d9c872f130820c36adc9f9e743",
+  "comparisons.csv": "5250080fa8228d07a14d0483c38e677c9a229ccb6a75d62ea3389044f9852ac2",
+  "curve_with_rule.csv": "3e63633f1776f02c0c361878c7253694de6aef8f38c5d2b90bb7572f2a595d89",
+  "rows.csv": "58b0534612f3ea93125f0003d3ccf94ff5f084f295b43a32125e5e81ede402f8",
+  "rule_counts.json": "5b62579862c2c412491a32a98a3c9c57157d3f40c18ede61f8abb074bfcb02eb",
+  "rule_off_checks.json": "27955d2930c043d4e93885527b547fb4950ca774c27e2560f00ab21d69d03bd3",
+  "selection.json": "bff60659f419b2b1162dc1fed7f24d0258537bd8f785c0a009dfc3cffc3209c8"
+ },
+ "peak_rss_mb": 2433.4,
+ "run": {
+  "recorded_system": {
+   "fill": 0.85,
+   "lowest_cost": 0.99
+  },
+  "rule_off_checks": {
+   "tuning_rule_off_curve_equals_recorded": true,
+   "year1_rule_off_accuracy_equals_recorded": true,
+   "year1_rule_off_comparisons_equal_recorded": true,
+   "year1_rule_off_curve_equals_recorded": true,
+   "year2_rule_off_accuracy_equals_recorded": true,
+   "year2_rule_off_comparisons_equal_recorded": true,
+   "year2_rule_off_curve_equals_recorded": true
+  },
+  "selection": {
+   "fill": 0.85,
+   "lowest_cost": 0.99
+  }
+ },
+ "started_utc": "2026-11-17T20:47:20+00:00",
+ "wall_seconds": 7.15
+}

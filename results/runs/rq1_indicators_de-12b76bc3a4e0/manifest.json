@@ -1,0 +1,136 @@
+{
+ "config_sha256": "12b76bc3a4e0005f100bf3f7c905377f73e769ad22f33070ccf5878f52819b2a",
+ "config_source": "<REPO>/forecast_worker/experiments/configs/rq1_indicators_de.json",
+ "dataset": {
+  "id": "de_manufacturing",
+  "levels": [
+   "series"
+  ],
+  "licence": "Eurostat: re-use permitted with acknowledgement of the source (Commission Decision 2011/833/EU; Eurostat copyright notice). File is the product's in-repo copy, sha256 70f76646...",
+  "note": "24 divisions, Jan 2000 - Aug 2026, latest published values (no target vintages); available two months after period start. Index values are not additive: no hierarchy. The last 24 months were scored by product evaluations in Oct 2026, so the RESERVED block is not unseen.",
+  "series_nodes": 24,
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/sts_intv_m/ (Germany, NETTUR, NSA, I21, C10-C33)",
+  "subset": {}
+ },
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "rq1_indicators_de",
+ "gap": {
+  "measured_gap": 1,
+  "measured_lag_days": 31.0
+ },
+ "git": {
+  "commit": "87929014631244b727d84677898ec359a437a2ec",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<REPO>/docs/forecast/example-files/70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7": "70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7",
+  "<THESIS_DATA_DIR>/de_indicators_bbkrt/raw/bbk-orders-domestic.csv": "8d027495462279b7c97de1c68361bf59081803ca0da4d2b57efe1ea6ae579ccc",
+  "<THESIS_DATA_DIR>/de_indicators_bbkrt/raw/bbk-orders-foreign.csv": "58e757a83498148f774069e6306ec2dc991d450b771ec697b68d9351d919cef0",
+  "<THESIS_DATA_DIR>/de_indicators_bbkrt/raw/bbk-orders-industry.csv": "4adbb1543f3502187735ef187a73a8c6628aa30daf5d9f3b8cd0a72abb7c149b",
+  "<THESIS_DATA_DIR>/de_indicators_bbkrt/raw/bbk-production.csv": "4851b2b038464652295ba6eee40139f7cd388b49b4ab152c004981a233ab8171"
+ },
+ "origins": [
+  "2010-04-01",
+  "2010-07-01",
+  "2010-10-01",
+  "2011-01-01",
+  "2011-04-01",
+  "2011-07-01",
+  "2011-10-01",
+  "2012-01-01",
+  "2012-04-01",
+  "2012-07-01",
+  "2012-10-01",
+  "2013-01-01",
+  "2013-04-01",
+  "2013-07-01",
+  "2013-10-01",
+  "2014-01-01",
+  "2014-04-01",
+  "2014-07-01",
+  "2014-10-01",
+  "2015-01-01",
+  "2015-04-01",
+  "2015-07-01",
+  "2015-10-01",
+  "2016-01-01",
+  "2016-04-01",
+  "2016-07-01",
+  "2016-10-01",
+  "2017-01-01",
+  "2017-04-01",
+  "2017-07-01",
+  "2017-10-01",
+  "2018-01-01",
+  "2018-04-01",
+  "2018-07-01",
+  "2018-10-01",
+  "2019-01-01",
+  "2019-04-01",
+  "2019-07-01",
+  "2019-10-01",
+  "2020-01-01",
+  "2020-04-01",
+  "2020-07-01",
+  "2020-10-01",
+  "2021-01-01",
+  "2021-04-01",
+  "2021-07-01",
+  "2021-10-01",
+  "2022-01-01",
+  "2022-04-01",
+  "2022-07-01",
+  "2022-10-01",
+  "2023-01-01",
+  "2023-04-01",
+  "2023-07-01",
+  "2023-10-01",
+  "2024-01-01",
+  "2024-04-01",
+  "2024-07-01"
+ ],
+ "outputs": {
+  "comparisons.csv": "2730625ff6a9cc46aeb71168efc0742ff73baf84c46401efeac3b2c2504f6d76",
+  "forecasts.parquet": "870263cced844cbd6c8c438e9dbe60eddae7434ed3426cad49a1de0086af89fe",
+  "metrics.csv": "d7c7f34f6183999bac21c303ed232cc26a903608e692b7ca586cb8bb0c4636c3",
+  "resolved_config.json": "637ab7d3e4746736879a515e50cdbe713ea7ff804bff11f5ff923ffb1b0da54a",
+  "results.json": "89cb0261fda8607dbcaca6b88b8665eca2f5457a3c4f04b7126401fbb396201b",
+  "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ },
+ "peak_rss_mb": 2254.0,
+ "population": {
+  "methods": 37,
+  "points_per_method": 5568,
+  "series": 24
+ },
+ "reserved": {
+  "development_end": "2025-08-01",
+  "final_record_sha256": null,
+  "opened": false,
+  "periods": 12,
+  "start": "2025-09-01"
+ },
+ "run": {
+  "timing_seconds": {
+   "features": 14.8,
+   "fits": 1059.9
+  },
+  "workers": 6
+ },
+ "started_utc": "2026-11-13T02:59:20+00:00",
+ "wall_seconds": 1089.46
+}

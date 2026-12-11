@@ -1,0 +1,16 @@
+{
+ "config_sha256": "7ff612ee8eed659a137699f56281d295ed31bcf9130d067619bcb5ca113af26e",
+ "dataset": "m4_monthly",
+ "event": "final evaluation opened",
+ "git": {
+  "commit": "b9fb59b7bee8cdcfa761aa4b8f7f1ea54e35840d",
+  "dirty_forecast_worker": false
+ },
+ "opened_utc": "2026-11-13T16:19:04+00:00",
+ "output_dir": "<THESIS_DATA_DIR>/runs/rq2_inner_validation_final-7ff612ee8eed",
+ "reserved": {
+  "periods": 18,
+  "start": "2018-07-01"
+ },
+ "sha256": "85b9437920521afdf3a36832a9d26b0ea6317eba3c134f09e3cc9a7d0ec2d5c3"
+}

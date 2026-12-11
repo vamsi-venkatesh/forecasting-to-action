@@ -1,0 +1,41 @@
+run,method,band,n,rmsse
+rq1_t1_m5-e647ea176a8d,ets,1-7,55951,0.744325
+rq1_t1_m5-e647ea176a8d,ets,15-28,111902,0.765439
+rq1_t1_m5-e647ea176a8d,ets,8-14,55951,0.740558
+rq1_t1_m5-e647ea176a8d,ets,all,223804,0.763744
+rq1_t1_m5-e647ea176a8d,lgbm:H,1-7,55951,0.754549
+rq1_t1_m5-e647ea176a8d,lgbm:H,15-28,111902,0.775669
+rq1_t1_m5-e647ea176a8d,lgbm:H,8-14,55951,0.751759
+rq1_t1_m5-e647ea176a8d,lgbm:H,all,223804,0.773386
+rq1_t1_m5-e647ea176a8d,lgbm:H+E,1-7,55951,0.754212
+rq1_t1_m5-e647ea176a8d,lgbm:H+E,15-28,111902,0.774581
+rq1_t1_m5-e647ea176a8d,lgbm:H+E,8-14,55951,0.751636
+rq1_t1_m5-e647ea176a8d,lgbm:H+E,all,223804,0.772730
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S,1-7,55951,0.753479
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S,15-28,111902,0.774439
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S,8-14,55951,0.750880
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S,all,223804,0.772328
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S+P_last,1-7,55951,0.753786
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S+P_last,15-28,111902,0.774348
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S+P_last,8-14,55951,0.750841
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S+P_last,all,223804,0.772373
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S+P_real (planned-price scenario / oracle),1-7,55951,0.753785
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S+P_real (planned-price scenario / oracle),15-28,111902,0.774314
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S+P_real (planned-price scenario / oracle),8-14,55951,0.750805
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S+P_real (planned-price scenario / oracle),all,223804,0.772347
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S~shift14,1-7,55951,0.754552
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S~shift14,15-28,111902,0.775458
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S~shift14,8-14,55951,0.751750
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S~shift14,all,223804,0.773278
+rq1_t1_m5-e647ea176a8d,lgbm:H+S,1-7,55951,0.753963
+rq1_t1_m5-e647ea176a8d,lgbm:H+S,15-28,111902,0.775770
+rq1_t1_m5-e647ea176a8d,lgbm:H+S,8-14,55951,0.751551
+rq1_t1_m5-e647ea176a8d,lgbm:H+S,all,223804,0.773236
+rq1_t1_m5-e647ea176a8d,seasonal_naive_7,1-7,55951,1.002391
+rq1_t1_m5-e647ea176a8d,seasonal_naive_7,15-28,111902,1.018867
+rq1_t1_m5-e647ea176a8d,seasonal_naive_7,8-14,55951,1.003993
+rq1_t1_m5-e647ea176a8d,seasonal_naive_7,all,223804,1.017084
+rq1_t1_m5-e647ea176a8d,rand,1-7,55951,0.754295
+rq1_t1_m5-e647ea176a8d,rand,15-28,111902,0.776350
+rq1_t1_m5-e647ea176a8d,rand,8-14,55951,0.752007
+rq1_t1_m5-e647ea176a8d,rand,all,223804,0.773695

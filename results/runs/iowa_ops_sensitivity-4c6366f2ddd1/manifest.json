@@ -1,0 +1,139 @@
+{
+ "config": {
+  "chosen": {
+   "chosen": {
+    "fixed": 2.75,
+    "spreadsheet": 1.25,
+    "system": 0.85
+   },
+   "chosen_json_sha256": "05687f9833b711ce567a851d2d5094e5c436537d8dabfff296479b0cb4a636b0",
+   "fill_rates_tuning_year": {
+    "fixed": 0.9517439524698651,
+    "spreadsheet": 0.95164629423526,
+    "system": 0.9510066936822061
+   },
+   "recorded": "2026-11-17, before any year 1 or year 2 run; not to be changed afterwards (protocol section 4)",
+   "rule": "smallest setting with tuning-year fill rate >= 0.95",
+   "tuning_manifest_sha256": "72daca48d06da0bb476c8629ee3f719a7cd64968f8c571fbafb3419612ffa0ab",
+   "tuning_run": "iowa_ops_tuning-6c62b7f214c1"
+  },
+  "config": {
+   "forecasts_run": "iowa_ops_forecasts-c230a810976b",
+   "grids": {
+    "fixed_k": [
+     2.0,
+     2.25,
+     2.5,
+     2.75,
+     3.0,
+     3.25,
+     3.5,
+     3.75,
+     4.0,
+     4.25,
+     4.5,
+     4.75,
+     5.0,
+     5.25,
+     5.5,
+     5.75,
+     6.0
+    ],
+    "spreadsheet_z": [
+     0.0,
+     0.25,
+     0.5,
+     0.75,
+     1.0,
+     1.25,
+     1.5,
+     1.75,
+     2.0,
+     2.25,
+     2.5,
+     2.75,
+     3.0
+    ],
+    "system_tau": [
+     0.5,
+     0.6,
+     0.7,
+     0.8,
+     0.85,
+     0.9,
+     0.925,
+     0.95,
+     0.975,
+     0.99
+    ]
+   },
+   "hold_rate": 0.25,
+   "lead_time": 1,
+   "n_boot": 2000,
+   "name": "iowa_ops",
+   "price": "dollars / bottles over the item's last 8 weeks with sales before the decision; cost = price / 1.5 (D2.1)",
+   "protocol": "docs/forecast/thesis/PROTOCOL_IOWA_OPS.md sections 2-5 with deviations D1, D2",
+   "seed": 20261117,
+   "sensitivity": {
+    "hold_rates": [
+     0.15,
+     0.35
+    ],
+    "lead_time": 2
+   },
+   "system_pool_weeks": 52,
+   "target_fill": 0.95,
+   "years": {
+    "tuning": [
+     "2023-11-06",
+     "2024-10-28"
+    ],
+    "year1": [
+     "2024-11-04",
+     "2025-10-27"
+    ],
+    "year2": [
+     "2025-11-03",
+     "2026-10-19"
+    ]
+   }
+  },
+  "stage": "sensitivity"
+ },
+ "config_sha256": "4c6366f2ddd13f4e573647ea1aeb111bfabdc558817fcfda3e2d58a163ae0189",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "iowa_ops_sensitivity",
+ "git": {
+  "commit": "a760ba239bc7b8a182fe51868ebbc63fc773e120",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<REPO>/forecast_worker/experiments/configs/iowa_ops.json": "7ba2b183e7e7b1ed550d5371a22c3b17a96d03834b2c8bb0a5b25b52fce54cb9",
+  "<REPO>/forecast_worker/experiments/configs/iowa_ops_chosen.json": "416d369870f96df90cb0fc240a5e1d0818cf59ae6b16269287e07e151c54e11a",
+  "<IOWA_DATA_DIR>/derived/item_attributes.parquet": "8f35b38107a8849947e543494a6c0ff075a952b1a1fa3b46ca9f2e8067ca749a",
+  "<IOWA_DATA_DIR>/derived/item_cost_history.parquet": "a7f53772c7f5fbbf4020bf0a1ec2a378de0d1ac6ecc022a8a3895a127649f8a9",
+  "<IOWA_DATA_DIR>/derived/warehouse_weekly_item.parquet": "d42cda3627405b1c086fa6fc26d748b85ef71aa6914acf2c47b028d824c2b603",
+  "<IOWA_DATA_DIR>/derived/weekly_store_item.parquet": "17b6718d70c234b2e7d2ffe5b6955c56ad61f9876230b46408ec2aa5d37af5a3",
+  "<THESIS_DATA_DIR>/runs/iowa_ops_forecasts-c230a810976b/system_forecasts.parquet": "ac6e6bb9e8586fbd21530da87c2406eed7c0b55d0e9ff64dbb80250769b63deb"
+ },
+ "outputs": {
+  "sensitivity.csv": "2653beabd4bb4b378b5284a1a89b430365f9bb5aba7e3c420dded0ef581b866b"
+ },
+ "peak_rss_mb": 1578.9,
+ "started_utc": "2026-11-17T12:50:19+00:00",
+ "wall_seconds": 1.66
+}

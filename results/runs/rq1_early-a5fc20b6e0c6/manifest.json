@@ -1,0 +1,170 @@
+{
+ "config": {
+  "kind": "rq1_early",
+  "name": "rq1_early",
+  "params": {
+   "alpha": 0.05,
+   "assumed_target_release_before_first_vintage": "period month end + 16 days (US targets only: months whose first stored row is the first ALFRED vintage)",
+   "bootstrap": {
+    "block": 12,
+    "n_boot": 2000,
+    "seed": 0
+   },
+   "dev_months": {
+    "DE": [
+     "2012-01-01",
+     "2025-09-01"
+    ],
+    "US": [
+     "2014-01-01",
+     "2025-09-01"
+    ]
+   },
+   "ets": "statsforecast AutoETS(season_length=12) on the target history 2005-01 .. L as known at the issue date",
+   "history_start": "2005-01-01",
+   "k": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pairs": {
+    "A": {
+     "issue_day": 8,
+     "signal": "GASREGW",
+     "target": "RSGASSN",
+     "target_source": "us_retail_alfred",
+     "weekly": true
+    },
+    "B1": {
+     "issue_day": 8,
+     "signal": "TOTALNSA",
+     "target": "RSMVPDN",
+     "target_source": "us_retail_alfred",
+     "weekly": false
+    },
+    "B2": {
+     "issue_day": 8,
+     "signal": "TRENDS",
+     "target": "RSMVPDN",
+     "target_source": "us_retail_alfred",
+     "weekly": false
+    },
+    "C": {
+     "issue_day": 15,
+     "signal": "TOLL",
+     "target": "bbk-production",
+     "target_source": "de_indicators_bbkrt",
+     "units_to_latest_vintage": true,
+     "weekly": false
+    }
+   },
+   "placebo_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "region": {
+    "A": "US",
+    "B1": "US",
+    "B2": "US",
+    "C": "DE"
+   },
+   "scale": "mean |y_t - y_(t-12)| over the target history 2005-01 .. L as known at the issue date",
+   "second_reading": [
+    "2025-10-01",
+    "2026-09-01"
+   ],
+   "shifts_months": [
+    7,
+    13,
+    17,
+    23,
+    29
+   ],
+   "shock_window": [
+    "2020-03-01",
+    "2021-06-01"
+   ],
+   "train_start": "2006-01-01"
+  },
+  "protocol": "docs/forecast/thesis/PROTOCOL.md section 15 (commit 118d8ed)",
+  "seed": 0
+ },
+ "config_sha256": "a5fc20b6e0c658e138c48aa3458f24170dae4d11e8d0f1180acc877683418c65",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "rq1_early",
+ "git": {
+  "commit": "2951d84f811ab3b8a3b0cdb776792838d698613e",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<THESIS_DATA_DIR>/de_indicators_bbkrt/raw/bbk-orders-domestic.csv": "8d027495462279b7c97de1c68361bf59081803ca0da4d2b57efe1ea6ae579ccc",
+  "<THESIS_DATA_DIR>/de_indicators_bbkrt/raw/bbk-orders-foreign.csv": "58e757a83498148f774069e6306ec2dc991d450b771ec697b68d9351d919cef0",
+  "<THESIS_DATA_DIR>/de_indicators_bbkrt/raw/bbk-orders-industry.csv": "4adbb1543f3502187735ef187a73a8c6628aa30daf5d9f3b8cd0a72abb7c149b",
+  "<THESIS_DATA_DIR>/de_indicators_bbkrt/raw/bbk-production.csv": "4851b2b038464652295ba6eee40139f7cd388b49b4ab152c004981a233ab8171",
+  "<THESIS_DATA_DIR>/early_signals_20261119/alfred_GASREGW/raw/GASREGW.p00.json": "0598a0760c0ef59bb92c88705284ef1c8b1dea2aee3e30b9b9ad2e3a6e3933b0",
+  "<THESIS_DATA_DIR>/early_signals_20261119/alfred_TOTALNSA/raw/TOTALNSA.p00.json": "71d5aee7840f1cfbc7290985d8c2622b854f9906c9143e4a5bfeb2d9528fa6a0",
+  "<THESIS_DATA_DIR>/early_signals_20261119/destatis_toll/raw/42191-0001.data.json": "72177268f9fa21875d03e10d219cbaf99b764e9dd228f91edfcddb3424778d7f",
+  "<THESIS_DATA_DIR>/early_signals_20261119/destatis_toll/raw/42191-0001.information.json": "9d963bd5ae2def327f9059d41860b16abf0a3551fb7e65f528a4a8c7323e0b17",
+  "<THESIS_DATA_DIR>/early_signals_20261119/destatis_toll/raw/42191-0001.structure.json": "254affd52013dbe85091cd1e92eea55e72b75f8c7d335c18ebe9dd395102595b",
+  "<THESIS_DATA_DIR>/early_signals_20261119/google_trends/raw/gt_auto_insurance.json": "d63d94993b4a6b493012d5b5cf7ebd6add64f4ed56982ea7c2d43b039a47662f",
+  "<THESIS_DATA_DIR>/early_signals_20261119/google_trends/raw/gt_trucks_suvs.json": "b456189260809935a680978b04305f6f7360e837008fdaa1d2b10dc7ca616dbb",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSAFSNA.p00.json": "091cdcd6f967d90c0bfae7cb41ed32dc4c49bb46073fbf7cb86eacf72119b020",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSCCASN.p00.json": "26c2b755c643dbff3eb9fb0f8988affbe5ca665fbb83a32f1243a491d88a8f15",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSDBSN.p00.json": "f8dc60b94e8256b9480d9b1fa777bcfef99c4195473ce741005f39ef8af64a2e",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSEASN.p00.json": "1a9dc57ff3ee0a064a1839c55802bb5243a29f909e5d845513c878cabe139b2c",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSFHFSN.p00.json": "f080854520420641677f5c9c702324e99a0b4f4dbc1339a17f3c50670d9b4e2f",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSFSDPN.p00.json": "36027bc41151fd8c66a80c406a4305b4e470083ad677a7f0d121bd4203a0ce54",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSGASSN.p00.json": "3f59c34fff23705e90dd62d8ae7d8ee66daf37d83c3c13f65f809601e05287ff",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSGMSN.p00.json": "657371711ea40daa5ceb69a2ba2b144b4eb1ac883b99dc5f4c96fff656c08abc",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSHPCSN.p00.json": "9b527987711b7bacb4a80c01d2a8abbe1c6e535a5bd44a75395914e9ada87637",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSMVPDN.p00.json": "74599d98e6e54a178f993620cc1292f94134262101ed334cd827afb169b14ea8",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSNSRN.p00.json": "8aee02346138b2127e6fc29fa8d44f70500ec3808b5c4e37218c343f1e214594",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSSGHBMSN.p00.json": "52a924861dd7ea481299f6493d75507e8d51c4d6640ecbee5d09d64ab5ec063b",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSXFSN.p00.json": "2ea6df949719297f27cbfa96c81a2f2dc91271da2fc38783b9a41f67b55f7abe"
+ },
+ "outputs": {
+  "confirmatory.csv": "18a46ede490540eba3dc7b6cfa5bde8659a12ddad8bff272c17b1ea55cccfe8b",
+  "exploratory.csv": "66bb90f6640684dfd32d590d4c4973fc2b74da4a569a62e831ba8896ac23012a",
+  "forecasts_dev.csv": "8619a9304ff2d01ab639b94479ceeef900349f0b074e9e4750b6cc8960955ba3",
+  "forecasts_second_reading.csv": "9e3cebe345b48a6811ffd5c1d722a58c67ad4d69c66abe1e10ac32d9d2f25683",
+  "metrics_dev.csv": "5c6349552d73f872b87b17c6a5450469daf09248d567837a01d8a907662ee77f",
+  "metrics_second_reading.csv": "f8289c7bce28e75b6d5b4a73039825784f6f7aa952894945fe0850f406bac249",
+  "resolved_config.json": "e240bfcc18892c95d11cd3a5fe0b0d82f4cf596546c36143887fd79ed1401a51",
+  "second_reading_m1_vs_m0.csv": "61ff968bb3d960aa277fc461ecd5b602ccb8c81d8b78e3b9d1ff412bbc681557",
+  "summary.json": "9d496adfc0bb539a0077306bffaf79e3d190a8bba4cbec524660e358a511a918"
+ },
+ "peak_rss_mb": 449.4,
+ "run": {
+  "signals": {
+   "A": "obtained",
+   "B1": "obtained",
+   "B2": "obtained",
+   "C": "obtained"
+  }
+ },
+ "started_utc": "2026-11-19T17:21:16+00:00",
+ "wall_seconds": 256.79
+}

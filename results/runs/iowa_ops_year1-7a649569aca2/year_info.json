@@ -1,0 +1,13 @@
+{
+ "T": 52,
+ "dollar_share_of_year": 0.8403391827117228,
+ "dropped_no_pack": 0,
+ "dropped_no_price": 0,
+ "eligible": 1912,
+ "end": 721,
+ "end_week": "2025-10-27",
+ "items_simulated": 1912,
+ "start": 670,
+ "start_week": "2024-11-04",
+ "year": "year1"
+}

@@ -1,4 +1,4 @@
-"""Baseline models and rolling-origin evaluation. See docs/limitations.md for known preparation issues.
+"""Baselines with leakage-safe rolling-origin evaluation (brief A3/A4, Phase 1 slice).
 
 Decisions, each recorded in the output manifest:
 - Target: observed weekly unit sales (not unconstrained demand). The quantity column mapping and the meaning
@@ -61,6 +61,13 @@ def required_gap(panel: pd.DataFrame, cal: Calendar = WEEKLY, before=None) -> tu
         raise SystemExit("no row says when it became available (available_at): the data lag cannot be measured")
     period_end = pd.to_datetime(known["ds"]).dt.tz_localize("UTC") + cal.step
     days = float(((known["available_at"] - period_end).dt.total_seconds() / 86400).max())
+    if cal.name == "monthly":
+        def months(end, arrival):
+            if arrival <= end:
+                return 0
+            whole = (arrival.year - end.year) * 12 + arrival.month - end.month
+            return whole + int(arrival > end + cal.periods(whole))
+        return max(months(e, a) for e, a in zip(period_end, known["available_at"])), round(days, 2)
     return max(0, math.ceil(days / (cal.step.total_seconds() / 86400))), round(days, 2)
 
 
@@ -89,6 +96,8 @@ def _load(data: Path, answers: dict, cal: Calendar = WEEKLY) -> tuple[pd.DataFra
         frames.append(pd.DataFrame({"unique_id": df["series_id"], "ds": pd.to_datetime(df[date_col]),
                                     "y": pd.to_numeric(df[col]), "available_at": pd.to_datetime(df["available_at"], utc=True)}))
     sales = pd.concat(frames).sort_values(["unique_id", "ds"]).drop_duplicates(["unique_id", "ds"], keep="last")
+    if cal.name == "monthly" and (sales["ds"].dt.day != 1).any():
+        raise SystemExit("monthly periods must start on the first day of the month; confirm monthly aggregation in the mapping")
     stock = pd.read_csv(data / "inventory.csv", dtype=str) if (data / "inventory.csv").exists() else None
     stockout = set()
     if stock is not None:
@@ -106,7 +115,7 @@ def _load(data: Path, answers: dict, cal: Calendar = WEEKLY) -> tuple[pd.DataFra
             s["y"] = s["y"].fillna(0)
             imputed[:] = False
         else:
-            s["y"] = s["y"].interpolate(limit_direction="both")
+            s["y"] = s["y"].ffill()
         for ds, y, imp, avail in zip(full, s["y"], imputed, s["available_at"]):
             rows.append({"unique_id": sid, "ds": ds, "y": float(y), "imputed": bool(imp),
                          "stockout": (sid, ds) in stockout, "available_at": avail})
@@ -119,6 +128,16 @@ def _load(data: Path, answers: dict, cal: Calendar = WEEKLY) -> tuple[pd.DataFra
 def _scale(y: np.ndarray) -> float | None:
     d = np.abs(np.diff(y))
     return float(d.mean()) if len(d) and d.mean() > 0 else None
+
+
+def training_at(panel: pd.DataFrame, origin, gap: int, cal: Calendar, available_by=None) -> pd.DataFrame:
+    """Only values published by this issue cutoff; missing/unpublished inputs are forward-filled from known past."""
+    cutoff = pd.Timestamp(available_by) if available_by is not None else pd.Timestamp(origin + cal.periods(gap + 1), tz="UTC")
+    train = panel[panel["ds"] <= origin].sort_values(["unique_id", "ds"]).copy()
+    known = train["available_at"].notna() & (train["available_at"] <= cutoff)
+    train.loc[~known, "y"] = np.nan
+    train["y"] = train.groupby("unique_id")["y"].ffill()
+    return train[train["y"].notna()]
 
 
 def baseline(data: Path, out: Path, params: dict) -> dict:
@@ -135,7 +154,7 @@ def baseline(data: Path, out: Path, params: dict) -> dict:
     long_enough = {sid for sid, g in panel.groupby("unique_id") if (~g["imputed"]).sum() >= cal.min_seasonal}
     records, skipped = [], []
     for origin in origins:
-        train = panel[panel["ds"] <= origin]
+        train = training_at(panel, origin, gap, cal)
         train = train.groupby("unique_id").filter(lambda g: len(g) >= cal.min_any)
         fits = [("naive", [Naive()], sorted(train["unique_id"].unique()))]
         seas_ids = sorted(set(train["unique_id"]) & long_enough &
@@ -207,4 +226,3 @@ def baseline(data: Path, out: Path, params: dict) -> dict:
     return {"outputs": ["baseline_report.json", "backtest_forecasts.csv"],
             "summary": {"models": summary, "comparable": comparable, "origins": len(origins), "forecasts_sha256": digest,
                         "skipped_seasonal": len({s["unique_id"] for s in skipped})}}
-

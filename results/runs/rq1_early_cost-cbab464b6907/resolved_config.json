@@ -1,0 +1,75 @@
+{
+ "kind": "rq1_early_cost",
+ "name": "rq1_early_cost",
+ "params": {
+  "alpha": 0.05,
+  "backlog": false,
+  "base": {
+   "lead_time": 1,
+   "policy": "quantile",
+   "shortage_to_holding": 10
+  },
+  "bootstrap": {
+   "block": 12,
+   "n_boot": 2000,
+   "seed": 0
+  },
+  "dm_lags": 1,
+  "forecast_file_sha256": "8619a9304ff2d01ab639b94479ceeef900349f0b074e9e4750b6cc8960955ba3",
+  "forecast_run": "runs/rq1_early-a5fc20b6e0c6",
+  "grid": {
+   "lead_time": [
+    1,
+    2
+   ],
+   "policy": [
+    "quantile",
+    "point"
+   ],
+   "shortage_to_holding": [
+    2,
+    5,
+    10,
+    20
+   ]
+  },
+  "holding_cost": 1.0,
+  "issue_day": 8,
+  "k_for_lead": {
+   "1": [
+    2
+   ],
+   "2": [
+    2,
+    3
+   ]
+  },
+  "min_order": 0,
+  "order_cost": 0.0,
+  "pack_size": 1,
+  "pair": "A",
+  "pool": 24,
+  "review_period": 1,
+  "safety_k": 1.0,
+  "shock_window": [
+   "2020-03-01",
+   "2021-06-01"
+  ],
+  "sim_months": [
+   "2016-01-01",
+   "2025-09-01"
+  ],
+  "sources": {
+   "M0": "M0",
+   "M1": "M1",
+   "ets": "ets",
+   "snaive": "snaive"
+  },
+  "start_stock_trail": 28,
+  "target": "RSGASSN",
+  "target_source": "us_retail_alfred",
+  "trail": 28
+ },
+ "protocol": "docs/forecast/thesis/PROTOCOL.md section 15.7 (commit f4f091b)",
+ "seed": 0
+}

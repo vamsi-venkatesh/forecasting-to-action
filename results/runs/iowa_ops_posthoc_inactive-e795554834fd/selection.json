@@ -1,0 +1,162 @@
+{
+ "baselines": {
+  "fill": {
+   "fixed": 2.75,
+   "spreadsheet": 1.25
+  },
+  "lowest_cost": {
+   "fixed": 4.0,
+   "spreadsheet": 3.0
+  }
+ },
+ "recorded": {
+  "fill": 0.85,
+  "lowest_cost": 0.99
+ },
+ "tuning_curve_with_rule": [
+  {
+   "avg_stock_usd": 1164005.1601575962,
+   "bottles_demanded": 27135417.0,
+   "bottles_lost": 3193451.0,
+   "fill_rate": 0.846231602351082,
+   "hold_rate": 0.25,
+   "holding": 291001.29003939906,
+   "lead_time": 1,
+   "lost_margin": 18357504.031223107,
+   "method": "system",
+   "setting": 0.5,
+   "total": 18648505.321262505,
+   "weeks_without_stockout": 0.645947401489992
+  },
+  {
+   "avg_stock_usd": 1553080.069240619,
+   "bottles_demanded": 27135417.0,
+   "bottles_lost": 2473044.0,
+   "fill_rate": 0.880241224519624,
+   "hold_rate": 0.25,
+   "holding": 388270.01731015474,
+   "lead_time": 1,
+   "lost_margin": 14297295.395344295,
+   "method": "system",
+   "setting": 0.6,
+   "total": 14685565.41265445,
+   "weeks_without_stockout": 0.7260008078269455
+  },
+  {
+   "avg_stock_usd": 2007079.815503694,
+   "bottles_demanded": 27135417.0,
+   "bottles_lost": 1902974.0,
+   "fill_rate": 0.9068592104595004,
+   "hold_rate": 0.25,
+   "holding": 501769.9538759234,
+   "lead_time": 1,
+   "lost_margin": 11119530.707245128,
+   "method": "system",
+   "setting": 0.7,
+   "total": 11621300.661121052,
+   "weeks_without_stockout": 0.7921528588098017
+  },
+  {
+   "avg_stock_usd": 2767342.501579364,
+   "bottles_demanded": 27135417.0,
+   "bottles_lost": 1322441.0,
+   "fill_rate": 0.9352369398225164,
+   "hold_rate": 0.25,
+   "holding": 691835.6253948411,
+   "lead_time": 1,
+   "lost_margin": 7731680.60837152,
+   "method": "system",
+   "setting": 0.8,
+   "total": 8423516.233766362,
+   "weeks_without_stockout": 0.8571604882865093
+  },
+  {
+   "avg_stock_usd": 3427791.3209770704,
+   "bottles_demanded": 27135417.0,
+   "bottles_lost": 991870.0,
+   "fill_rate": 0.9510066936822061,
+   "hold_rate": 0.25,
+   "holding": 856947.8302442676,
+   "lead_time": 1,
+   "lost_margin": 5849022.503865422,
+   "method": "system",
+   "setting": 0.85,
+   "total": 6705970.334109689,
+   "weeks_without_stockout": 0.8956332465667355
+  },
+  {
+   "avg_stock_usd": 4129688.217117319,
+   "bottles_demanded": 27135417.0,
+   "bottles_lost": 761648.0,
+   "fill_rate": 0.9621874843254414,
+   "hold_rate": 0.25,
+   "holding": 1032422.0542793295,
+   "lead_time": 1,
+   "lost_margin": 4514213.710617291,
+   "method": "system",
+   "setting": 0.9,
+   "total": 5546635.76489662,
+   "weeks_without_stockout": 0.921999820482901
+  },
+  {
+   "avg_stock_usd": 5211643.531070302,
+   "bottles_demanded": 27135417.0,
+   "bottles_lost": 519656.0,
+   "fill_rate": 0.9739027038992479,
+   "hold_rate": 0.25,
+   "holding": 1302910.8827675758,
+   "lead_time": 1,
+   "lost_margin": 3115602.5925913053,
+   "method": "system",
+   "setting": 0.925,
+   "total": 4418513.475358881,
+   "weeks_without_stockout": 0.9480858989318732
+  },
+  {
+   "avg_stock_usd": 5915554.352964392,
+   "bottles_demanded": 27135417.0,
+   "bottles_lost": 408225.0,
+   "fill_rate": 0.9794059841684234,
+   "hold_rate": 0.25,
+   "holding": 1478888.588241098,
+   "lead_time": 1,
+   "lost_margin": 2458598.3493852396,
+   "method": "system",
+   "setting": 0.95,
+   "total": 3937486.9376263376,
+   "weeks_without_stockout": 0.9602145229333094
+  },
+  {
+   "avg_stock_usd": 7775345.444632002,
+   "bottles_demanded": 27135417.0,
+   "bottles_lost": 282766.0,
+   "fill_rate": 0.985919226007562,
+   "hold_rate": 0.25,
+   "holding": 1943836.3611580008,
+   "lead_time": 1,
+   "lost_margin": 1681020.7382084958,
+   "method": "system",
+   "setting": 0.975,
+   "total": 3624857.0993664963,
+   "weeks_without_stockout": 0.973487568440894
+  },
+  {
+   "avg_stock_usd": 9653686.559393957,
+   "bottles_demanded": 27135417.0,
+   "bottles_lost": 180892.0,
+   "fill_rate": 0.9907555724303768,
+   "hold_rate": 0.25,
+   "holding": 2413421.6398484893,
+   "lead_time": 1,
+   "lost_margin": 1103637.801852995,
+   "method": "system",
+   "setting": 0.99,
+   "total": 3517059.4417014844,
+   "weeks_without_stockout": 0.984292253837178
+  }
+ ],
+ "with_rule": {
+  "fill": 0.85,
+  "lowest_cost": 0.99
+ }
+}

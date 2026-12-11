@@ -1,0 +1,16 @@
+{
+ "config_sha256": "847219da26844191fcef05954721bedc515ada105451feb6d69a8abf03d8cfb5",
+ "dataset": "m5",
+ "event": "final evaluation opened",
+ "git": {
+  "commit": "504be42342670a13ef3c18463ffa657fa1b28c94",
+  "dirty_forecast_worker": false
+ },
+ "opened_utc": "2026-11-13T16:11:52+00:00",
+ "output_dir": "<THESIS_DATA_DIR>/runs/rq2_hierarchy_m5_final-847219da2684",
+ "reserved": {
+  "periods": 28,
+  "start": "2016-05-23"
+ },
+ "sha256": "f6d671579ee4cc672e6c4c421459911312976c17fa0f56b0c79ffadf058064d5"
+}

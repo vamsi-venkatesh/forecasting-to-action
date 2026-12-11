@@ -1,0 +1,61 @@
+{
+ "data_end": "2026-10-19",
+ "weeks": [
+  "2026-10-26",
+  "2026-11-02",
+  "2026-11-09",
+  "2026-11-16",
+  "2026-11-23",
+  "2026-11-30",
+  "2026-12-07",
+  "2026-12-14",
+  "2026-12-21",
+  "2026-12-28"
+ ],
+ "items": 1958,
+ "categories": 42,
+ "eligible_items_without_cost_or_price_on_2026_10_19": 0,
+ "rows": {
+  "category/spreadsheet": 420,
+  "category/system": 420,
+  "item/spreadsheet": 19580,
+  "item/system": 19580
+ },
+ "system_points_missing": 0,
+ "panels": {
+  "items": {
+   "rows": 1052199,
+   "series": 1958,
+   "last_week": "2026-10-19"
+  },
+  "categories": {
+   "rows": 31846,
+   "series": 42,
+   "last_week": "2026-10-19"
+  }
+ },
+ "scale_runs": {
+  "items": {
+   "seconds": 152.7,
+   "rule": "scale-rule-3",
+   "calibration": "v3",
+   "selected": {
+    "smooth": "r3_fast",
+    "erratic": "r3_fast",
+    "intermittent": "r3_slow",
+    "lumpy": "r3_slow"
+   }
+  },
+  "categories": {
+   "seconds": 9.95,
+   "rule": "scale-rule-3",
+   "calibration": "v3",
+   "selected": {
+    "smooth": "r3_fast",
+    "erratic": "r3_fast"
+   }
+  }
+ },
+ "scoring_fixed_in_protocol": "WAPE and 80 % range coverage on every week published by 15 December 2026, system and spreadsheet",
+ "sealed_forecast_sha256": "2a955950c7deac87b88a7407891c815a783c509e83561c4b018d11714199336f"
+}

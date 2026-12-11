@@ -1,0 +1,11 @@
+source,fill_target,stock_at_fill,status,segment,fill_min,fill_max
+H,0.95,,not reached,,0.6550729555,0.878387498
+H+P,0.95,169.4086166,interpolated,0.95..0.975,0.8861145175,0.9571565357
+H+Pchain,0.95,163.2315028,interpolated,0.95..0.975,0.8895432247,0.9578840469
+ets,0.95,,not reached,,0.6478758736,0.9215124596
+seasonal_naive_52,0.95,,not reached,,0.7200779634,0.9479965318
+H,0.99,,not reached,,0.6550729555,0.878387498
+H+P,0.99,,not reached,,0.8861145175,0.9571565357
+H+Pchain,0.99,,not reached,,0.8895432247,0.9578840469
+ets,0.99,,not reached,,0.6478758736,0.9215124596
+seasonal_naive_52,0.99,,not reached,,0.7200779634,0.9479965318

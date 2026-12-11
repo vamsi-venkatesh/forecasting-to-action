@@ -1,0 +1,1961 @@
+{
+ "schema": "scale-path-3",
+ "engine": "scale",
+ "population": {
+  "backtest_origins": [
+   "2026-04-13",
+   "2026-04-20",
+   "2026-04-27",
+   "2026-05-04",
+   "2026-05-11",
+   "2026-05-18",
+   "2026-05-25",
+   "2026-06-01"
+  ],
+  "tail_origins": [
+   "2026-06-08",
+   "2026-06-15",
+   "2026-06-22",
+   "2026-06-29",
+   "2026-07-06",
+   "2026-07-13",
+   "2026-07-20",
+   "2026-07-27",
+   "2026-08-03",
+   "2026-08-10",
+   "2026-08-17",
+   "2026-08-24",
+   "2026-08-31",
+   "2026-09-07",
+   "2026-09-14",
+   "2026-09-21",
+   "2026-09-28",
+   "2026-10-05",
+   "2026-10-12"
+  ],
+  "holdout_from": "2026-08-17",
+  "holdout_origins": [
+   "2026-08-10"
+  ],
+  "series": 42,
+  "horizon": 10,
+  "gap": 0,
+  "frequency": "weekly",
+  "missing_policy": "zero",
+  "quantity_columns": {
+   "qty": "units"
+  },
+  "imputed_periods": 0,
+  "stockout_periods": 0,
+  "measured_lag_days": 0.0,
+  "measured_gap_weeks": 0
+ },
+ "settings": {
+  "origins": 8,
+  "refit": 8,
+  "spacing": 1,
+  "ets_search": "restricted",
+  "context": null,
+  "issue_refit": true,
+  "intermittent_classes": [
+   "intermittent",
+   "lumpy",
+   "no_demand"
+  ]
+ },
+ "rule": {
+  "id": "scale-rule-3",
+  "version": "scale-3",
+  "metric": "rmsse (guard only; nothing is ranked)",
+  "segments": "demand class per series, as scale-rule-2 (Syntetos-Boylan 2005 from the history at the first backtest origin)",
+  "combinations": {
+   "smooth, erratic": "r3_fast = mean(ets, theta, lgbm_global)",
+   "intermittent, lumpy": "r3_slow = mean(tsb, imapa, lgbm_global)",
+   "no_demand": "no combination: the segment baseline (moving average)",
+   "accuracy_tier ces (option, default standard)": "smooth, erratic use r3_fast_ces = mean(ets, theta, ces, lgbm_global)"
+  },
+  "combine": "equal-weight arithmetic mean of the members' point forecasts at a point, only where every member forecast that point; no learned weights; the combined point is clipped at 0 for series whose history is non-negative",
+  "guard": "per segment the combination is used unless its RMSSE on the segment's like-for-like (combination, baseline) backtest points is more than 2 % above the baseline's (rmsse_comb > 1.02 x rmsse_base); then the baseline is kept. Combination without a valid RMSSE: baseline. No valid baseline RMSSE (nor naive): the combination, recorded as 'guard not evaluable'",
+  "guard_max_worse": 0.02,
+  "baseline": "as scale-rule-2: smooth, erratic seasonal naive; intermittent, lumpy, no_demand moving average (weekly 13, daily 28, monthly 12); naive if the baseline has no valid RMSSE",
+  "excluded": "CrostonSBA (biased about 30 % low on M5 in 3a), ADIDA (IMAPA already aggregates over levels), ETS + Theta in the slow classes (3a: no better than TSB / IMAPA there), CES by default (point-only AutoCES about 58 series/s)",
+  "rmsse": "as scale-rule-2: mean over series of sqrt(mean squared error / mean squared lag-1 difference of the series' published history before the holdout)",
+  "ranges": "calibration v9 recency conformal on the combination's own out-of-sample backtest + tail errors (batched fastcal, unchanged arithmetic); lower bounds clipped at 0 for non-negative series",
+  "shadows": "scale-rule-1 and scale-rule-2 choices computed by their own functions on their own candidates in the same run (same backtest, same holdout points)",
+  "holdout": "tail forecasts after the frozen choice; evaluated once",
+  "derived_from": "SCALE_RESEARCH \u00a73.3 / \u00a73.5 (combination over selection), the 3a measurements (SCALE_PATH \u00a77.5) and the 3b diagnosis (\u00a78.1); NOT the frozen product rule v2",
+  "accuracy_tier": "standard"
+ },
+ "demand_classes": {
+  "series": 42,
+  "cut_offs": {
+   "adi": 1.32,
+   "cv2": 0.49
+  },
+  "count": {
+   "smooth": 35,
+   "erratic": 7,
+   "intermittent": 0,
+   "lumpy": 0,
+   "no_demand": 0
+  },
+  "share": {
+   "smooth": 0.8333,
+   "erratic": 0.1667,
+   "intermittent": 0.0,
+   "lumpy": 0.0,
+   "no_demand": 0.0
+  }
+ },
+ "lgbm_objective": {
+  "objective": "tweedie",
+  "rule": "tweedie if every value >= 0, every value an integer and at least one zero (data published before the first backtest origin); else regression (L2)",
+  "nonnegative": true,
+  "integer": true,
+  "has_zeros": true,
+  "values": 30712,
+  "tweedie_variance_power": 1.1
+ },
+ "selection": {
+  "selected_by_segment": {
+   "smooth": "r3_fast",
+   "erratic": "r3_fast"
+  },
+  "segments": {
+   "smooth": {
+    "series": 35,
+    "selected": "r3_fast",
+    "baseline": "seasonal_naive_52",
+    "reason": "r3_fast RMSSE 0.5296 vs seasonal_naive_52 0.8084 (-34.5%, guard +2%): combination used"
+   },
+   "erratic": {
+    "series": 7,
+    "selected": "r3_fast",
+    "baseline": "seasonal_naive_52",
+    "reason": "r3_fast RMSSE 0.9129 vs seasonal_naive_52 1.3157 (-30.6%, guard +2%): combination used"
+   }
+  },
+  "frozen_sha256": "0bb8f1293ed4cce7e1460d45794f31c54cf86fd76570975068e793cb669fa0b3",
+  "rule": {
+   "id": "scale-rule-3",
+   "version": "scale-3",
+   "metric": "rmsse (guard only; nothing is ranked)",
+   "segments": "demand class per series, as scale-rule-2 (Syntetos-Boylan 2005 from the history at the first backtest origin)",
+   "combinations": {
+    "smooth, erratic": "r3_fast = mean(ets, theta, lgbm_global)",
+    "intermittent, lumpy": "r3_slow = mean(tsb, imapa, lgbm_global)",
+    "no_demand": "no combination: the segment baseline (moving average)",
+    "accuracy_tier ces (option, default standard)": "smooth, erratic use r3_fast_ces = mean(ets, theta, ces, lgbm_global)"
+   },
+   "combine": "equal-weight arithmetic mean of the members' point forecasts at a point, only where every member forecast that point; no learned weights; the combined point is clipped at 0 for series whose history is non-negative",
+   "guard": "per segment the combination is used unless its RMSSE on the segment's like-for-like (combination, baseline) backtest points is more than 2 % above the baseline's (rmsse_comb > 1.02 x rmsse_base); then the baseline is kept. Combination without a valid RMSSE: baseline. No valid baseline RMSSE (nor naive): the combination, recorded as 'guard not evaluable'",
+   "guard_max_worse": 0.02,
+   "baseline": "as scale-rule-2: smooth, erratic seasonal naive; intermittent, lumpy, no_demand moving average (weekly 13, daily 28, monthly 12); naive if the baseline has no valid RMSSE",
+   "excluded": "CrostonSBA (biased about 30 % low on M5 in 3a), ADIDA (IMAPA already aggregates over levels), ETS + Theta in the slow classes (3a: no better than TSB / IMAPA there), CES by default (point-only AutoCES about 58 series/s)",
+   "rmsse": "as scale-rule-2: mean over series of sqrt(mean squared error / mean squared lag-1 difference of the series' published history before the holdout)",
+   "ranges": "calibration v9 recency conformal on the combination's own out-of-sample backtest + tail errors (batched fastcal, unchanged arithmetic); lower bounds clipped at 0 for non-negative series",
+   "shadows": "scale-rule-1 and scale-rule-2 choices computed by their own functions on their own candidates in the same run (same backtest, same holdout points)",
+   "holdout": "tail forecasts after the frozen choice; evaluated once",
+   "derived_from": "SCALE_RESEARCH \u00a73.3 / \u00a73.5 (combination over selection), the 3a measurements (SCALE_PATH \u00a77.5) and the 3b diagnosis (\u00a78.1); NOT the frozen product rule v2",
+   "accuracy_tier": "standard"
+  },
+  "rule1_shadow": {
+   "rule": "scale-rule-1",
+   "models": [
+    "naive",
+    "seasonal_naive_52",
+    "ets",
+    "theta",
+    "ets_theta"
+   ],
+   "selected": "ets_theta",
+   "reason": "MASE 0.7333 vs naive 0.9772 (25.0% better)",
+   "comparable_population": {
+    "points": 3360,
+    "series": 42
+   }
+  },
+  "rule2_shadow": {
+   "rule": "scale-rule-2",
+   "selected_by_segment": {
+    "smooth": "ets_theta",
+    "erratic": "ets"
+   }
+  },
+  "accuracy_tier": "standard"
+ },
+ "cross_validation": {
+  "smooth": {
+   "comparable_population": {
+    "points": 2800,
+    "series": 35
+   },
+   "comparable": {
+    "ets": {
+     "n": 2800,
+     "mae": 1551.5753,
+     "bias": -55.9412,
+     "mase": 0.6802,
+     "rmsse": 0.5864,
+     "coverage": null,
+     "mean_width": null
+    },
+    "ets_theta": {
+     "n": 2800,
+     "mae": 1489.9296,
+     "bias": 17.9116,
+     "mase": 0.6393,
+     "rmsse": 0.5475,
+     "coverage": null,
+     "mean_width": null
+    },
+    "lgbm_global": {
+     "n": 2800,
+     "mae": 1832.5249,
+     "bias": 782.3005,
+     "mase": 0.7444,
+     "rmsse": 0.6263,
+     "coverage": null,
+     "mean_width": null
+    },
+    "naive": {
+     "n": 2800,
+     "mae": 2022.4136,
+     "bias": -56.3714,
+     "mase": 0.8667,
+     "rmsse": 0.7361,
+     "coverage": null,
+     "mean_width": null
+    },
+    "r3_fast": {
+     "n": 2800,
+     "mae": 1472.0674,
+     "bias": 272.7079,
+     "mase": 0.6174,
+     "rmsse": 0.5296,
+     "coverage": null,
+     "mean_width": null
+    },
+    "seasonal_naive_52": {
+     "n": 2800,
+     "mae": 2195.9468,
+     "bias": 462.9082,
+     "mase": 0.9249,
+     "rmsse": 0.8084,
+     "coverage": null,
+     "mean_width": null
+    },
+    "theta": {
+     "n": 2800,
+     "mae": 1609.3966,
+     "bias": 91.7645,
+     "mase": 0.6859,
+     "rmsse": 0.5774,
+     "coverage": null,
+     "mean_width": null
+    }
+   }
+  },
+  "erratic": {
+   "comparable_population": {
+    "points": 560,
+    "series": 7
+   },
+   "comparable": {
+    "ets": {
+     "n": 560,
+     "mae": 141.5138,
+     "bias": -10.0747,
+     "mase": 1.1803,
+     "rmsse": 0.9174,
+     "coverage": null,
+     "mean_width": null
+    },
+    "ets_theta": {
+     "n": 560,
+     "mae": 145.7671,
+     "bias": 5.8395,
+     "mase": 1.2033,
+     "rmsse": 0.9248,
+     "coverage": null,
+     "mean_width": null
+    },
+    "lgbm_global": {
+     "n": 560,
+     "mae": 176.4401,
+     "bias": 82.0996,
+     "mase": 1.4331,
+     "rmsse": 1.0262,
+     "coverage": null,
+     "mean_width": null
+    },
+    "naive": {
+     "n": 560,
+     "mae": 178.3161,
+     "bias": -4.0982,
+     "mase": 1.5301,
+     "rmsse": 1.1486,
+     "coverage": null,
+     "mean_width": null
+    },
+    "r3_fast": {
+     "n": 560,
+     "mae": 145.6986,
+     "bias": 31.2595,
+     "mase": 1.2207,
+     "rmsse": 0.9129,
+     "coverage": null,
+     "mean_width": null
+    },
+    "seasonal_naive_52": {
+     "n": 560,
+     "mae": 217.0482,
+     "bias": 70.1232,
+     "mase": 1.8012,
+     "rmsse": 1.3157,
+     "coverage": null,
+     "mean_width": null
+    },
+    "theta": {
+     "n": 560,
+     "mae": 159.7315,
+     "bias": 21.7537,
+     "mase": 1.3172,
+     "rmsse": 0.98,
+     "coverage": null,
+     "mean_width": null
+    }
+   }
+  }
+ },
+ "uncertainty": {
+  "record": "prequential",
+  "status": "not validated on every horizon",
+  "by_horizon": [
+   {
+    "horizon": 1,
+    "n": 714,
+    "coverage_pct": 74.65,
+    "mean_width": 3350.119557,
+    "interval_score": 6150.427305,
+    "status": "passed held-out coverage",
+    "covered": 533,
+    "n_eff": 321.251,
+    "k_eff": 240,
+    "p_value": 0.02126214,
+    "coverage_50_pct": 43.978,
+    "coverage_90_pct": 85.294,
+    "origins": 17,
+    "from_target": "2026-06-29",
+    "to_target": "2026-10-19",
+    "p_holm": 0.09475175
+   },
+   {
+    "horizon": 2,
+    "n": 630,
+    "coverage_pct": 75.079,
+    "mean_width": 3627.936512,
+    "interval_score": 6052.895998,
+    "status": "passed held-out coverage",
+    "covered": 473,
+    "n_eff": 283.457,
+    "k_eff": 213,
+    "p_value": 0.05299739,
+    "coverage_50_pct": 47.143,
+    "coverage_90_pct": 86.825,
+    "origins": 15,
+    "from_target": "2026-07-13",
+    "to_target": "2026-10-19",
+    "p_holm": 0.13821342
+   },
+   {
+    "horizon": 3,
+    "n": 546,
+    "coverage_pct": 74.908,
+    "mean_width": 3654.35402,
+    "interval_score": 5816.968285,
+    "status": "passed held-out coverage",
+    "covered": 409,
+    "n_eff": 245.663,
+    "k_eff": 184,
+    "p_value": 0.04607114,
+    "coverage_50_pct": 45.604,
+    "coverage_90_pct": 87.546,
+    "origins": 13,
+    "from_target": "2026-07-27",
+    "to_target": "2026-10-19",
+    "p_holm": 0.13821342
+   },
+   {
+    "horizon": 4,
+    "n": 462,
+    "coverage_pct": 72.944,
+    "mean_width": 3430.581509,
+    "interval_score": 6040.924472,
+    "status": "passed held-out coverage",
+    "covered": 337,
+    "n_eff": 207.869,
+    "k_eff": 152,
+    "p_value": 0.01508361,
+    "coverage_50_pct": 46.104,
+    "coverage_90_pct": 86.797,
+    "origins": 11,
+    "from_target": "2026-08-10",
+    "to_target": "2026-10-19",
+    "p_holm": 0.09050166
+   },
+   {
+    "horizon": 5,
+    "n": 378,
+    "coverage_pct": 71.958,
+    "mean_width": 3372.477298,
+    "interval_score": 6076.479502,
+    "status": "passed held-out coverage",
+    "covered": 272,
+    "n_eff": 170.074,
+    "k_eff": 122,
+    "p_value": 0.00945271,
+    "coverage_50_pct": 44.444,
+    "coverage_90_pct": 84.656,
+    "origins": 9,
+    "from_target": "2026-08-24",
+    "to_target": "2026-10-19",
+    "p_holm": 0.069542
+   },
+   {
+    "horizon": 6,
+    "n": 294,
+    "coverage_pct": 70.408,
+    "mean_width": 3392.89426,
+    "interval_score": 6359.731706,
+    "status": "passed held-out coverage",
+    "covered": 207,
+    "n_eff": 132.28,
+    "k_eff": 93,
+    "p_value": 0.00869275,
+    "coverage_50_pct": 44.218,
+    "coverage_90_pct": 83.673,
+    "origins": 7,
+    "from_target": "2026-09-07",
+    "to_target": "2026-10-19",
+    "p_holm": 0.069542
+   },
+   {
+    "horizon": 7,
+    "n": 210,
+    "coverage_pct": 63.333,
+    "mean_width": 3428.456156,
+    "interval_score": 7345.110042,
+    "status": "coverage outside policy",
+    "covered": 133,
+    "n_eff": 94.486,
+    "k_eff": 60,
+    "p_value": 0.00025236,
+    "coverage_50_pct": 37.619,
+    "coverage_90_pct": 80.476,
+    "origins": 5,
+    "from_target": "2026-09-21",
+    "to_target": "2026-10-19",
+    "p_holm": 0.00227124,
+    "direction": "under-covers"
+   },
+   {
+    "horizon": 8,
+    "n": 126,
+    "coverage_pct": 67.46,
+    "mean_width": 3387.662375,
+    "interval_score": 5692.242751,
+    "status": "passed held-out coverage",
+    "covered": 85,
+    "n_eff": 56.691,
+    "k_eff": 38,
+    "p_value": 0.01895035,
+    "coverage_50_pct": 38.095,
+    "coverage_90_pct": 85.714,
+    "origins": 3,
+    "from_target": "2026-10-05",
+    "to_target": "2026-10-19",
+    "p_holm": 0.09475175
+   },
+   {
+    "horizon": 9,
+    "n": 42,
+    "coverage_pct": 71.429,
+    "mean_width": 3555.784651,
+    "interval_score": 4953.366891,
+    "status": "passed held-out coverage",
+    "covered": 30,
+    "n_eff": 18.897,
+    "k_eff": 13,
+    "p_value": 0.24592854,
+    "coverage_50_pct": 40.476,
+    "coverage_90_pct": 90.476,
+    "origins": 1,
+    "from_target": "2026-10-19",
+    "to_target": "2026-10-19",
+    "p_holm": 0.24592854
+   }
+  ],
+  "by_level": [
+   {
+    "level": 50,
+    "coverage_pct": 44.533,
+    "n": 3402
+   },
+   {
+    "level": 80,
+    "coverage_pct": 72.869,
+    "n": 3402
+   },
+   {
+    "level": 90,
+    "coverage_pct": 85.714,
+    "n": 3402
+   }
+  ],
+  "design_effect": {
+   "icc": 0.029818,
+   "cluster_size": 42.0,
+   "deff": 2.222558,
+   "clusters": 81
+  },
+  "series_tests": [
+   {
+    "series": "cat_1011100",
+    "n": 81,
+    "covered": 77,
+    "coverage_pct": 95.062,
+    "n_eff": 36.444,
+    "k_eff": 35,
+    "p_value": 0.00569821,
+    "p_holm": 0.17664451,
+    "flagged": false
+   },
+   {
+    "series": "cat_1011200",
+    "n": 81,
+    "covered": 51,
+    "coverage_pct": 62.963,
+    "n_eff": 36.444,
+    "k_eff": 23,
+    "p_value": 0.02146194,
+    "p_holm": 0.57947238,
+    "flagged": false
+   },
+   {
+    "series": "cat_1011300",
+    "n": 81,
+    "covered": 80,
+    "coverage_pct": 98.765,
+    "n_eff": 36.444,
+    "k_eff": 36,
+    "p_value": 0.00054258,
+    "p_holm": 0.0189903,
+    "flagged": true,
+    "direction": "over-covers"
+   },
+   {
+    "series": "cat_1011400",
+    "n": 81,
+    "covered": 63,
+    "coverage_pct": 77.778,
+    "n_eff": 36.444,
+    "k_eff": 28,
+    "p_value": 0.68033718,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1011500",
+    "n": 81,
+    "covered": 61,
+    "coverage_pct": 75.309,
+    "n_eff": 36.444,
+    "k_eff": 27,
+    "p_value": 0.4110217,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1011600",
+    "n": 81,
+    "covered": 81,
+    "coverage_pct": 100.0,
+    "n_eff": 36.444,
+    "k_eff": 36,
+    "p_value": 0.00054258,
+    "p_holm": 0.0189903,
+    "flagged": true,
+    "direction": "over-covers"
+   },
+   {
+    "series": "cat_1011700",
+    "n": 81,
+    "covered": 76,
+    "coverage_pct": 93.827,
+    "n_eff": 36.444,
+    "k_eff": 34,
+    "p_value": 0.03423986,
+    "p_holm": 0.82175664,
+    "flagged": false
+   },
+   {
+    "series": "cat_1012100",
+    "n": 81,
+    "covered": 51,
+    "coverage_pct": 62.963,
+    "n_eff": 36.444,
+    "k_eff": 23,
+    "p_value": 0.02146194,
+    "p_holm": 0.57947238,
+    "flagged": false
+   },
+   {
+    "series": "cat_1012200",
+    "n": 81,
+    "covered": 59,
+    "coverage_pct": 72.84,
+    "n_eff": 36.444,
+    "k_eff": 27,
+    "p_value": 0.4110217,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1012300",
+    "n": 81,
+    "covered": 78,
+    "coverage_pct": 96.296,
+    "n_eff": 36.444,
+    "k_eff": 35,
+    "p_value": 0.00569821,
+    "p_holm": 0.17664451,
+    "flagged": false
+   },
+   {
+    "series": "cat_1012400",
+    "n": 81,
+    "covered": 57,
+    "coverage_pct": 70.37,
+    "n_eff": 36.444,
+    "k_eff": 26,
+    "p_value": 0.29447797,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1022100",
+    "n": 81,
+    "covered": 73,
+    "coverage_pct": 90.123,
+    "n_eff": 36.444,
+    "k_eff": 33,
+    "p_value": 0.09465493,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1022200",
+    "n": 81,
+    "covered": 38,
+    "coverage_pct": 46.914,
+    "n_eff": 36.444,
+    "k_eff": 17,
+    "p_value": 1.28e-05,
+    "p_holm": 0.000512,
+    "flagged": true,
+    "direction": "under-covers"
+   },
+   {
+    "series": "cat_1022300",
+    "n": 81,
+    "covered": 22,
+    "coverage_pct": 27.16,
+    "n_eff": 36.444,
+    "k_eff": 10,
+    "p_value": 0.0,
+    "p_holm": 0.0,
+    "flagged": true,
+    "direction": "under-covers"
+   },
+   {
+    "series": "cat_1031100",
+    "n": 81,
+    "covered": 58,
+    "coverage_pct": 71.605,
+    "n_eff": 36.444,
+    "k_eff": 26,
+    "p_value": 0.29447797,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1031200",
+    "n": 81,
+    "covered": 63,
+    "coverage_pct": 77.778,
+    "n_eff": 36.444,
+    "k_eff": 28,
+    "p_value": 0.68033718,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1032100",
+    "n": 81,
+    "covered": 37,
+    "coverage_pct": 45.679,
+    "n_eff": 36.444,
+    "k_eff": 17,
+    "p_value": 1.28e-05,
+    "p_holm": 0.000512,
+    "flagged": true,
+    "direction": "under-covers"
+   },
+   {
+    "series": "cat_1032200",
+    "n": 81,
+    "covered": 59,
+    "coverage_pct": 72.84,
+    "n_eff": 36.444,
+    "k_eff": 27,
+    "p_value": 0.4110217,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1041100",
+    "n": 81,
+    "covered": 60,
+    "coverage_pct": 74.074,
+    "n_eff": 36.444,
+    "k_eff": 27,
+    "p_value": 0.4110217,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1041200",
+    "n": 81,
+    "covered": 19,
+    "coverage_pct": 23.457,
+    "n_eff": 36.444,
+    "k_eff": 9,
+    "p_value": 0.0,
+    "p_holm": 0.0,
+    "flagged": true,
+    "direction": "under-covers"
+   },
+   {
+    "series": "cat_1041300",
+    "n": 81,
+    "covered": 68,
+    "coverage_pct": 83.951,
+    "n_eff": 36.444,
+    "k_eff": 31,
+    "p_value": 0.53049524,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1042100",
+    "n": 81,
+    "covered": 55,
+    "coverage_pct": 67.901,
+    "n_eff": 36.444,
+    "k_eff": 25,
+    "p_value": 0.14113999,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1051100",
+    "n": 81,
+    "covered": 78,
+    "coverage_pct": 96.296,
+    "n_eff": 36.444,
+    "k_eff": 35,
+    "p_value": 0.00569821,
+    "p_holm": 0.17664451,
+    "flagged": false
+   },
+   {
+    "series": "cat_1052100",
+    "n": 81,
+    "covered": 73,
+    "coverage_pct": 90.123,
+    "n_eff": 36.444,
+    "k_eff": 33,
+    "p_value": 0.09465493,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1062100",
+    "n": 81,
+    "covered": 77,
+    "coverage_pct": 95.062,
+    "n_eff": 36.444,
+    "k_eff": 35,
+    "p_value": 0.00569821,
+    "p_holm": 0.17664451,
+    "flagged": false
+   },
+   {
+    "series": "cat_1062200",
+    "n": 81,
+    "covered": 68,
+    "coverage_pct": 83.951,
+    "n_eff": 36.444,
+    "k_eff": 31,
+    "p_value": 0.53049524,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1062300",
+    "n": 81,
+    "covered": 64,
+    "coverage_pct": 79.012,
+    "n_eff": 36.444,
+    "k_eff": 29,
+    "p_value": 1.0,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1062400",
+    "n": 81,
+    "covered": 43,
+    "coverage_pct": 53.086,
+    "n_eff": 36.444,
+    "k_eff": 19,
+    "p_value": 0.00021806,
+    "p_holm": 0.00806822,
+    "flagged": true,
+    "direction": "under-covers"
+   },
+   {
+    "series": "cat_1062500",
+    "n": 81,
+    "covered": 63,
+    "coverage_pct": 77.778,
+    "n_eff": 36.444,
+    "k_eff": 28,
+    "p_value": 0.68033718,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1071000",
+    "n": 81,
+    "covered": 57,
+    "coverage_pct": 70.37,
+    "n_eff": 36.444,
+    "k_eff": 26,
+    "p_value": 0.29447797,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1081100",
+    "n": 81,
+    "covered": 57,
+    "coverage_pct": 70.37,
+    "n_eff": 36.444,
+    "k_eff": 26,
+    "p_value": 0.29447797,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1081200",
+    "n": 81,
+    "covered": 56,
+    "coverage_pct": 69.136,
+    "n_eff": 36.444,
+    "k_eff": 25,
+    "p_value": 0.14113999,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1081300",
+    "n": 81,
+    "covered": 53,
+    "coverage_pct": 65.432,
+    "n_eff": 36.444,
+    "k_eff": 24,
+    "p_value": 0.05845083,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1081400",
+    "n": 81,
+    "covered": 66,
+    "coverage_pct": 81.481,
+    "n_eff": 36.444,
+    "k_eff": 30,
+    "p_value": 0.83465716,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1081500",
+    "n": 81,
+    "covered": 52,
+    "coverage_pct": 64.198,
+    "n_eff": 36.444,
+    "k_eff": 23,
+    "p_value": 0.02146194,
+    "p_holm": 0.57947238,
+    "flagged": false
+   },
+   {
+    "series": "cat_1081600",
+    "n": 81,
+    "covered": 37,
+    "coverage_pct": 45.679,
+    "n_eff": 36.444,
+    "k_eff": 17,
+    "p_value": 1.28e-05,
+    "p_holm": 0.000512,
+    "flagged": true,
+    "direction": "under-covers"
+   },
+   {
+    "series": "cat_1082100",
+    "n": 81,
+    "covered": 46,
+    "coverage_pct": 56.79,
+    "n_eff": 36.444,
+    "k_eff": 21,
+    "p_value": 0.00277754,
+    "p_holm": 0.08888128,
+    "flagged": false
+   },
+   {
+    "series": "cat_1082200",
+    "n": 81,
+    "covered": 73,
+    "coverage_pct": 90.123,
+    "n_eff": 36.444,
+    "k_eff": 33,
+    "p_value": 0.09465493,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1091100",
+    "n": 81,
+    "covered": 44,
+    "coverage_pct": 54.321,
+    "n_eff": 36.444,
+    "k_eff": 20,
+    "p_value": 0.00109474,
+    "p_holm": 0.03612642,
+    "flagged": true,
+    "direction": "under-covers"
+   },
+   {
+    "series": "cat_1091200",
+    "n": 81,
+    "covered": 74,
+    "coverage_pct": 91.358,
+    "n_eff": 36.444,
+    "k_eff": 33,
+    "p_value": 0.09465493,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1091300",
+    "n": 81,
+    "covered": 69,
+    "coverage_pct": 85.185,
+    "n_eff": 36.444,
+    "k_eff": 31,
+    "p_value": 0.53049524,
+    "p_holm": 1.0,
+    "flagged": false
+   },
+   {
+    "series": "cat_1092100",
+    "n": 81,
+    "covered": 43,
+    "coverage_pct": 53.086,
+    "n_eff": 36.444,
+    "k_eff": 19,
+    "p_value": 0.00021806,
+    "p_holm": 0.00806822,
+    "flagged": true,
+    "direction": "under-covers"
+   }
+  ],
+  "series_flags": [
+   "cat_1011300",
+   "cat_1011600",
+   "cat_1022200",
+   "cat_1022300",
+   "cat_1032100",
+   "cat_1041200",
+   "cat_1062400",
+   "cat_1081600",
+   "cat_1091100",
+   "cat_1092100"
+  ],
+  "summary": {
+   "n": 3402,
+   "covered": 2479,
+   "coverage_pct": 72.869,
+   "level": 80,
+   "n_eff": 1530.669,
+   "origins": 17,
+   "from_target": "2026-06-29",
+   "to_target": "2026-10-19",
+   "mean_width": 3476.267742,
+   "text": "held 72.9% of 3402 past targets, nominal 80%"
+  },
+  "issue_calibration": {
+   "frozen_sha256": "0bb8f1293ed4cce7e1460d45794f31c54cf86fd76570975068e793cb669fa0b3",
+   "issue_cutoff": "2026-10-26 00:00:00+00:00",
+   "calibrated_through": {
+    "1": "2026-10-19",
+    "2": "2026-10-19",
+    "3": "2026-10-19",
+    "4": "2026-10-19",
+    "5": "2026-10-19",
+    "6": "2026-10-19",
+    "7": "2026-10-19",
+    "8": "2026-10-19",
+    "9": "2026-10-19",
+    "10": "2026-10-19"
+   },
+   "origins": {
+    "1": [
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12"
+    ],
+    "2": [
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05"
+    ],
+    "3": [
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28"
+    ],
+    "4": [
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21"
+    ],
+    "5": [
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14"
+    ],
+    "6": [
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07"
+    ],
+    "7": [
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31"
+    ],
+    "8": [
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24"
+    ],
+    "9": [
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17"
+    ],
+    "10": [
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10"
+    ]
+   },
+   "calibration": "scale-calibration-v3",
+   "sha256": "01122bd16dd66c779b9f2f39d74abf77b0dae64ff3b22664760a2c798d4aec9a"
+  },
+  "issue_radii": 420,
+  "policy": {
+   "version": 9,
+   "level": 80,
+   "calibration_windows": {
+    "monthly": 36,
+    "weekly": 36,
+    "daily": 73
+   },
+   "calibration_spacing": {
+    "monthly": 1,
+    "weekly": 1,
+    "daily": 5
+   },
+   "minimum_calibration_scores": 10,
+   "minimum_pool_series": 3,
+   "minimum_holdout_points": 30,
+   "coverage_min": 0.75,
+   "coverage_max": 0.85,
+   "aggregate": "joint origin errors at each exact hierarchy node (log ratio when every joint value is positive, otherwise additive); leaf bounds are never added",
+   "guarantee": "empirical holdout evidence only; dependent/nonstationary data do not give a universal future guarantee",
+   "minimum_series_scores": 10,
+   "levels": [
+    50,
+    80,
+    90
+   ],
+   "construction": "recency_series",
+   "scale": "sigma(series, origin) = mean |y_t - y_(t-m)| over the series last m known periods at the origin (m = season), at least m/2 differences, sigma > 0; otherwise the v7 per-series radius (labelled)",
+   "recency_half_life": 12,
+   "method": "per leaf series and horizon: the model native interval when every calibration row has one (80 % only); otherwise the construction named in \"construction\" at nested 50/80/90 levels from one sorted score set (monotone); v7 fallbacks for series without enough scores",
+   "fallback": "split_conformal (v7 per-series radius) when sigma is undefined at the forecast origin; then pooled_log_fallback and additive_fallback as v7 (80 % only)",
+   "calibration_timing": "issue time: per series and horizon, the recency-weighted radius (half-life 12 origins) is refitted on the 36 most recent origins whose target is published by the end of the evaluated data, including the errors made over the holdout period; the holdout test itself still uses the radius frozen before the holdout",
+   "qualification": {
+    "record": "prequential",
+    "per_horizon": "rolling out-of-sample record: at every evaluated origin the range is built only from errors whose targets were published by that origin, then scored on its target; exact two-sided binomial test of coverage = level on n_eff = n / deff points (deff from the record cross-sections), Holm across horizons, family alpha 0.05, n >= minimum_holdout_points",
+    "per_series": "same exact test on the series record over all horizons, Holm across series, alpha 0.05; a rejected series is flagged, its ranges are not qualified",
+    "family_alpha": 0.05,
+    "meaning": "passed = the observed record is consistent with the nominal level (low power when the effective sample is small); the record is shown with its size everywhere"
+   },
+   "evidence": "docs/forecast/RANGE_CALIBRATION_2026-11-13.md"
+  },
+  "holdout_coverage_by_class": {
+   "smooth": {
+    "ets": {
+     "coverage_80": 0.775,
+     "ranged_80": 280,
+     "coverage_90": 0.8607,
+     "ranged_90": 280
+    },
+    "ets_theta": {
+     "coverage_80": 0.7429,
+     "ranged_80": 280,
+     "coverage_90": 0.8643,
+     "ranged_90": 280
+    },
+    "lgbm_global": {
+     "coverage_80": 0.8179,
+     "ranged_80": 280,
+     "coverage_90": 0.9107,
+     "ranged_90": 280
+    },
+    "naive": {
+     "coverage_80": 0.8536,
+     "ranged_80": 280,
+     "coverage_90": 0.9393,
+     "ranged_90": 280
+    },
+    "r3_fast": {
+     "coverage_80": 0.7643,
+     "ranged_80": 280,
+     "coverage_90": 0.8821,
+     "ranged_90": 280
+    },
+    "rule1_selection": {
+     "coverage_80": 0.7429,
+     "ranged_80": 280,
+     "coverage_90": 0.8643,
+     "ranged_90": 280
+    },
+    "rule2_selection": {
+     "coverage_80": 0.7429,
+     "ranged_80": 280,
+     "coverage_90": 0.8643,
+     "ranged_90": 280
+    },
+    "rule3_selection": {
+     "coverage_80": 0.7643,
+     "ranged_80": 280,
+     "coverage_90": 0.8821,
+     "ranged_90": 280
+    },
+    "seasonal_naive_52": {
+     "coverage_80": 0.8321,
+     "ranged_80": 280,
+     "coverage_90": 0.9571,
+     "ranged_90": 280
+    },
+    "theta": {
+     "coverage_80": 0.7321,
+     "ranged_80": 280,
+     "coverage_90": 0.8607,
+     "ranged_90": 280
+    }
+   },
+   "erratic": {
+    "ets": {
+     "coverage_80": 0.6071,
+     "ranged_80": 56,
+     "coverage_90": 0.75,
+     "ranged_90": 56
+    },
+    "ets_theta": {
+     "coverage_80": 0.625,
+     "ranged_80": 56,
+     "coverage_90": 0.7857,
+     "ranged_90": 56
+    },
+    "lgbm_global": {
+     "coverage_80": 0.6964,
+     "ranged_80": 56,
+     "coverage_90": 0.7857,
+     "ranged_90": 56
+    },
+    "naive": {
+     "coverage_80": 0.6607,
+     "ranged_80": 56,
+     "coverage_90": 0.7321,
+     "ranged_90": 56
+    },
+    "r3_fast": {
+     "coverage_80": 0.6071,
+     "ranged_80": 56,
+     "coverage_90": 0.7679,
+     "ranged_90": 56
+    },
+    "rule1_selection": {
+     "coverage_80": 0.625,
+     "ranged_80": 56,
+     "coverage_90": 0.7857,
+     "ranged_90": 56
+    },
+    "rule2_selection": {
+     "coverage_80": 0.6071,
+     "ranged_80": 56,
+     "coverage_90": 0.75,
+     "ranged_90": 56
+    },
+    "rule3_selection": {
+     "coverage_80": 0.6071,
+     "ranged_80": 56,
+     "coverage_90": 0.7679,
+     "ranged_90": 56
+    },
+    "seasonal_naive_52": {
+     "coverage_80": 0.8214,
+     "ranged_80": 56,
+     "coverage_90": 0.9107,
+     "ranged_90": 56
+    },
+    "theta": {
+     "coverage_80": 0.6071,
+     "ranged_80": 56,
+     "coverage_90": 0.7857,
+     "ranged_90": 56
+    }
+   }
+  },
+  "scope": "Prequential record (record_v9, unchanged) on each series' SELECTED model, backtest + tail origins, ranges by scale calibration v2 (SCALE_PATH \u00a79: pooled per demand class and horizon, scaled signed errors, two one-sided split-conformal quantiles). Lower bounds clipped at 0 for non-negative series after scoring. Coverage per class is the holdout coverage, reported, not a validation verdict. Scale calibration v3 (SCALE_PATH \u00a710): for the intermittent and lumpy classes the lower bound is 0 at every level and only the upper quantile is used; every other class exactly v2.",
+  "calibration": {
+   "id": "scale-calibration-v3",
+   "levels": [
+    50,
+    80,
+    90
+   ],
+   "score": "signed error (y - yhat) / sigma, sigma = mean |y_t - y_(t-1)| of the series' published history up to the first backtest origin (the history its demand class is taken from)",
+   "pool": "per demand class (rule 1: all series), horizon and origin o: every error of the class's series with origin < o whose target is published by o + gap + 1 periods, latest calibration_windows origins (the origins v1 uses), unweighted",
+   "bounds": "lo = yhat - sigma * d_lo, hi = yhat + sigma * d_hi; d_hi = the ceil((N + 1) p)-th smallest of the pooled scores, d_lo = the same of the negated scores, p = (1 + L / 100) / 2; nested over 50 / 80 / 90 by running max; lower bounds clipped at 0 for non-negative series afterwards (as v1)",
+   "eligibility": "a row is ranged exactly when v1 ranges it (the series has >= minimum_series_scores own errors)",
+   "fallback": "the v1 per-series recency radius when sigma is not finite and > 0 or the pool has fewer than 19 scores",
+   "evidence": "docs/forecast/SCALE_PATH.md \u00a710",
+   "zero_lower": "intermittent and lumpy series: lower bound = 0 at every level (pooled and fallback rows); upper bound = v2's (the pooled one-sided quantile at (1 + L / 100) / 2, fallback v1's); smooth, erratic and every other class exactly v2",
+   "zero_lower_classes": [
+    "intermittent",
+    "lumpy"
+   ]
+  }
+ },
+ "holdout": {
+  "by_class": {
+   "smooth": {
+    "population": {
+     "points": 350,
+     "series": 35
+    },
+    "comparable": {
+     "ets": {
+      "n": 350,
+      "series": 35,
+      "rmsse": 0.6253,
+      "mase": 0.7418,
+      "bias_rel": 0.0084,
+      "mae": 1706.575,
+      "coverage_80": 0.775,
+      "ranged_80": 280,
+      "sis_80": 3.4482,
+      "width_80": 4601.6351,
+      "lower_80_at_zero_share": 0.0,
+      "coverage_90": 0.8607,
+      "ranged_90": 280
+     },
+     "ets_theta": {
+      "n": 350,
+      "series": 35,
+      "rmsse": 0.5774,
+      "mase": 0.6934,
+      "bias_rel": 0.0209,
+      "mae": 1606.7891,
+      "coverage_80": 0.7429,
+      "ranged_80": 280,
+      "sis_80": 3.2492,
+      "width_80": 4226.0815,
+      "lower_80_at_zero_share": 0.0,
+      "coverage_90": 0.8643,
+      "ranged_90": 280
+     },
+     "lgbm_global": {
+      "n": 350,
+      "series": 35,
+      "rmsse": 0.5735,
+      "mase": 0.6802,
+      "bias_rel": 0.0406,
+      "mae": 1628.0215,
+      "coverage_80": 0.8179,
+      "ranged_80": 280,
+      "sis_80": 3.0763,
+      "width_80": 4385.1587,
+      "lower_80_at_zero_share": 0.0,
+      "coverage_90": 0.9107,
+      "ranged_90": 280
+     },
+     "naive": {
+      "n": 350,
+      "series": 35,
+      "rmsse": 0.6585,
+      "mase": 0.764,
+      "bias_rel": -0.0238,
+      "mae": 1779.6743,
+      "coverage_80": 0.8536,
+      "ranged_80": 280,
+      "sis_80": 3.6605,
+      "width_80": 5732.2673,
+      "lower_80_at_zero_share": 0.0286,
+      "coverage_90": 0.9393,
+      "ranged_90": 280
+     },
+     "r3_fast": {
+      "n": 350,
+      "series": 35,
+      "rmsse": 0.5586,
+      "mase": 0.6684,
+      "bias_rel": 0.0275,
+      "mae": 1550.5937,
+      "coverage_80": 0.7643,
+      "ranged_80": 280,
+      "sis_80": 3.0712,
+      "width_80": 4062.5198,
+      "lower_80_at_zero_share": 0.0,
+      "coverage_90": 0.8821,
+      "ranged_90": 280
+     },
+     "rule1_selection": {
+      "n": 350,
+      "series": 35,
+      "rmsse": 0.5774,
+      "mase": 0.6934,
+      "bias_rel": 0.0209,
+      "mae": 1606.7891,
+      "coverage_80": 0.7429,
+      "ranged_80": 280,
+      "sis_80": 3.2492,
+      "width_80": 4226.0815,
+      "lower_80_at_zero_share": 0.0,
+      "coverage_90": 0.8643,
+      "ranged_90": 280
+     },
+     "rule2_selection": {
+      "n": 350,
+      "series": 35,
+      "rmsse": 0.5774,
+      "mase": 0.6934,
+      "bias_rel": 0.0209,
+      "mae": 1606.7891,
+      "coverage_80": 0.7429,
+      "ranged_80": 280,
+      "sis_80": 3.2492,
+      "width_80": 4226.0815,
+      "lower_80_at_zero_share": 0.0,
+      "coverage_90": 0.8643,
+      "ranged_90": 280
+     },
+     "rule3_selection": {
+      "n": 350,
+      "series": 35,
+      "rmsse": 0.5586,
+      "mase": 0.6684,
+      "bias_rel": 0.0275,
+      "mae": 1550.5937,
+      "coverage_80": 0.7643,
+      "ranged_80": 280,
+      "sis_80": 3.0712,
+      "width_80": 4062.5198,
+      "lower_80_at_zero_share": 0.0,
+      "coverage_90": 0.8821,
+      "ranged_90": 280
+     },
+     "seasonal_naive_52": {
+      "n": 350,
+      "series": 35,
+      "rmsse": 0.6488,
+      "mase": 0.7495,
+      "bias_rel": 0.0201,
+      "mae": 1690.2,
+      "coverage_80": 0.8321,
+      "ranged_80": 280,
+      "sis_80": 3.6011,
+      "width_80": 5702.203,
+      "lower_80_at_zero_share": 0.0179,
+      "coverage_90": 0.9571,
+      "ranged_90": 280
+     },
+     "theta": {
+      "n": 350,
+      "series": 35,
+      "rmsse": 0.6417,
+      "mase": 0.766,
+      "bias_rel": 0.0334,
+      "mae": 1758.9063,
+      "coverage_80": 0.7321,
+      "ranged_80": 280,
+      "sis_80": 3.7267,
+      "width_80": 4522.1647,
+      "lower_80_at_zero_share": 0.0036,
+      "coverage_90": 0.8607,
+      "ranged_90": 280
+     }
+    }
+   },
+   "erratic": {
+    "population": {
+     "points": 70,
+     "series": 7
+    },
+    "comparable": {
+     "ets": {
+      "n": 70,
+      "series": 7,
+      "rmsse": 1.5935,
+      "mase": 2.2644,
+      "bias_rel": -0.0683,
+      "mae": 249.3126,
+      "coverage_80": 0.6071,
+      "ranged_80": 56,
+      "sis_80": 12.4831,
+      "width_80": 406.6658,
+      "lower_80_at_zero_share": 0.1429,
+      "coverage_90": 0.75,
+      "ranged_90": 56
+     },
+     "ets_theta": {
+      "n": 70,
+      "series": 7,
+      "rmsse": 1.5389,
+      "mase": 2.1835,
+      "bias_rel": -0.0546,
+      "mae": 235.518,
+      "coverage_80": 0.625,
+      "ranged_80": 56,
+      "sis_80": 11.5661,
+      "width_80": 416.7732,
+      "lower_80_at_zero_share": 0.1429,
+      "coverage_90": 0.7857,
+      "ranged_90": 56
+     },
+     "lgbm_global": {
+      "n": 70,
+      "series": 7,
+      "rmsse": 1.468,
+      "mase": 2.132,
+      "bias_rel": 0.0755,
+      "mae": 229.696,
+      "coverage_80": 0.6964,
+      "ranged_80": 56,
+      "sis_80": 10.9407,
+      "width_80": 456.4649,
+      "lower_80_at_zero_share": 0.1429,
+      "coverage_90": 0.7857,
+      "ranged_90": 56
+     },
+     "naive": {
+      "n": 70,
+      "series": 7,
+      "rmsse": 2.8981,
+      "mase": 4.6855,
+      "bias_rel": 0.2108,
+      "mae": 574.1286,
+      "coverage_80": 0.6607,
+      "ranged_80": 56,
+      "sis_80": 32.6715,
+      "width_80": 572.3424,
+      "lower_80_at_zero_share": 0.1964,
+      "coverage_90": 0.7321,
+      "ranged_90": 56
+     },
+     "r3_fast": {
+      "n": 70,
+      "series": 7,
+      "rmsse": 1.4804,
+      "mase": 2.1257,
+      "bias_rel": -0.0112,
+      "mae": 225.5789,
+      "coverage_80": 0.6071,
+      "ranged_80": 56,
+      "sis_80": 11.2148,
+      "width_80": 404.9223,
+      "lower_80_at_zero_share": 0.1429,
+      "coverage_90": 0.7679,
+      "ranged_90": 56
+     },
+     "rule1_selection": {
+      "n": 70,
+      "series": 7,
+      "rmsse": 1.5389,
+      "mase": 2.1835,
+      "bias_rel": -0.0546,
+      "mae": 235.518,
+      "coverage_80": 0.625,
+      "ranged_80": 56,
+      "sis_80": 11.5661,
+      "width_80": 416.7732,
+      "lower_80_at_zero_share": 0.1429,
+      "coverage_90": 0.7857,
+      "ranged_90": 56
+     },
+     "rule2_selection": {
+      "n": 70,
+      "series": 7,
+      "rmsse": 1.5935,
+      "mase": 2.2644,
+      "bias_rel": -0.0683,
+      "mae": 249.3126,
+      "coverage_80": 0.6071,
+      "ranged_80": 56,
+      "sis_80": 12.4831,
+      "width_80": 406.6658,
+      "lower_80_at_zero_share": 0.1429,
+      "coverage_90": 0.75,
+      "ranged_90": 56
+     },
+     "rule3_selection": {
+      "n": 70,
+      "series": 7,
+      "rmsse": 1.4804,
+      "mase": 2.1257,
+      "bias_rel": -0.0112,
+      "mae": 225.5789,
+      "coverage_80": 0.6071,
+      "ranged_80": 56,
+      "sis_80": 11.2148,
+      "width_80": 404.9223,
+      "lower_80_at_zero_share": 0.1429,
+      "coverage_90": 0.7679,
+      "ranged_90": 56
+     },
+     "seasonal_naive_52": {
+      "n": 70,
+      "series": 7,
+      "rmsse": 1.421,
+      "mase": 1.84,
+      "bias_rel": 0.03,
+      "mae": 195.0143,
+      "coverage_80": 0.8214,
+      "ranged_80": 56,
+      "sis_80": 8.57,
+      "width_80": 627.2642,
+      "lower_80_at_zero_share": 0.1429,
+      "coverage_90": 0.9107,
+      "ranged_90": 56
+     },
+     "theta": {
+      "n": 70,
+      "series": 7,
+      "rmsse": 1.5108,
+      "mase": 2.1316,
+      "bias_rel": -0.0409,
+      "mae": 225.5505,
+      "coverage_80": 0.6071,
+      "ranged_80": 56,
+      "sis_80": 10.712,
+      "width_80": 438.5448,
+      "lower_80_at_zero_share": 0.1429,
+      "coverage_90": 0.7857,
+      "ranged_90": 56
+     }
+    }
+   }
+  },
+  "overall": {
+   "population": {
+    "points": 420,
+    "series": 42
+   },
+   "comparable": {
+    "ets": {
+     "n": 420,
+     "series": 42,
+     "rmsse": 0.7867,
+     "mase": 0.9955,
+     "bias_rel": 0.0076,
+     "mae": 1463.698,
+     "coverage_80": 0.747,
+     "ranged_80": 336,
+     "sis_80": 4.954,
+     "width_80": 3902.4735,
+     "lower_80_at_zero_share": 0.0238,
+     "coverage_90": 0.8423,
+     "ranged_90": 336
+    },
+    "ets_theta": {
+     "n": 420,
+     "series": 42,
+     "rmsse": 0.7377,
+     "mase": 0.9417,
+     "bias_rel": 0.0201,
+     "mae": 1378.2439,
+     "coverage_80": 0.7232,
+     "ranged_80": 336,
+     "sis_80": 4.6353,
+     "width_80": 3591.1968,
+     "lower_80_at_zero_share": 0.0238,
+     "coverage_90": 0.8512,
+     "ranged_90": 336
+    },
+    "lgbm_global": {
+     "n": 420,
+     "series": 42,
+     "rmsse": 0.7226,
+     "mase": 0.9221,
+     "bias_rel": 0.041,
+     "mae": 1394.9673,
+     "coverage_80": 0.7976,
+     "ranged_80": 336,
+     "sis_80": 4.387,
+     "width_80": 3730.3764,
+     "lower_80_at_zero_share": 0.0238,
+     "coverage_90": 0.8899,
+     "ranged_90": 336
+    },
+    "naive": {
+     "n": 420,
+     "series": 42,
+     "rmsse": 1.0317,
+     "mase": 1.4176,
+     "bias_rel": -0.0212,
+     "mae": 1578.75,
+     "coverage_80": 0.8214,
+     "ranged_80": 336,
+     "sis_80": 8.4956,
+     "width_80": 4872.2798,
+     "lower_80_at_zero_share": 0.0565,
+     "coverage_90": 0.9048,
+     "ranged_90": 336
+    },
+    "r3_fast": {
+     "n": 420,
+     "series": 42,
+     "rmsse": 0.7122,
+     "mase": 0.9113,
+     "bias_rel": 0.027,
+     "mae": 1329.7579,
+     "coverage_80": 0.7381,
+     "ranged_80": 336,
+     "sis_80": 4.4285,
+     "width_80": 3452.9202,
+     "lower_80_at_zero_share": 0.0238,
+     "coverage_90": 0.8631,
+     "ranged_90": 336
+    },
+    "rule1_selection": {
+     "n": 420,
+     "series": 42,
+     "rmsse": 0.7377,
+     "mase": 0.9417,
+     "bias_rel": 0.0201,
+     "mae": 1378.2439,
+     "coverage_80": 0.7232,
+     "ranged_80": 336,
+     "sis_80": 4.6353,
+     "width_80": 3591.1968,
+     "lower_80_at_zero_share": 0.0238,
+     "coverage_90": 0.8512,
+     "ranged_90": 336
+    },
+    "rule2_selection": {
+     "n": 420,
+     "series": 42,
+     "rmsse": 0.7468,
+     "mase": 0.9552,
+     "bias_rel": 0.0199,
+     "mae": 1380.543,
+     "coverage_80": 0.7202,
+     "ranged_80": 336,
+     "sis_80": 4.7882,
+     "width_80": 3589.5122,
+     "lower_80_at_zero_share": 0.0238,
+     "coverage_90": 0.8452,
+     "ranged_90": 336
+    },
+    "rule3_selection": {
+     "n": 420,
+     "series": 42,
+     "rmsse": 0.7122,
+     "mase": 0.9113,
+     "bias_rel": 0.027,
+     "mae": 1329.7579,
+     "coverage_80": 0.7381,
+     "ranged_80": 336,
+     "sis_80": 4.4285,
+     "width_80": 3452.9202,
+     "lower_80_at_zero_share": 0.0238,
+     "coverage_90": 0.8631,
+     "ranged_90": 336
+    },
+    "seasonal_naive_52": {
+     "n": 420,
+     "series": 42,
+     "rmsse": 0.7775,
+     "mase": 0.9312,
+     "bias_rel": 0.0202,
+     "mae": 1441.0024,
+     "coverage_80": 0.8304,
+     "ranged_80": 336,
+     "sis_80": 4.4292,
+     "width_80": 4856.3799,
+     "lower_80_at_zero_share": 0.0387,
+     "coverage_90": 0.9494,
+     "ranged_90": 336
+    },
+    "theta": {
+     "n": 420,
+     "series": 42,
+     "rmsse": 0.7866,
+     "mase": 0.9936,
+     "bias_rel": 0.0326,
+     "mae": 1503.347,
+     "coverage_80": 0.7113,
+     "ranged_80": 336,
+     "sis_80": 4.891,
+     "width_80": 3841.5614,
+     "lower_80_at_zero_share": 0.0268,
+     "coverage_90": 0.8482,
+     "ranged_90": 336
+    }
+   }
+  }
+ },
+ "fits": {
+  "backtest": 169,
+  "tail": 0,
+  "issue": 85
+ },
+ "skipped": {
+  "count": 0,
+  "by_reason": {}
+ }
+}

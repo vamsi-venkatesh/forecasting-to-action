@@ -1,0 +1,112 @@
+{
+ "name": "rq1_dominicks_cost3_small",
+ "kind": "rq1_dominicks_cost2",
+ "protocol": "small check before rq1_dominicks_cost3 (two categories, not a result); docs/forecast/thesis/PROTOCOL.md section 19.5 (with 19.8 item 5): the cost reading of 16.6 repeated with the source H+D (H plus the deal flag and its three codes, no price; robustness run variant H+D), same code and rule as run rq1_dominicks_cost2-320953a34de7",
+ "_caveat": "STATED SIMULATION INPUTS, NOT DATA: costs, lead time and the starting stock are assumptions. The data record sales, not demand. Dominick's Finer Foods (Kilts Center for Marketing, University of Chicago Booth School of Business), academic research use, acknowledgement required.",
+ "seed": 0,
+ "params": {
+  "robust_run": "runs/rq1_dominicks_robust-4fd8b43a7c43",
+  "weekly_file_sha256": "b048db27bd5e199d74897d1aa30f6ee6f0b1d3c8387927d1c58701244d5363de",
+  "categories": [
+   "ana",
+   "sna"
+  ],
+  "train_start": [
+   1992,
+   9
+  ],
+  "first_target": [
+   1995,
+   12
+  ],
+  "windows": 6,
+  "horizon": 8,
+  "n_series": 300,
+  "min_valid_share": 0.8,
+  "regular_price_weeks": 12,
+  "sources": [
+   "H",
+   "H+P",
+   "H+Pchain",
+   "H+D",
+   "ets",
+   "seasonal_naive_52"
+  ],
+  "targets": [
+   0.8,
+   0.85,
+   0.9,
+   0.95,
+   0.975
+  ],
+  "shortage_to_holding": 10,
+  "sensitivity": [
+   2,
+   5,
+   20
+  ],
+  "holding_cost": 1.0,
+  "order_cost": 0.0,
+  "start_stock_trail": 28,
+  "bootstrap": {
+   "block": 8,
+   "n_boot": 2000,
+   "seed": 0,
+   "dm_lags": 7
+  },
+  "workers": 8,
+  "order_level": {
+   "lgbm": "LightGBM quantile objective at each tau, same features, rows and chosen param set as the h = 2 point model (robust run results.json), level >= 0",
+   "additive": "point + tau-quantile (inverted cdf) of the item's own training-week additive errors (weeks 156 .. 325), level >= 0; ETS one-step in-sample residuals, seasonal naive y_m - y_(m-52)"
+  },
+  "param_sets": {
+   "product": {},
+   "deeper": {
+    "num_leaves": 31,
+    "n_estimators": 300,
+    "min_child_samples": 20
+   },
+   "shallow": {
+    "num_leaves": 7,
+    "n_estimators": 400,
+    "learning_rate": 0.03
+   },
+   "fast": {
+    "learning_rate": 0.1,
+    "n_estimators": 100,
+    "min_child_samples": 5
+   }
+  },
+  "matched_fill_rates": [
+   0.95,
+   0.99
+  ],
+  "stock_check_limit": 20,
+  "pairs": [
+   [
+    "H+P",
+    "H"
+   ],
+   [
+    "H+Pchain",
+    "H"
+   ],
+   [
+    "H+P",
+    "ets"
+   ],
+   [
+    "H+Pchain",
+    "ets"
+   ],
+   [
+    "H+D",
+    "H"
+   ],
+   [
+    "H+D",
+    "ets"
+   ]
+  ]
+ }
+}

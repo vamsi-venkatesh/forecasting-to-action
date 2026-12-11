@@ -1,0 +1,140 @@
+{
+ "config": {
+  "alpha_eps": 0.01,
+  "amendment": "D11.1 (commit 6a06293)",
+  "check_targets": [
+   "2025-11-01",
+   "2026-10-01"
+  ],
+  "config": {
+   "label": "post hoc, exploratory, second attempt",
+   "min_free_mb": 300,
+   "n_boot": 2000,
+   "name": "iowa_leading",
+   "protocol": "docs/forecast/thesis/PROTOCOL_IOWA_OPS.md addition D11 Part B (commit 16c7b87)",
+   "seed": 20261118
+  },
+  "folds": 5,
+  "horizons": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   12
+  ],
+  "indicator_groups": [
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6"
+  ],
+  "indicator_set": "main",
+  "lags": 12,
+  "main_targets": [
+   "2022-11-01",
+   "2025-10-01"
+  ],
+  "max_iter": 10000,
+  "n_alphas": 100,
+  "protocol": "PROTOCOL_IOWA_OPS.md addition D11 Part B (commit 16c7b87)",
+  "readings": "module docstring, implementation readings",
+  "role": "pass rule",
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "slots": 12,
+  "stage": "iowa_leading",
+  "test_horizons": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "config_sha256": "d9d586e5567f56e6dbb43054022bd65f714b8bda23afde3d179258af05fd4452",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "iowa_leading_main",
+ "git": {
+  "commit": "757fa71e9b5d3a699083f578ec745446f644f0d8",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<REPO>/docs/forecast/thesis/iowa/category_groups.csv": "5653e25872fad714d60c3ab349de52573be4ab15d8aaffb576df29620fdfeded",
+  "<REPO>/forecast_worker/experiments/configs/iowa_leading.json": "39127ae530cea50cc2f921d8ccd63f1c77abb2de4b016ff15d32c4e93a5a7013",
+  "<IOWA_DATA_DIR>/derived/monthly/panel_bottom.parquet": "ade59e2830012e7a54d7401eed7bc39956f4c4d49a1dd0647f0d5c5ff87f7b38",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_consumer_spending.tone.json": "926ada268ddf3fccc602c0354a104dae914a79f0704275e41dc7f16a4a63b936",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_consumer_spending.vol.json": "8385f8907c3340e184b13d9a15dc9b178b319d25ea69c542f382ee65d458733f",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_layoffs.tone.json": "103c50e24b5fc6a627d38cc80f3d8c573194831bb38f550bf297607128ab35b1",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_layoffs.vol.json": "9116bcfc6dd0f9fc26e065a07b000de5d610824740db7eb24918873464cd1cbf",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_retail_sales.tone.json": "d3e93a019c269635393290a9224d1b5cae9335ae58eb75db738f237ebcf1884c",
+  "<THESIS_DATA_DIR>/gdelt_themes/raw/us_retail_sales.vol.json": "028c4e56572188fccf21c79ec5c7669169b2541c09709766fa819379fd2a9721",
+  "<THESIS_DATA_DIR>/iowa_catalogue/raw/bls.apu00007471a.json": "72d561e704d4d639ac2866387e22c4ee79285ed2d372d0abcb33e01ed9cf90ea",
+  "<THESIS_DATA_DIR>/iowa_catalogue/raw/fred.ces0500000003.json": "ff70150a426c66182ab382eea954ba5944095985d7b6d45c621f318ae1c7709e",
+  "<THESIS_DATA_DIR>/iowa_catalogue/raw/fred.cusr0000saf116.json": "ef97123992c8cb63ffdfb5dcca6d8c1d3c1e8d3fe6bb856d726524e42391c0cf",
+  "<THESIS_DATA_DIR>/iowa_catalogue/raw/fred.cuur0200saf116.json": "cc0e3a027f15c03646aa32d5fd3a30c1018b6ac35a48587f6ce8e7dcf3a1a39b",
+  "<THESIS_DATA_DIR>/iowa_f5_alfred/raw/IANA.p00.json": "c30a0d0fa245d9af55a8fdb07af6920206cc710e248686e92156ed27d496ab20",
+  "<THESIS_DATA_DIR>/iowa_f5_alfred/raw/IAUR.p00.json": "a9d39d19af9a2c673bf698a937fec6b01d413d205ed19c2eac32d8730411f86a",
+  "<THESIS_DATA_DIR>/iowa_f5_alfred/raw/PMAIZMTUSDM.p00.json": "51707fd4bdc6611ea6928e4dc1867e3570d721557ac7953251ee2dc596659e4e",
+  "<THESIS_DATA_DIR>/iowa_f5_alfred/raw/PSOYBUSDM.p00.json": "f00db64d930c41390e80975ae6738d23bf8f5d47846f6942f7d6d4a523e60caf",
+  "<THESIS_DATA_DIR>/iowa_noaa/raw/climdiv-pcpnst-v1.0.0-20261105": "8564f830b67f7ebae9791d824fda5fa8f6f952ae8ff8b68d2b3829f596499af6",
+  "<THESIS_DATA_DIR>/iowa_noaa/raw/climdiv-tmpcst-v1.0.0-20261105": "9a5c6adaccbf2e66e6255658e065775b22c2205902b3b392a6df643b1fa7b065",
+  "<THESIS_DATA_DIR>/iowa_noaa/raw/state-readme.txt": "b77187cdddfa6ef87c5a5c8eeee2321cbda85e03c0aa6318e547c05236428416",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/CPIAUCNS.p00.json": "9f0871b1d7575af35e0882095c17d753386d567b28a4404ff720b80a7a2bf6c4",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/UMCSENT.p00.json": "c2cded491ad3b2bb9530c1580ee5747e15d248e5b196f9fc786dc7824d7864d5",
+  "<THESIS_DATA_DIR>/us_indicators_alfred/raw/UNRATE.p00.json": "77250a328a302ff7e67a6dafad1f75233f10bec58fb5b671e544352beb2705a7",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSAFSNA.p00.json": "091cdcd6f967d90c0bfae7cb41ed32dc4c49bb46073fbf7cb86eacf72119b020",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSDBSN.p00.json": "f8dc60b94e8256b9480d9b1fa777bcfef99c4195473ce741005f39ef8af64a2e",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSFSDPN.p00.json": "36027bc41151fd8c66a80c406a4305b4e470083ad677a7f0d121bd4203a0ce54"
+ },
+ "outputs": {
+  "comparisons.csv": "99da7a71c001a0ee1383acad0330358c4b202033e4ef784337e300ad57cad44e",
+  "kept_by_horizon.csv": "f97710f82cfb9aea244713241bb8081e21f961ec6124527fe287da2c33065585",
+  "kept_indicators.csv": "73f409c82517008ad0a90c7327390763adfc9d6d3ad2c6b708aed3102d4771d3",
+  "lasso_summary.csv": "266d8d063bd8ac864de48703727035a14e1ebdfb70c1aad925e7ffe9005e5f28",
+  "mase.csv": "7a48e2f2d859e6fd7e69301588f1425bc369dc93ed0af2e693d862b02876771a",
+  "placebos.csv": "3e3147431b99922d863c8b625021bf8a4d6591af6b0f675dc7fb106fcf153d45",
+  "points.csv": "8b59a4468ddf4f1267cca0124ab31b1fed77170d2be919ea8cf7ccc5ee4a94fd",
+  "run_info.json": "9da8ec8fb7dba05a5ad22b5ad776311f724cd805504caa6aef6e291d6bf51616",
+  "verdict.json": "b6d9091c7937118991937aed49e063fb55fc2cec1956b5830677aa58ef1bddc6"
+ },
+ "peak_rss_mb": 416.4,
+ "run": {
+  "tasks": 130,
+  "timing": {
+   "features_seconds": 40.0,
+   "fits_seconds": 13536.8
+  },
+  "workers": 4
+ },
+ "started_utc": "2026-11-18T13:54:39+00:00",
+ "wall_seconds": 13579.79
+}

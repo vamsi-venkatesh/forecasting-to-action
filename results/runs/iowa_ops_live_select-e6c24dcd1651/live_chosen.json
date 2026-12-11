@@ -1,0 +1,29 @@
+{
+ "chosen": {
+  "fixed": {
+   "at_edge": false,
+   "avg_stock_usd": 12079678.414430516,
+   "edge": null,
+   "fill_rate": 0.9831057054699852,
+   "setting": 4.5,
+   "total": 4900359.047132725
+  },
+  "spreadsheet": {
+   "at_edge": false,
+   "avg_stock_usd": 10692253.440715233,
+   "edge": null,
+   "fill_rate": 0.985483419971895,
+   "setting": 3.5,
+   "total": 4287345.221860168
+  },
+  "system": {
+   "at_edge": false,
+   "avg_stock_usd": 9991101.708065405,
+   "edge": null,
+   "fill_rate": 0.9876230086640139,
+   "setting": 0.99,
+   "total": 3869923.7662454117
+  }
+ },
+ "rule": "lowest total cost in year 2 per method"
+}

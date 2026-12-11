@@ -1,0 +1,20 @@
+{
+ "chosen": {
+  "driver": 0.99
+ },
+ "existing_settings_untouched": "iowa_ops_live_chosen.json",
+ "rule": "PROTOCOL_IOWA_OPS.md D3 rule applied to the D9 driver forecast: lowest total cost in year 2 on the D3 tau grid (base costs, lead time 1)",
+ "year2_at_chosen": {
+  "at_edge": false,
+  "avg_stock_usd": 10014845.428988492,
+  "edge": null,
+  "fill_rate": 0.9877175451288168,
+  "setting": 0.99,
+  "settings_with_the_same_total": [
+   0.99,
+   0.995,
+   0.999
+  ],
+  "total": 3864898.0748587614
+ }
+}

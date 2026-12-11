@@ -1,0 +1,341 @@
+{
+ "config": {
+  "categories": "sum of the eligible items of each category_code (item_attributes)",
+  "data_end": "2026-10-19",
+  "eligibility": {
+   "recent": 8,
+   "share": 0.8,
+   "weeks": 104
+  },
+  "horizon": 10,
+  "name": "iowa_ops_seal",
+  "protocol": "docs/forecast/thesis/PROTOCOL_IOWA_OPS.md section 6",
+  "spreadsheet": "section 4 per week + 80 % range f -/+ 1.2816 sd26 (deviation note D1)",
+  "system": {
+   "answers": {
+    "missing_weeks": "zero",
+    "quantity_columns": {
+     "qty": "units"
+    }
+   },
+   "frequency": "weekly",
+   "gap": 0,
+   "holdout": 10,
+   "horizon": 10
+  },
+  "weeks": [
+   "2026-10-26",
+   "2026-12-28"
+  ]
+ },
+ "config_sha256": "b89b64284d5fe1beddca0c443125daf62e9c5ebf85efe532c168d4bbe34550f6",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "iowa_ops_seal",
+ "git": {
+  "commit": "6c3453ed3b24c1d40d5f1a67aef8107e9abc9987",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<IOWA_DATA_DIR>/derived/item_attributes.parquet": "8f35b38107a8849947e543494a6c0ff075a952b1a1fa3b46ca9f2e8067ca749a",
+  "<IOWA_DATA_DIR>/derived/item_cost_history.parquet": "a7f53772c7f5fbbf4020bf0a1ec2a378de0d1ac6ecc022a8a3895a127649f8a9",
+  "<IOWA_DATA_DIR>/derived/warehouse_weekly_item.parquet": "d42cda3627405b1c086fa6fc26d748b85ef71aa6914acf2c47b028d824c2b603",
+  "<IOWA_DATA_DIR>/derived/weekly_store_item.parquet": "17b6718d70c234b2e7d2ffe5b6955c56ad61f9876230b46408ec2aa5d37af5a3"
+ },
+ "outputs": {
+  "scale_categories/evaluation_report.json": "9e9f60a748ba77398e9d9e5c9fb16cc8c5180d62c236b6cbbb81cffdb3a9888d",
+  "scale_categories/issued_forecast.csv": "42ea322f8e54bed45b895ec56c9ac6d0205e422536d2d96e3bcc011ac15a61f5",
+  "scale_categories/scale_issue_calibration.json": "4d13756c39b238d418d5a1011eb8955c5e94cf76d3cee25bdc60e571f9c1450a",
+  "scale_categories/scale_timing.json": "8dc4260ee9ca107d000d12f198a52d1cad6e5368c32fbcee52a3eaa5818b1a56",
+  "scale_categories/selection_frozen.json": "73f3c179053c95d22747cda935d3269c422772db5b28f784fc6cb9e4a0bffbbd",
+  "scale_items/evaluation_report.json": "bc72d6327a60d1ddefbb0620d3dd72bb5ef9d27349858e27e12c522e4793a151",
+  "scale_items/issued_forecast.csv": "a53a23c65aed40273f65ed251be381b155869dd4b03fc262bd9bd8ef49800766",
+  "scale_items/scale_issue_calibration.json": "a58933437350d6913c3ebf83e672e9eb5e90019680c896f949f39a3fa2a48f12",
+  "scale_items/scale_timing.json": "711dc4cbc9ebd7bb4b2a0a97df0e2e201f7dbdd24f1227a4dfc45d009fd89ed2",
+  "scale_items/selection_frozen.json": "dd79f6571433e2b603ad286817f3b5992c0d9fe48287a94617d6459171d22fde",
+  "seal_summary.json": "3f1cb67ce1328319842e7ddec8de0d2c3d952b64c62d5e7a35e6f237d4164aa7",
+  "sealed_forecast.parquet": "2a955950c7deac87b88a7407891c815a783c509e83561c4b018d11714199336f"
+ },
+ "peak_rss_mb": 1455.5,
+ "run": {
+  "timing": {
+   "categories": {
+    "execution": {
+     "block_series": 5000,
+     "blocks": 1,
+     "chunk_size": 2,
+     "chunks": 21,
+     "lgbm_threads": 1,
+     "parent_peak_rss_mb": 1455.5,
+     "pool_start_seconds": 0.944,
+     "start_method": "spawn",
+     "work_dir_mb": 1.5,
+     "worker_peak_rss_mb": [
+      201.8,
+      203.0,
+      202.8,
+      202.0,
+      202.0,
+      201.8
+     ],
+     "worker_peak_rss_mb_sum": 1213.4,
+     "worker_threads": [
+      {
+       "env": {
+        "MKL_NUM_THREADS": "1",
+        "NUMBA_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+       },
+       "threadpools": []
+      },
+      {
+       "env": {
+        "MKL_NUM_THREADS": "1",
+        "NUMBA_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+       },
+       "threadpools": []
+      },
+      {
+       "env": {
+        "MKL_NUM_THREADS": "1",
+        "NUMBA_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+       },
+       "threadpools": []
+      },
+      {
+       "env": {
+        "MKL_NUM_THREADS": "1",
+        "NUMBA_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+       },
+       "threadpools": []
+      },
+      {
+       "env": {
+        "MKL_NUM_THREADS": "1",
+        "NUMBA_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+       },
+       "threadpools": []
+      },
+      {
+       "env": {
+        "MKL_NUM_THREADS": "1",
+        "NUMBA_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+       },
+       "threadpools": []
+      }
+     ],
+     "workers": 6
+    },
+    "note": "wall-clock seconds and execution of this run; the only output that differs between runs of the same input with different worker counts, chunk sizes or block sizes",
+    "seconds": {
+     "backtest": {
+      "adida": 0.0,
+      "croston_sba": 0.0,
+      "ets": 7.279,
+      "imapa": 0.0,
+      "lgbm_global": 0.898,
+      "moving_average_13": 0.0,
+      "naive": 0.006,
+      "seasonal_naive_52": 0.006,
+      "theta": 11.886,
+      "tsb": 0.0
+     },
+     "backtest_total": 3.548,
+     "calibration": 1.641,
+     "classify": 0.001,
+     "holdout": 0.031,
+     "issue": 2.581,
+     "load": 0.156,
+     "pool_start": 0.944,
+     "selection": 0.032,
+     "tail": {
+      "adida": 0.0,
+      "croston_sba": 0.0,
+      "ets": 0.046,
+      "imapa": 0.0,
+      "lgbm_global": 0.374,
+      "moving_average_13": 0.0,
+      "naive": 0.01,
+      "seasonal_naive_52": 0.012,
+      "theta": 0.83,
+      "tsb": 0.0
+     },
+     "tail_total": 0.407,
+     "total": 9.647,
+     "write": 0.006,
+     "write_forecasts": 0.293
+    },
+    "series": 42
+   },
+   "items": {
+    "execution": {
+     "block_series": 5000,
+     "blocks": 1,
+     "chunk_size": 82,
+     "chunks": 24,
+     "lgbm_threads": 1,
+     "parent_peak_rss_mb": 1455.5,
+     "pool_start_seconds": 1.379,
+     "start_method": "spawn",
+     "work_dir_mb": 102.2,
+     "worker_peak_rss_mb": [
+      190.4,
+      190.1,
+      188.6,
+      188.6,
+      190.1,
+      192.3
+     ],
+     "worker_peak_rss_mb_sum": 1140.1,
+     "worker_threads": [
+      {
+       "env": {
+        "MKL_NUM_THREADS": "1",
+        "NUMBA_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+       },
+       "threadpools": []
+      },
+      {
+       "env": {
+        "MKL_NUM_THREADS": "1",
+        "NUMBA_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+       },
+       "threadpools": []
+      },
+      {
+       "env": {
+        "MKL_NUM_THREADS": "1",
+        "NUMBA_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+       },
+       "threadpools": []
+      },
+      {
+       "env": {
+        "MKL_NUM_THREADS": "1",
+        "NUMBA_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+       },
+       "threadpools": []
+      },
+      {
+       "env": {
+        "MKL_NUM_THREADS": "1",
+        "NUMBA_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+       },
+       "threadpools": []
+      },
+      {
+       "env": {
+        "MKL_NUM_THREADS": "1",
+        "NUMBA_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+       },
+       "threadpools": []
+      }
+     ],
+     "workers": 6
+    },
+    "note": "wall-clock seconds and execution of this run; the only output that differs between runs of the same input with different worker counts, chunk sizes or block sizes",
+    "seconds": {
+     "backtest": {
+      "adida": 7.084,
+      "croston_sba": 0.056,
+      "ets": 19.715,
+      "imapa": 0.126,
+      "lgbm_global": 12.795,
+      "moving_average_13": 0.016,
+      "naive": 0.232,
+      "seasonal_naive_52": 0.593,
+      "theta": 280.706,
+      "tsb": 0.033
+     },
+     "backtest_total": 57.871,
+     "calibration": 12.52,
+     "classify": 0.033,
+     "holdout": 0.152,
+     "issue": 56.36,
+     "load": 4.232,
+     "pool_start": 1.379,
+     "selection": 0.522,
+     "tail": {
+      "adida": 0.173,
+      "croston_sba": 0.128,
+      "ets": 2.065,
+      "imapa": 0.341,
+      "lgbm_global": 5.517,
+      "moving_average_13": 0.039,
+      "naive": 0.453,
+      "seasonal_naive_52": 0.553,
+      "theta": 28.518,
+      "tsb": 0.085
+     },
+     "tail_total": 7.499,
+     "total": 152.343,
+     "write": 0.139,
+     "write_forecasts": 11.545
+    },
+    "series": 1958
+   }
+  }
+ },
+ "started_utc": "2026-11-17T11:37:36+00:00",
+ "wall_seconds": 163.75
+}

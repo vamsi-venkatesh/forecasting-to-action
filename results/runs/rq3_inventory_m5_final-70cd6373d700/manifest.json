@@ -1,0 +1,86 @@
+{
+ "config_sha256": "70cd6373d7004d6551a3f6869f3b402a66f0cdbb11210125b919c1d36624edf8",
+ "config_source": "<REPO>/forecast_worker/experiments/configs/final_rq3_inventory_m5.json",
+ "dataset": {
+  "id": "m5",
+  "levels": [
+   "item_store"
+  ],
+  "licence": "No licence file in the Nixtla/m5-forecasts mirror (GitHub API: none); data originate from the Kaggle M5 Forecasting - Accuracy competition and its rules. datasetsforecast (loader reference) is MIT. Terms for thesis use NOT verified: confirm before publishing derived data.",
+  "note": "RESERVED = the official M5 evaluation horizon d_1942-d_1969 (2016-05-23..2016-06-19). Full set: 30,490 bottom series; laptop subset: n_items=100 (seed 20261112) in all 10 stores = 1,000 bottom.",
+  "series_nodes": 1000,
+  "source_url": "https://github.com/Nixtla/m5-forecasts/raw/main/datasets/m5.zip",
+  "subset": {
+   "n_items": 100,
+   "seed": 20261112
+  }
+ },
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "rq3_inventory_m5_final",
+ "gap": {
+  "measured_gap": 0,
+  "measured_lag_days": 0.0
+ },
+ "git": {
+  "commit": "256e652524b854f343fc53b6a1fb2121c10c9fbf",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<THESIS_DATA_DIR>/m5/extracted/calendar.csv": "568d0fe5f41790142379698732908e4e57432c1c6396f3f59fb880a9c2b54231",
+  "<THESIS_DATA_DIR>/m5/extracted/sales_test_evaluation.csv": "73773250dd7f7464f7a1bf3a54874dc7fc8cbb49885cd0bf1efe09bf48fd930d",
+  "<THESIS_DATA_DIR>/m5/extracted/sales_train_evaluation.csv": "c21a519596680feb86f27a9e62f6c8b583f8be60c2c195f080ae8ca2990af2b7",
+  "<THESIS_DATA_DIR>/m5/raw/m5.zip": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774"
+ },
+ "origins": [
+  "2016-05-23",
+  "2016-05-30"
+ ],
+ "outputs": {
+  "comparisons.csv": "05b4a05c0ec59aa8064d1d528391a2714f7315f0f8cc13c13ece6fb0d16a7fb5",
+  "final_evaluation_opened.json": "bfee922324a50702ab7481cba3baa8cd9dc9a8685df16a8e4d2a6bccbc2ccc0b",
+  "forecasts.parquet": "378c936a98fd4c87bbb411f55e0c972b6502754d8944d6dcf5a8ddc29e5d221d",
+  "metrics.csv": "979ab707105ac2217e886866f584d356e2dc9bdcc8d7e5e3ba07ec576d17fa42",
+  "resolved_config.json": "89ce75a2c643a6316855859743cfa318ce2c86102965f7502d6c7cc5ee2a340e",
+  "results.json": "856193527a15db74d3fd1f46bba077a83c804ae886a7e46992138aa921908de0",
+  "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ },
+ "peak_rss_mb": 2528.8,
+ "population": {
+  "decision_origins": 2,
+  "policies": 11,
+  "series": 300,
+  "settings": 12
+ },
+ "reserved": {
+  "development_end": "2016-05-22",
+  "final_record_sha256": "d03262281ab432a4cd12d12a821ddfc88b3d8c2728711f1006302c423ed32d9e",
+  "opened": true,
+  "periods": 28,
+  "start": "2016-05-23"
+ },
+ "run": {
+  "timing_seconds": {
+   "cv_ets_ana7": 2.8,
+   "cv_lgbm_tuned_incl_inner_validation": 30.3,
+   "cv_snaive7": 1.7,
+   "simulation_grid": 1.9,
+   "total_kind": 37.4
+  }
+ },
+ "started_utc": "2026-11-13T16:09:06+00:00",
+ "wall_seconds": 40.61
+}

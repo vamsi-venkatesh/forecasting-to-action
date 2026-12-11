@@ -1,0 +1,138 @@
+{
+ "config": {
+  "kind": "rq1_dominicks",
+  "name": "rq1_dominicks",
+  "params": {
+   "categories": [
+    "che",
+    "sna",
+    "sdr",
+    "bjc",
+    "ana",
+    "fre"
+   ],
+   "exchange_seeds": [
+    1,
+    2,
+    3
+   ],
+   "first_target": [
+    1995,
+    12
+   ],
+   "horizon": 8,
+   "inner_weeks": 8,
+   "min_valid_share": 0.8,
+   "n_series": 300,
+   "param_sets": {
+    "deeper": {
+     "min_child_samples": 20,
+     "n_estimators": 300,
+     "num_leaves": 31
+    },
+    "fast": {
+     "learning_rate": 0.1,
+     "min_child_samples": 5,
+     "n_estimators": 100
+    },
+    "product": {},
+    "shallow": {
+     "learning_rate": 0.03,
+     "n_estimators": 400,
+     "num_leaves": 7
+    }
+   },
+   "price_outlier_factor": 5,
+   "price_outlier_min_stores": 3,
+   "regular_price_weeks": 12,
+   "shift_weeks": 26,
+   "test": {
+    "block": 8,
+    "lags": 7,
+    "n_boot": 2000,
+    "seed": 0
+   },
+   "train_start": [
+    1992,
+    9
+   ],
+   "windows": 6,
+   "workers": 8
+  },
+  "protocol": "docs/forecast/thesis/PROTOCOL.md section 16.1-16.3 (commit 112ce9b); Part A only",
+  "seed": 0
+ },
+ "config_sha256": "958f2a5a1120f47bcdaf2c50609e60cbccf22a5a34850d3e1a98aecaae19065a",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "rq1_dominicks",
+ "git": {
+  "commit": "0b6423e51841aee765c1d80cf8b6ccc92072353d",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcana.csv": "4d9fa4839d398e56f33b8fecc973a9b2834e40aae9dc3873427fa793248846b8",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcbjc.csv": "8f5fb0c24cc03e69379c249620688d9a66535b2dfdbe1c1a3ed00f2472b52e33",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcche.csv": "318363a838f773f99c0397f1789e67f681e21c13b0929e34a3c0be982d6523ff",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcfre.csv": "b55acd3618c385173011ba959769b1637da99ee93ee6b24559d0d7d3822e57d9",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcsdr.csv": "f505c8c341d9ed29f186bbb203d7849ddfec5f2f9b41e3501de4565bbffcc277",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/upcsna.csv": "5ce04b56bfd5c9c71d7e3e0f799acc4fcd7253326ae3c8443bd307e0b9518f12",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wana_csv.zip": "c05413f62d60ae2db997589c1c00e41f195c2af1d8a0e6e6015c920679a0b7af",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wbjc_csv.zip": "67a5feffd941f2abd53aa70e4c560f09523a3c9ddb4396ef50f1691233fe4d7b",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wche_csv.zip": "9eed85e4af7425aaa94799659646999730ea1ba4339856ff6a4c3b38e09041d2",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wfre_csv.zip": "090791a2c2131df1ce5d2e5cc0ac9be122a57c306a5f7827141895e2c3f5d70f",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wsdr_csv.zip": "0926fb3534a4b77758f331f94d5db81ae1e2dafd650277bab85669c86921f087",
+  "<THESIS_DATA_DIR>/dominicks_20261119/raw/wsna_csv.zip": "9a1d3f078efa12625ef9b4b3c9d4482aa643634a7740d83d0a8f56222a1d5be6"
+ },
+ "outputs": {
+  "comparisons.csv": "96bba8a1a39eb20f3862110836bbce4fa5a329b1fa70a6df68be3c9f13fba096",
+  "data_summary.json": "c1c890fb75fc6c932a05a9211d93853ebee988e061991bd3e66c810b475076fd",
+  "forecasts.csv.gz": "6e68a88954b6c5922d82e3338661c497ba6d6a9845abdd7b847e314e762738f5",
+  "forecasts.parquet": "223ecb2f607f1f7519cebc48148567d50433ff678aa70b48c32251180f389126",
+  "metrics.csv": "8324bed9c6894863340df10c7a403ceefbd0c49f861ef7b2ac2f2a393d24aae0",
+  "resolved_config.json": "6733cd3f3b7f6ccb413e8e319f66814e0cf63f53cbe57f1335e5cf64ee1751ed",
+  "results.json": "e9f3accc3089fa53ea67d4ea4a0c00ebb67b8aec0855d507c08874af10670a76",
+  "selection_params.csv": "6a75b4dbe3153acdbadaac457e9d3b280b3837b5bd97d9eac4c39088427002a3"
+ },
+ "peak_rss_mb": 4378.4,
+ "run": {
+  "licence": "These data are for academic research purposes only. Users must acknowledge in their working papers and/or publications the Kilts Center for Marketing at the University of Chicago Booth School of Business. (text of https://www.chicagobooth.edu/research/kilts/research-data/dominicks, read 2026-11-19)",
+  "points": {
+   "methods": [
+    "ets",
+    "lgbm:H",
+    "lgbm:H+P",
+    "lgbm:H+P_last",
+    "lgbm:H+P~exch1",
+    "lgbm:H+P~exch2",
+    "lgbm:H+P~exch3",
+    "lgbm:H+P~shift26",
+    "naive",
+    "seasonal_naive_52"
+   ],
+   "points_per_method": 84295,
+   "rows_before_filter": 864000,
+   "series": 1797,
+   "target_weeks": 48,
+   "target_weeks_first_last": [
+    326,
+    373
+   ]
+  }
+ },
+ "started_utc": "2026-11-19T22:34:15+00:00",
+ "wall_seconds": 1715.37
+}

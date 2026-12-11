@@ -1,0 +1,97 @@
+{
+ "config_sha256": "55601e343fb1e2d726a732534e69ca878cf705167ecf00add443ef8ff86a705b",
+ "config_source": "<REPO>/forecast_worker/experiments/configs/final_rq2_calibration_v8_de_manufacturing.json",
+ "dataset": {
+  "id": "de_manufacturing",
+  "levels": [
+   "series"
+  ],
+  "licence": "Eurostat: re-use permitted with acknowledgement of the source (Commission Decision 2011/833/EU; Eurostat copyright notice). File is the product's in-repo copy, sha256 70f76646...",
+  "note": "24 divisions, Jan 2000 - Aug 2026, latest published values (no target vintages); available two months after period start. Index values are not additive: no hierarchy. The last 24 months were scored by product evaluations in Oct 2026, so the RESERVED block is not unseen.",
+  "series_nodes": 24,
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/sts_intv_m/ (Germany, NETTUR, NSA, I21, C10-C33)",
+  "subset": {}
+ },
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "rq2_calibration_v8_de_manufacturing_final",
+ "gap": {
+  "measured_gap": 1,
+  "measured_lag_days": 31.0
+ },
+ "git": {
+  "commit": "043d0d73b1ff10b51960bf91aebf30f001090bcf",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<REPO>/docs/forecast/example-files/70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7": "70f76646d8b42447dde9e0683afaa05122291f272fa10a3031f829deacff27f7"
+ },
+ "origins": [
+  "2023-07-01",
+  "2023-08-01",
+  "2023-09-01",
+  "2023-10-01",
+  "2023-11-01",
+  "2023-12-01",
+  "2024-01-01",
+  "2024-02-01",
+  "2024-03-01",
+  "2024-04-01",
+  "2024-05-01",
+  "2024-06-01",
+  "2024-07-01",
+  "2024-08-01",
+  "2024-09-01",
+  "2024-10-01",
+  "2024-11-01",
+  "2024-12-01",
+  "2025-01-01",
+  "2025-02-01",
+  "2025-03-01",
+  "2025-04-01",
+  "2025-05-01",
+  "2025-06-01",
+  "2025-07-01"
+ ],
+ "outputs": {
+  "comparisons.csv": "ef8222f23322c2037edfc19e8c5cb882f6986e38e7712f0a3c201fc5e72c1962",
+  "final_evaluation_opened.json": "ee7cb40362388a614a7a057cd5febada0fc0c5e02bd1d74f22e4bbaaeaccc2cc",
+  "forecasts.parquet": "d9993e0a36efc4530d847f2f673a2d654fa06ebb07f1c3d1a9125e8bda615de8",
+  "metrics.csv": "97d5f6d8d6c6a11e003b48c4de5238a4b2c00df2a05fddd6355b93a4f974d823",
+  "resolved_config.json": "4f44bfbb6ac547d0ef54074cf1de62df64fdd82a5e5d71ab66efcb1f55611c5d",
+  "results.json": "588d523eef184fbcac9c90b000eb9942121a88c94cf2b79b2e7347af126a723d",
+  "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ },
+ "peak_rss_mb": 264.8,
+ "population": {
+  "eval_origins": 1,
+  "methods": 8,
+  "points_scored_per_method": 288,
+  "points_total_rows": 36720
+ },
+ "reserved": {
+  "development_end": "2025-08-01",
+  "final_record_sha256": "3fa5de3ca51afb7c6ff93059d4797e84e31c45881bbce87b74fef7a70d01aefd",
+  "opened": true,
+  "periods": 12,
+  "start": "2025-09-01"
+ },
+ "run": {
+  "base_forecast_seconds": 51.3
+ },
+ "started_utc": "2026-11-13T16:22:20+00:00",
+ "wall_seconds": 53.84
+}

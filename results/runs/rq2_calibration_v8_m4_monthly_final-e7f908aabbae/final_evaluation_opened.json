@@ -1,0 +1,16 @@
+{
+ "config_sha256": "e7f908aabbae6780cda4b3409c981a9dac63250b6d061a1f4113da4f42be9c71",
+ "dataset": "m4_monthly",
+ "event": "final evaluation opened",
+ "git": {
+  "commit": "2691aa0c92f9f61e02ab66cb9713cbb4e022c0bb",
+  "dirty_forecast_worker": false
+ },
+ "opened_utc": "2026-11-13T16:25:16+00:00",
+ "output_dir": "<THESIS_DATA_DIR>/runs/rq2_calibration_v8_m4_monthly_final-e7f908aabbae",
+ "reserved": {
+  "periods": 18,
+  "start": "2018-07-01"
+ },
+ "sha256": "5a53f096895935e4320e7e14ead9060b2742b8f4aea5fa3501b58927875aec10"
+}

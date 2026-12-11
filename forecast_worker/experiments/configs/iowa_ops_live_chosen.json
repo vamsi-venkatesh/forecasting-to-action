@@ -1,0 +1,50 @@
+{
+ "chosen": {
+  "fixed": 4.5,
+  "spreadsheet": 3.5,
+  "system": 0.99
+ },
+ "edge_note": "system: tau 0.99, 0.995 and 0.999 give the same order level and the same year-2 cost (with a pool of 52 errors, the inverted-cdf quantile at any tau > 51/52 = 0.9808 is the largest error), so the minimum sits on the highest level the pool can express; the grid's top value 0.999 is among the tied settings, i.e. the minimum is effectively at the edge. Not extended further (D3 instruction). fixed 4.5 and spreadsheet 3.5 are interior.",
+ "live_chosen_json_sha256": "9c3a742ef3e030e762b40448114570025367624b1915973f3bc946ccdd254d65",
+ "manifest_sha256": "21841316de355635ffccd57b84c13eaf2d9c5116a8e95b976efeef3e22e87946",
+ "recorded": "2026-11-17, before any Iowa data newer than the week of 2026-10-19 was fetched",
+ "rule": "PROTOCOL_IOWA_OPS.md addition D3: lowest total cost in year 2 per method (base costs, lead time 1, extended grids)",
+ "run": "iowa_ops_live_select-e6c24dcd1651",
+ "year2_at_chosen": {
+  "fixed": {
+   "at_edge": false,
+   "avg_stock_usd": 12079678.414430516,
+   "edge": null,
+   "fill_rate": 0.9831057054699852,
+   "setting": 4.5,
+   "settings_with_the_same_total": [
+    4.5
+   ],
+   "total": 4900359.047132725
+  },
+  "spreadsheet": {
+   "at_edge": false,
+   "avg_stock_usd": 10692253.440715233,
+   "edge": null,
+   "fill_rate": 0.985483419971895,
+   "setting": 3.5,
+   "settings_with_the_same_total": [
+    3.5
+   ],
+   "total": 4287345.221860168
+  },
+  "system": {
+   "at_edge": false,
+   "avg_stock_usd": 9991101.708065405,
+   "edge": null,
+   "fill_rate": 0.9876230086640139,
+   "setting": 0.99,
+   "settings_with_the_same_total": [
+    0.99,
+    0.995,
+    0.999
+   ],
+   "total": 3869923.7662454117
+  }
+ }
+}

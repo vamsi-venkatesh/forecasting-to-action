@@ -1,0 +1,44 @@
+{
+ "name": "synthetic-calibration",
+ "kind": "calibration",
+ "dataset": {
+  "id": "synthetic_monthly",
+  "subset": {
+   "seed": 7
+  }
+ },
+ "frequency": "monthly",
+ "horizons": [
+  1,
+  3
+ ],
+ "origins": {
+  "count": 14,
+  "spacing": 1
+ },
+ "gap": 0,
+ "models": [
+  "naive",
+  "seasonal_naive"
+ ],
+ "seed": 1,
+ "hierarchy": false,
+ "params": {
+  "warmup_origins": 6,
+  "window": 36,
+  "gamma": 0.05,
+  "n_boot": 200,
+  "regime": {
+   "type": "target_window",
+   "windows": {
+    "calm": [
+     "2018-01-01",
+     "2018-06-01"
+    ]
+   }
+  },
+  "report_regimes": [
+   "calm"
+  ]
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "calendar_last_day": "2016-05-22",
+ "dropped_series_origin": [],
+ "fit_errors": [],
+ "gain_at_level": [
+  {
+   "a": "arimax",
+   "b": "arima",
+   "below_all_controls": false,
+   "below_zero": true,
+   "ci_hi": -0.191529,
+   "ci_lo": -0.191529,
+   "gain_at_level": false,
+   "interval_below_zero": true,
+   "level": "total",
+   "level_no": 1,
+   "pct": -0.191529,
+   "weighting": "unweighted"
+  },
+  {
+   "a": "arimax",
+   "b": "arima",
+   "below_all_controls": false,
+   "below_zero": true,
+   "ci_hi": -0.191529,
+   "ci_lo": -0.191529,
+   "gain_at_level": false,
+   "interval_below_zero": true,
+   "level": "total",
+   "level_no": 1,
+   "pct": -0.191529,
+   "weighting": "weighted"
+  },
+  {
+   "a": "lgbm:H+E+S",
+   "b": "lgbm:H",
+   "below_all_controls": true,
+   "below_zero": true,
+   "ci_hi": -0.037839,
+   "ci_lo": -0.037839,
+   "gain_at_level": true,
+   "interval_below_zero": true,
+   "level": "total",
+   "level_no": 1,
+   "pct": -0.037839,
+   "weighting": "unweighted"
+  },
+  {
+   "a": "lgbm:H+E+S",
+   "b": "lgbm:H",
+   "below_all_controls": true,
+   "below_zero": true,
+   "ci_hi": -0.037839,
+   "ci_lo": -0.037839,
+   "gain_at_level": true,
+   "interval_below_zero": true,
+   "level": "total",
+   "level_no": 1,
+   "pct": -0.037839,
+   "weighting": "weighted"
+  }
+ ],
+ "kind": "rq1_m5_levels",
+ "ladder": [
+  {
+   "arimax_e_vs_arima_pct": 0.807208,
+   "arimax_s_vs_arima_pct": -26.374449,
+   "arimax_vs_arima_pct": -19.152894,
+   "hes_vs_h_pct": -3.783912,
+   "level": 1,
+   "name": "total",
+   "published_es_gain_pct": 25.5
+  }
+ ],
+ "levels": [
+  "total"
+ ],
+ "lgbm_chosen": [
+  {
+   "grid_1-7": "weekly|none|shallow",
+   "grid_15-28": "weekly|log1p|product",
+   "grid_8-14": "product|none|shallow",
+   "level": "total",
+   "origin": "2016-04-24",
+   "seconds": 2.2,
+   "series": 1,
+   "train_rows": 730,
+   "variant": "H"
+  },
+  {
+   "grid_1-7": "weekly|log1p|product",
+   "grid_15-28": "weekly|none|shallow",
+   "grid_8-14": "weekly|none|product",
+   "level": "total",
+   "origin": "2016-04-24",
+   "seconds": 2.4,
+   "series": 1,
+   "train_rows": 730,
+   "variant": "H+E+S"
+  },
+  {
+   "grid_1-7": "weekly|none|shallow",
+   "grid_15-28": "weekly|none|shallow",
+   "grid_8-14": "weekly|none|shallow",
+   "level": "total",
+   "origin": "2016-04-24",
+   "seconds": 2.3,
+   "series": 1,
+   "train_rows": 730,
+   "variant": "H+E+S~shift14"
+  },
+  {
+   "grid_1-7": "weekly|none|shallow",
+   "grid_15-28": "weekly|none|shallow",
+   "grid_8-14": "product|none|shallow",
+   "level": "total",
+   "origin": "2016-04-24",
+   "seconds": 2.4,
+   "series": 1,
+   "train_rows": 730,
+   "variant": "H+Erand0+S"
+  }
+ ],
+ "methods": [
+  "arima",
+  "arimax",
+  "arimax2",
+  "arimax_e",
+  "arimax_s",
+  "arimax~rand0",
+  "arimax~shift14",
+  "ets",
+  "lgbm:H",
+  "lgbm:H+E+S",
+  "lgbm:H+E+S~shift14",
+  "lgbm:H+Erand0+S",
+  "seasonal_naive_7"
+ ],
+ "origins": [
+  "2016-04-24"
+ ],
+ "protocol": "PROTOCOL.md \u00a718 (commit 23cbb44)",
+ "published_es_gain_pct_note": "Makridakis et al. 2022, ES td vs ESX, levels 1-9 (as quoted in the task brief)",
+ "random_event_seeds": [
+  20261120
+ ],
+ "replication_line": false,
+ "sales_last_day_loaded": "2016-05-22",
+ "sanity": {
+  "i_ratio_to_snaive": [
+   {
+    "level": "total",
+    "level_no": 1,
+    "method": "arima",
+    "rel_rmsse_vs_snaive": 0.882748
+   },
+   {
+    "level": "total",
+    "level_no": 1,
+    "method": "ets",
+    "rel_rmsse_vs_snaive": 0.953401
+   }
+  ],
+  "ii_controls_vs_no_regressor": [
+   {
+    "a": "arimax~shift14",
+    "b": "arima",
+    "ci_hi": 0.024439,
+    "ci_lo": 0.024439,
+    "level_no": 1,
+    "pct": 0.024439
+   },
+   {
+    "a": "arimax~rand0",
+    "b": "arima",
+    "ci_hi": -0.264895,
+    "ci_lo": -0.264895,
+    "level_no": 1,
+    "pct": -0.264895
+   },
+   {
+    "a": "lgbm:H+E+S~shift14",
+    "b": "lgbm:H",
+    "ci_hi": -0.010583,
+    "ci_lo": -0.010583,
+    "level_no": 1,
+    "pct": -0.010583
+   },
+   {
+    "a": "lgbm:H+Erand0+S",
+    "b": "lgbm:H",
+    "ci_hi": -0.025118,
+    "ci_lo": -0.025118,
+    "level_no": 1,
+    "pct": -0.025118
+   }
+  ],
+  "iii_gain_above_15pct_levels_2_9": []
+ },
+ "series_per_level": {
+  "total": 1
+ },
+ "timing_assertions": {
+  "lgbm_tasks": 4,
+  "rule": "every fit asserts its sales history ends at or before the origin",
+  "stat_fits": 1
+ }
+}

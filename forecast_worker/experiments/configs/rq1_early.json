@@ -1,0 +1,28 @@
+{
+ "name": "rq1_early",
+ "kind": "rq1_early",
+ "protocol": "docs/forecast/thesis/PROTOCOL.md section 15 (commit 118d8ed)",
+ "seed": 0,
+ "params": {
+  "pairs": {
+   "A":  {"target_source": "us_retail_alfred", "target": "RSGASSN", "signal": "GASREGW", "weekly": true, "issue_day": 8},
+   "B1": {"target_source": "us_retail_alfred", "target": "RSMVPDN", "signal": "TOTALNSA", "weekly": false, "issue_day": 8},
+   "B2": {"target_source": "us_retail_alfred", "target": "RSMVPDN", "signal": "TRENDS", "weekly": false, "issue_day": 8},
+   "C":  {"target_source": "de_indicators_bbkrt", "target": "bbk-production", "signal": "TOLL", "weekly": false, "issue_day": 15, "units_to_latest_vintage": true}
+  },
+  "k": [0, 1, 2, 3],
+  "train_start": "2006-01-01",
+  "history_start": "2005-01-01",
+  "dev_months": {"US": ["2014-01-01", "2025-09-01"], "DE": ["2012-01-01", "2025-09-01"]},
+  "second_reading": ["2025-10-01", "2026-09-01"],
+  "region": {"A": "US", "B1": "US", "B2": "US", "C": "DE"},
+  "placebo_seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "shifts_months": [7, 13, 17, 23, 29],
+  "shock_window": ["2020-03-01", "2021-06-01"],
+  "alpha": 0.05,
+  "bootstrap": {"block": 12, "n_boot": 2000, "seed": 0},
+  "assumed_target_release_before_first_vintage": "period month end + 16 days (US targets only: months whose first stored row is the first ALFRED vintage)",
+  "ets": "statsforecast AutoETS(season_length=12) on the target history 2005-01 .. L as known at the issue date",
+  "scale": "mean |y_t - y_(t-12)| over the target history 2005-01 .. L as known at the issue date"
+ }
+}

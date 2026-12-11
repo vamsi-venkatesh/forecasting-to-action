@@ -1,0 +1,35 @@
+{
+ "name": "rq2_hierarchy_m5",
+ "kind": "hierarchy",
+ "dataset": {
+  "id": "m5",
+  "subset": {
+   "n_items": 100,
+   "seed": 20261112
+  }
+ },
+ "frequency": "daily",
+ "horizons": [
+  1,
+  7,
+  14,
+  28
+ ],
+ "origins": {
+  "count": 12,
+  "spacing": 7
+ },
+ "gap": 0,
+ "models": [
+  "ets"
+ ],
+ "seed": 20261112,
+ "hierarchy": true,
+ "params": {
+  "base": "ets_ana7",
+  "pool": 56,
+  "train_days": 730,
+  "n_jobs": 4,
+  "n_boot": 2000
+ }
+}

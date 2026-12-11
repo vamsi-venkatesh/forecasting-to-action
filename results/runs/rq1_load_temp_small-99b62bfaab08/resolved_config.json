@@ -1,0 +1,48 @@
+{
+ "dataset": {
+  "id": "gefcom2012_load",
+  "subset": {}
+ },
+ "frequency": "daily",
+ "gap": 0,
+ "hierarchy": false,
+ "horizons": [
+  1
+ ],
+ "kind": "rq1_load_temp",
+ "metrics": [
+  "mae",
+  "mase",
+  "rmsse",
+  "scaled_bias",
+  "skill_mase_vs_snaive",
+  "coverage_80"
+ ],
+ "models": [
+  "seasonal_naive_7"
+ ],
+ "name": "rq1_load_temp_small",
+ "origins": {
+  "count": 90,
+  "last": "2006-03-30",
+  "spacing": 1
+ },
+ "params": {
+  "n_boot": 2000,
+  "perm_seed": 20261121,
+  "score_end": "2006-03-31",
+  "score_start": "2006-01-01",
+  "sim_seed": 20261122,
+  "workers": 8,
+  "zones": [
+   1,
+   9,
+   18
+  ]
+ },
+ "reserved": {
+  "periods": 8,
+  "start": "2008-06-30"
+ },
+ "seed": 0
+}

@@ -1,0 +1,83 @@
+{
+ "driver": "H+P",
+ "driver_rule": "W1 is in the driver when test W1 passes; P is in it when the P test of the same baseline passes (H+W1+P vs H+W1 if W1 is in, else H+P vs H)",
+ "groups": {
+  "P": {
+   "a_by_horizon": {
+    "1": true,
+    "2": true
+   },
+   "baseline": "H",
+   "baseline_pooled_error": 1.28823191931319,
+   "condition_a": true,
+   "condition_b": true,
+   "condition_b_by_control": {
+    "H+P~perm1": true,
+    "H+P~perm2": true,
+    "H+P~perm3": true
+   },
+   "controls": {
+    "H+P~perm1": 1.2874692409040551,
+    "H+P~perm2": 1.287297502973117,
+    "H+P~perm3": 1.2853772205476033
+   },
+   "passed": true,
+   "pooled_error": 1.2827977373863488,
+   "variant": "H+P"
+  },
+  "W1": {
+   "a_by_horizon": {
+    "1": false,
+    "2": false
+   },
+   "baseline": "H",
+   "baseline_pooled_error": 1.28823191931319,
+   "condition_a": false,
+   "condition_b": true,
+   "condition_b_by_control": {
+    "H+W1~shift26": true
+   },
+   "controls": {
+    "H+W1~shift26": 1.2871324780601845
+   },
+   "passed": false,
+   "pooled_error": 1.2871067666770852,
+   "variant": "H+W1"
+  },
+  "W1+P": {
+   "a_by_horizon": {
+    "1": true,
+    "2": true
+   },
+   "baseline": "H+W1",
+   "baseline_pooled_error": 1.2871067666770852,
+   "condition_a": true,
+   "condition_b": true,
+   "condition_b_by_control": {
+    "H+W1+P~perm1": true,
+    "H+W1+P~perm2": true,
+    "H+W1+P~perm3": true
+   },
+   "controls": {
+    "H+W1+P~perm1": 1.2872543606214322,
+    "H+W1+P~perm2": 1.2862749995644862,
+    "H+W1+P~perm3": 1.2849198360547938
+   },
+   "passed": true,
+   "pooled_error": 1.281512930918344,
+   "variant": "H+W1+P"
+  }
+ },
+ "label": "post hoc, exploratory, second attempt",
+ "passed": [
+  "P",
+  "W1+P"
+ ],
+ "protocol": "PROTOCOL_IOWA_OPS.md D11 Part A with D11.1 (commits 16c7b87, 6a06293)",
+ "reading_of_condition_a": "as D9: at one or more of the two horizons the Holm p < 0.05 and the bootstrap interval of (variant - baseline) entirely below zero",
+ "recorded": "2026-11-18, from the one D11 Part A selection run; committed before any follow-up code is run",
+ "result": "driver forecast = H+P",
+ "selected_json_sha256": "5325b62aac4759107689cbbcc62543ba28b6ed227041ddb9381bb5a34f6016ff",
+ "selection_manifest_sha256": "8f9174be5cc54d7ab87fc36620463d9639b156e185a3c1c69c13f06e12d27d85",
+ "selection_run": "iowa_factors2_select-96d04201be58"
+}

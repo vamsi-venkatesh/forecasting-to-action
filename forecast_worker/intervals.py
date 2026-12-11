@@ -66,4 +66,3 @@ def pooled_bounds(df: pd.DataFrame, fc: pd.DataFrame, make, h: int, cal, method:
     step = fc.groupby("unique_id").cumcount() + 1
     half = step.map(q) * fc["unique_id"].map(scale)
     return fc["lgbm"] - half, fc["lgbm"] + half
-

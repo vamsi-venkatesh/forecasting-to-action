@@ -1,0 +1,254 @@
+{
+ "base": {
+  "lead_time": 7,
+  "shortage_to_holding": 10.0
+ },
+ "caveat": "STATED SIMULATION INPUTS: M5 records no stock, costs, lead times, pack sizes, budgets or storage; every such value here is an assumption set in the config. Observed M5 sales are censored by stockouts and are used as demand ONLY under that caveat: a policy cannot sell more than the historical sales path, and sales lost in history are invisible. All savings are simulated savings on development data.",
+ "decomposition_note": "descriptive: 12 window x source cells, cost divided by the same window's oracle cost; a rank correlation over 12 cells is not evidence of a cause",
+ "decomposition_rank_correlations_descriptive": {
+  "point": {
+   "cells": 4,
+   "spearman_vs_mase_window": -0.39999999999999997,
+   "spearman_vs_pinball_tau_scaled": -0.39999999999999997,
+   "spearman_vs_q_tau_over_actual_units": 1.0,
+   "spearman_vs_scaled_bias_window": 1.0,
+   "spearman_vs_share_le_q_tau_minus_tau": 0.7999999999999999,
+   "spearman_vs_unit_bias": 1.0,
+   "spearman_vs_wape": -0.7999999999999999
+  },
+  "quantile": {
+   "cells": 4,
+   "spearman_vs_mase_window": -0.39999999999999997,
+   "spearman_vs_pinball_tau_scaled": -0.39999999999999997,
+   "spearman_vs_q_tau_over_actual_units": 1.0,
+   "spearman_vs_scaled_bias_window": 1.0,
+   "spearman_vs_share_le_q_tau_minus_tau": 0.7999999999999999,
+   "spearman_vs_unit_bias": 1.0,
+   "spearman_vs_wape": -0.7999999999999999
+  },
+  "quantile_cycle": {
+   "cells": 4,
+   "spearman_vs_mase_window": -0.39999999999999997,
+   "spearman_vs_pinball_tau_scaled": -0.39999999999999997,
+   "spearman_vs_q_tau_over_actual_units": 1.0,
+   "spearman_vs_scaled_bias_window": 1.0,
+   "spearman_vs_share_le_q_tau_minus_tau": 0.7999999999999999,
+   "spearman_vs_unit_bias": 1.0,
+   "spearman_vs_wape": -0.7999999999999999
+  }
+ },
+ "item_rule": "P3a rule (selling since before the training window, random.Random(seed).sample) applied to the earliest window's training start; the same items in every window",
+ "kind": "rq3_windows",
+ "max_conservation_error_units": 0.0,
+ "ordering_checks_base": {
+  "w1": {
+   "cheapest_deployable": "point|chronos2",
+   "every_point_lt_fixed_rule": true,
+   "point_lgbm_lt_ets_lt_snaive": true,
+   "point_lt_quantile_every_source": true,
+   "quantile_lgbm_lt_ets_lt_snaive": true,
+   "quantile_snaive_gt_fixed_rule": true
+  }
+ },
+ "pooled_base": [
+  {
+   "lead_time": 7,
+   "max": 429505.0,
+   "mean": 429505.0,
+   "min": 429505.0,
+   "policy": "fixed_rule",
+   "pooled": 429505.0,
+   "sd": null,
+   "shortage_to_holding": 10.0
+  },
+  {
+   "lead_time": 7,
+   "max": 338565.0,
+   "mean": 338565.0,
+   "min": 338565.0,
+   "policy": "point|snaive7",
+   "pooled": 338565.0,
+   "sd": null,
+   "shortage_to_holding": 10.0
+  },
+  {
+   "lead_time": 7,
+   "max": 449706.0,
+   "mean": 449706.0,
+   "min": 449706.0,
+   "policy": "quantile|snaive7",
+   "pooled": 449706.0,
+   "sd": null,
+   "shortage_to_holding": 10.0
+  },
+  {
+   "lead_time": 7,
+   "max": 298109.0,
+   "mean": 298109.0,
+   "min": 298109.0,
+   "policy": "quantile_cycle|snaive7",
+   "pooled": 298109.0,
+   "sd": null,
+   "shortage_to_holding": 10.0
+  },
+  {
+   "lead_time": 7,
+   "max": 296513.0,
+   "mean": 296513.0,
+   "min": 296513.0,
+   "policy": "point|ets_ana7",
+   "pooled": 296513.0,
+   "sd": null,
+   "shortage_to_holding": 10.0
+  },
+  {
+   "lead_time": 7,
+   "max": 382568.0,
+   "mean": 382568.0,
+   "min": 382568.0,
+   "policy": "quantile|ets_ana7",
+   "pooled": 382568.0,
+   "sd": null,
+   "shortage_to_holding": 10.0
+  },
+  {
+   "lead_time": 7,
+   "max": 263104.0,
+   "mean": 263104.0,
+   "min": 263104.0,
+   "policy": "quantile_cycle|ets_ana7",
+   "pooled": 263104.0,
+   "sd": null,
+   "shortage_to_holding": 10.0
+  },
+  {
+   "lead_time": 7,
+   "max": 252125.0,
+   "mean": 252125.0,
+   "min": 252125.0,
+   "policy": "point|lgbm_tuned",
+   "pooled": 252125.0,
+   "sd": null,
+   "shortage_to_holding": 10.0
+  },
+  {
+   "lead_time": 7,
+   "max": 375241.0,
+   "mean": 375241.0,
+   "min": 375241.0,
+   "policy": "quantile|lgbm_tuned",
+   "pooled": 375241.0,
+   "sd": null,
+   "shortage_to_holding": 10.0
+  },
+  {
+   "lead_time": 7,
+   "max": 256792.0,
+   "mean": 256792.0,
+   "min": 256792.0,
+   "policy": "quantile_cycle|lgbm_tuned",
+   "pooled": 256792.0,
+   "sd": null,
+   "shortage_to_holding": 10.0
+  },
+  {
+   "lead_time": 7,
+   "max": 239634.0,
+   "mean": 239634.0,
+   "min": 239634.0,
+   "policy": "point|chronos2",
+   "pooled": 239634.0,
+   "sd": null,
+   "shortage_to_holding": 10.0
+  },
+  {
+   "lead_time": 7,
+   "max": 365203.0,
+   "mean": 365203.0,
+   "min": 365203.0,
+   "policy": "quantile|chronos2",
+   "pooled": 365203.0,
+   "sd": null,
+   "shortage_to_holding": 10.0
+  },
+  {
+   "lead_time": 7,
+   "max": 256204.0,
+   "mean": 256204.0,
+   "min": 256204.0,
+   "policy": "quantile_cycle|chronos2",
+   "pooled": 256204.0,
+   "sd": null,
+   "shortage_to_holding": 10.0
+  },
+  {
+   "lead_time": 7,
+   "max": 139533.0,
+   "mean": 139533.0,
+   "min": 139533.0,
+   "policy": "oracle_perfect_foresight",
+   "pooled": 139533.0,
+   "sd": null,
+   "shortage_to_holding": 10.0
+  }
+ ],
+ "sensitivity": {
+  "lead_times": [
+   3,
+   7,
+   14
+  ],
+  "shortage_to_holding": [
+   2,
+   5,
+   10,
+   20
+  ]
+ },
+ "series": 300,
+ "series_eligible_in_earliest_window": 836,
+ "stated_inputs": {
+  "base": {
+   "lead_time": 7,
+   "shortage_to_holding": 10
+  },
+  "holding_cost": 1.0,
+  "order_cost": 5.0,
+  "review_period": 7,
+  "safety_k": 1.0
+ },
+ "window_spacing_days": 105,
+ "windows": [
+  {
+   "decision_origins": [
+    "2016-02-15",
+    "2016-02-22",
+    "2016-02-29",
+    "2016-03-07",
+    "2016-03-14",
+    "2016-03-21",
+    "2016-03-28",
+    "2016-04-04",
+    "2016-04-11",
+    "2016-04-18",
+    "2016-04-25",
+    "2016-05-02"
+   ],
+   "forecast_cutoffs": [
+    "2015-12-02",
+    "2016-05-02",
+    153
+   ],
+   "last_target": "2016-05-22",
+   "lgbm_chosen": {
+    "lags": "weekly",
+    "params": "shallow",
+    "transform": "log1p"
+   },
+   "sim_end": "2016-05-08",
+   "sim_start": "2016-02-15",
+   "train_start": "2013-12-02",
+   "window": "w1"
+  }
+ ]
+}

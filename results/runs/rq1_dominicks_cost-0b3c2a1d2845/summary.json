@@ -1,0 +1,476 @@
+{
+ "alpha_log": [
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.7785544444444445,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H",
+   "target": "0.8"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.7785594444444446,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H+P",
+   "target": "0.8"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.7745633333333333,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H+Pchain",
+   "target": "0.8"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.7626377777777779,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "ets",
+   "target": "0.8"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.7481033333333333,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "seasonal_naive_52",
+   "target": "0.8"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.830798333333335,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H",
+   "target": "0.85"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.8279072222222237,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H+P",
+   "target": "0.85"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.8256227777777794,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H+Pchain",
+   "target": "0.85"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.8191552777777794,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "ets",
+   "target": "0.85"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.801560833333335,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "seasonal_naive_52",
+   "target": "0.85"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.8848427777777778,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H",
+   "target": "0.9"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.8814044444444444,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H+P",
+   "target": "0.9"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.8821266666666666,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H+Pchain",
+   "target": "0.9"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.8770361111111111,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "ets",
+   "target": "0.9"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.8616988888888889,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "seasonal_naive_52",
+   "target": "0.9"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.9341475000000016,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H",
+   "target": "0.95"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.9353816666666681,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H+P",
+   "target": "0.95"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.9350633333333349,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H+Pchain",
+   "target": "0.95"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.9293080555555571,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "ets",
+   "target": "0.95"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.9224755555555572,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "seasonal_naive_52",
+   "target": "0.95"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.9614988888888897,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H",
+   "target": "0.975"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.9618826388888897,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H+P",
+   "target": "0.975"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.9621116666666674,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H+Pchain",
+   "target": "0.975"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.9571129166666675,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "ets",
+   "target": "0.975"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.9551490277777785,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "seasonal_naive_52",
+   "target": "0.975"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.8940941414141422,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H",
+   "target": "10/11"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.891211414141415,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H+P",
+   "target": "10/11"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.8914944444444451,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "H+Pchain",
+   "target": "10/11"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.886291717171718,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "ets",
+   "target": "10/11"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.8723407070707079,
+   "min_pool": 270,
+   "ratio": 10.0,
+   "source": "seasonal_naive_52",
+   "target": "10/11"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.6512390740740729,
+   "min_pool": 270,
+   "ratio": 2.0,
+   "source": "H",
+   "target": "2/3"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.664761296296295,
+   "min_pool": 270,
+   "ratio": 2.0,
+   "source": "H+P",
+   "target": "2/3"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.6612912962962951,
+   "min_pool": 270,
+   "ratio": 2.0,
+   "source": "H+Pchain",
+   "target": "2/3"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.639192962962962,
+   "min_pool": 270,
+   "ratio": 2.0,
+   "source": "ets",
+   "target": "2/3"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.6348185185185174,
+   "min_pool": 270,
+   "ratio": 2.0,
+   "source": "seasonal_naive_52",
+   "target": "2/3"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.812496296296297,
+   "min_pool": 270,
+   "ratio": 5.0,
+   "source": "H",
+   "target": "5/6"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.8121275925925934,
+   "min_pool": 270,
+   "ratio": 5.0,
+   "source": "H+P",
+   "target": "5/6"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.8083151851851859,
+   "min_pool": 270,
+   "ratio": 5.0,
+   "source": "H+Pchain",
+   "target": "5/6"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.7996244444444452,
+   "min_pool": 270,
+   "ratio": 5.0,
+   "source": "ets",
+   "target": "5/6"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.7821877777777786,
+   "min_pool": 270,
+   "ratio": 5.0,
+   "source": "seasonal_naive_52",
+   "target": "5/6"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.9366581746031749,
+   "min_pool": 270,
+   "ratio": 20.0,
+   "source": "H",
+   "target": "20/21"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.938344523809524,
+   "min_pool": 270,
+   "ratio": 20.0,
+   "source": "H+P",
+   "target": "20/21"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.9371805291005294,
+   "min_pool": 270,
+   "ratio": 20.0,
+   "source": "H+Pchain",
+   "target": "20/21"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.9320771693121697,
+   "min_pool": 270,
+   "ratio": 20.0,
+   "source": "ets",
+   "target": "20/21"
+  },
+  {
+   "max_pool": 13500,
+   "mean_alpha_last": 0.9254062433862438,
+   "min_pool": 270,
+   "ratio": 20.0,
+   "source": "seasonal_naive_52",
+   "target": "20/21"
+  }
+ ],
+ "caveat": "STATED SIMULATION INPUTS, NOT DATA: costs, lead time and the starting stock are assumptions. The data record sales, not demand: a sell-out looks like low demand.",
+ "checks": {
+  "costs_non_negative": true,
+  "fill_non_decreasing_in_tau": {
+   "H": true,
+   "H+P": true,
+   "H+Pchain": true,
+   "ets": true,
+   "seasonal_naive_52": true
+  },
+  "forecast_audit": {
+   "H": {
+    "below_floor": 2734,
+    "cells": 84600,
+    "nan": 0
+   },
+   "H+P": {
+    "below_floor": 467,
+    "cells": 84600,
+    "nan": 0
+   },
+   "H+Pchain": {
+    "below_floor": 692,
+    "cells": 84600,
+    "nan": 0
+   },
+   "ets": {
+    "below_floor": 1624,
+    "cells": 84600,
+    "nan": 0
+   },
+   "seasonal_naive_52": {
+    "below_floor": 1293,
+    "cells": 84600,
+    "nan": 0
+   }
+  },
+  "max_conservation_error_units": 0.0,
+  "perfect_foresight_lowest": {
+   "10.0": true,
+   "2.0": true,
+   "20.0": true,
+   "5.0": true
+  },
+  "stock_non_decreasing_in_tau": {
+   "H": true,
+   "H+P": true,
+   "H+Pchain": true,
+   "ets": true,
+   "seasonal_naive_52": true
+  },
+  "window_origin_check": {
+   "H": {
+    "max_abs_diff_after_floor": 0.0,
+    "points": 10622
+   },
+   "H+P": {
+    "max_abs_diff_after_floor": 0.0,
+    "points": 10622
+   },
+   "H+Pchain": {
+    "max_abs_diff_after_floor": 0.0,
+    "points": 10622
+   },
+   "ets": {
+    "max_abs_diff_after_floor": 0.0,
+    "points": 10622
+   }
+  }
+ },
+ "forecast_target_weeks": [
+  327,
+  373,
+  47
+ ],
+ "items": 1800,
+ "items_per_category": {
+  "ana": 300,
+  "bjc": 300,
+  "che": 300,
+  "fre": 300,
+  "sdr": 300,
+  "sna": 300
+ },
+ "label_base": "10/11",
+ "missing_sales_item_weeks_in_reading": 2000,
+ "reading_weeks": [
+  329,
+  373,
+  45
+ ],
+ "robust_run": "<THESIS_DATA_DIR>/runs/rq1_dominicks_robust-4fd8b43a7c43",
+ "simulated_weeks": [
+  328,
+  373,
+  46
+ ],
+ "starting_stock_mean": 96.84277777777778,
+ "starting_stock_total": 174317.0,
+ "target_weeks_without_forecast": [
+  326
+ ],
+ "weekly_file_sha256": "b048db27bd5e199d74897d1aa30f6ee6f0b1d3c8387927d1c58701244d5363de",
+ "window_origins": [
+  325,
+  333,
+  341,
+  349,
+  357,
+  365
+ ],
+ "zero_sales_item_weeks_in_reading": 6378
+}

@@ -1,0 +1,373 @@
+{
+ "rule": {
+  "version": 2,
+  "metric": "mase",
+  "population": "like_for_like",
+  "select": "lowest MASE among candidates that beat the best valid simple baseline by >= 5%",
+  "otherwise": "keep the best baseline",
+  "min_improvement": 0.05,
+  "holdout": "evaluated once, after the rule"
+ },
+ "cv_comparable": {
+  "ces": {
+   "n": 3456,
+   "mae": 6.6955,
+   "bias": 4.3449,
+   "mase": 0.7947,
+   "coverage": 0.7624,
+   "mean_width": 19.4917,
+   "mase_seasonal": 0.9848
+  },
+  "combo": {
+   "n": 3456,
+   "mae": 6.7484,
+   "bias": 4.3417,
+   "mase": 0.7884,
+   "coverage": null,
+   "mean_width": null,
+   "mase_seasonal": 0.9816
+  },
+  "ets": {
+   "n": 3456,
+   "mae": 6.8241,
+   "bias": 4.3916,
+   "mase": 0.7884,
+   "coverage": 0.7671,
+   "mean_width": 19.6662,
+   "mase_seasonal": 0.9844
+  },
+  "lgbm_lags": {
+   "n": 3456,
+   "mae": 7.6944,
+   "bias": 4.289,
+   "mase": 0.8924,
+   "coverage": 0.6808,
+   "mean_width": 19.8119,
+   "mase_seasonal": 1.1307
+  },
+  "naive": {
+   "n": 3456,
+   "mae": 11.4188,
+   "bias": 3.1705,
+   "mase": 1.2529,
+   "coverage": 0.9699,
+   "mean_width": 84.9444,
+   "mase_seasonal": 1.6827
+  },
+  "seasonal_naive_12": {
+   "n": 3456,
+   "mae": 7.4435,
+   "bias": 3.9531,
+   "mase": 0.8655,
+   "coverage": 0.8177,
+   "mean_width": 24.8969,
+   "mase_seasonal": 1.0785
+  },
+  "theta": {
+   "n": 3456,
+   "mae": 7.0428,
+   "bias": 4.2885,
+   "mase": 0.8073,
+   "coverage": 0.7532,
+   "mean_width": 19.0595,
+   "mase_seasonal": 1.0154
+  }
+ },
+ "decision": {
+  "selected": "combo",
+  "reason": "MASE 0.7884 vs seasonal_naive_12 0.8655 (8.9% better)"
+ },
+ "lgbm_params": {
+  "n_estimators": 300,
+  "learning_rate": 0.05,
+  "num_leaves": 31,
+  "min_child_samples": 20,
+  "subsample": 1.0,
+  "colsample_bytree": 1.0,
+  "random_state": 0,
+  "n_jobs": 1,
+  "verbose": -1
+ },
+ "lgbm_tuning": {
+  "method": "inner_validation",
+  "settings": {
+   "lags": "full12",
+   "lag_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "transform": "diff1",
+   "params": "deeper",
+   "lgbm": {
+    "n_estimators": 300,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "min_child_samples": 20,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "random_state": 0,
+    "n_jobs": 1,
+    "verbose": -1
+   }
+  },
+  "chosen": {
+   "lags": "full12",
+   "lag_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "transform": "diff1",
+   "params": "deeper"
+  },
+  "lgbm_params": {
+   "n_estimators": 300,
+   "learning_rate": 0.05,
+   "num_leaves": 31,
+   "min_child_samples": 20,
+   "subsample": 1.0,
+   "colsample_bytree": 1.0,
+   "random_state": 0,
+   "n_jobs": 1,
+   "verbose": -1
+  },
+  "inner_scores": [
+   {
+    "lags": "product",
+    "transform": "none",
+    "params": "product",
+    "inner_mase": 0.73165
+   },
+   {
+    "lags": "product",
+    "transform": "none",
+    "params": "deeper",
+    "inner_mase": 0.766758
+   },
+   {
+    "lags": "product",
+    "transform": "none",
+    "params": "shallow",
+    "inner_mase": 0.72362
+   },
+   {
+    "lags": "product",
+    "transform": "log1p",
+    "params": "product",
+    "inner_mase": 0.74497
+   },
+   {
+    "lags": "product",
+    "transform": "log1p",
+    "params": "deeper",
+    "inner_mase": 0.775525
+   },
+   {
+    "lags": "product",
+    "transform": "log1p",
+    "params": "shallow",
+    "inner_mase": 0.73003
+   },
+   {
+    "lags": "product",
+    "transform": "diff1",
+    "params": "product",
+    "inner_mase": 0.842496
+   },
+   {
+    "lags": "product",
+    "transform": "diff1",
+    "params": "deeper",
+    "inner_mase": 0.880691
+   },
+   {
+    "lags": "product",
+    "transform": "diff1",
+    "params": "shallow",
+    "inner_mase": 0.844764
+   },
+   {
+    "lags": "full12",
+    "transform": "none",
+    "params": "product",
+    "inner_mase": 0.742001
+   },
+   {
+    "lags": "full12",
+    "transform": "none",
+    "params": "deeper",
+    "inner_mase": 0.757583
+   },
+   {
+    "lags": "full12",
+    "transform": "none",
+    "params": "shallow",
+    "inner_mase": 0.723253
+   },
+   {
+    "lags": "full12",
+    "transform": "log1p",
+    "params": "product",
+    "inner_mase": 0.750841
+   },
+   {
+    "lags": "full12",
+    "transform": "log1p",
+    "params": "deeper",
+    "inner_mase": 0.755616
+   },
+   {
+    "lags": "full12",
+    "transform": "log1p",
+    "params": "shallow",
+    "inner_mase": 0.730356
+   },
+   {
+    "lags": "full12",
+    "transform": "diff1",
+    "params": "product",
+    "inner_mase": 0.705491
+   },
+   {
+    "lags": "full12",
+    "transform": "diff1",
+    "params": "deeper",
+    "inner_mase": 0.703003
+   },
+   {
+    "lags": "full12",
+    "transform": "diff1",
+    "params": "shallow",
+    "inner_mase": 0.732241
+   }
+  ],
+  "evaluated": 18,
+  "grid_size": 18,
+  "budget_seconds": 90.0,
+  "series": 24,
+  "inner_windows": 3,
+  "inner_step": 6,
+  "origin": "2018-07-01",
+  "audit": {
+   "max_ds_seen": "2018-07-01",
+   "inner_cutoffs": [
+    "2016-06-01",
+    "2016-12-01",
+    "2017-06-01"
+   ],
+   "max_validation_ds": "2018-07-01"
+  },
+  "policy": {
+   "version": 1,
+   "default": "inner_validation",
+   "inner_windows": 3,
+   "budget_seconds": 90,
+   "transforms": [
+    "none",
+    "log1p",
+    "diff1"
+   ],
+   "param_sets": {
+    "product": {},
+    "deeper": {
+     "num_leaves": 31,
+     "n_estimators": 300,
+     "min_child_samples": 20
+    },
+    "shallow": {
+     "num_leaves": 7,
+     "n_estimators": 400,
+     "learning_rate": 0.03
+    }
+   },
+   "lag_sets": "product lags; monthly also lags 1-12",
+   "evidence": "docs/forecast/thesis/RESULTS_RQ2_DEV.md \u00a73 (rq2_inner_validation-f8ece9543780)"
+  },
+  "reason": "lowest inner MASE 0.703003 of 18 scored settings"
+ },
+ "calendar": {
+  "frequency": "monthly",
+  "season": 12,
+  "horizon": 12,
+  "gap": 1
+ },
+ "ets": "seasonal 12 with >=24 monthly observations; otherwise non-seasonal",
+ "uncertainty_policy": {
+  "version": 9,
+  "level": 80,
+  "calibration_windows": {
+   "monthly": 36,
+   "weekly": 36,
+   "daily": 73
+  },
+  "calibration_spacing": {
+   "monthly": 1,
+   "weekly": 1,
+   "daily": 5
+  },
+  "minimum_calibration_scores": 10,
+  "minimum_pool_series": 3,
+  "minimum_holdout_points": 30,
+  "coverage_min": 0.75,
+  "coverage_max": 0.85,
+  "aggregate": "joint origin errors at each exact hierarchy node (log ratio when every joint value is positive, otherwise additive); leaf bounds are never added",
+  "guarantee": "empirical holdout evidence only; dependent/nonstationary data do not give a universal future guarantee",
+  "minimum_series_scores": 10,
+  "levels": [
+   50,
+   80,
+   90
+  ],
+  "construction": "recency_series",
+  "scale": "sigma(series, origin) = mean |y_t - y_(t-m)| over the series last m known periods at the origin (m = season), at least m/2 differences, sigma > 0; otherwise the v7 per-series radius (labelled)",
+  "recency_half_life": 12,
+  "method": "per leaf series and horizon: the model native interval when every calibration row has one (80 % only); otherwise the construction named in \"construction\" at nested 50/80/90 levels from one sorted score set (monotone); v7 fallbacks for series without enough scores",
+  "fallback": "split_conformal (v7 per-series radius) when sigma is undefined at the forecast origin; then pooled_log_fallback and additive_fallback as v7 (80 % only)",
+  "calibration_timing": "issue time: per series and horizon, the recency-weighted radius (half-life 12 origins) is refitted on the 36 most recent origins whose target is published by the end of the evaluated data, including the errors made over the holdout period; the holdout test itself still uses the radius frozen before the holdout",
+  "qualification": {
+   "record": "prequential",
+   "per_horizon": "rolling out-of-sample record: at every evaluated origin the range is built only from errors whose targets were published by that origin, then scored on its target; exact two-sided binomial test of coverage = level on n_eff = n / deff points (deff from the record cross-sections), Holm across horizons, family alpha 0.05, n >= minimum_holdout_points",
+   "per_series": "same exact test on the series record over all horizons, Holm across series, alpha 0.05; a rejected series is flagged, its ranges are not qualified",
+   "family_alpha": 0.05,
+   "meaning": "passed = the observed record is consistent with the nominal level (low power when the effective sample is small); the record is shown with its size everywhere"
+  },
+  "evidence": "docs/forecast/RANGE_CALIBRATION_2026-11-13.md"
+ },
+ "driver_policy": {
+  "version": 1,
+  "name": "driver_direct",
+  "ridge_alpha": 1.0,
+  "minimum_training_pairs": 30,
+  "max_lag": 6,
+  "max_features": 3,
+  "q_max": 0.05,
+  "minimum_uplift": 0.05,
+  "minimum_active_holdout_points": 30,
+  "features": "published monthly indicator differences known at the origin; no future predictor values",
+  "control": "half-window shifted training features; same point-in-time prediction features",
+  "causal": false
+ },
+ "driver_base_model": "combo",
+ "driver_cv_evidence": null,
+ "protocol": "selection \u2192 calibration \u2192 untouched holdout",
+ "sha256": "f79bc8d8f05905625f38d82125817be288b704bba1e683d8c2a8e8eb6a483709"
+}

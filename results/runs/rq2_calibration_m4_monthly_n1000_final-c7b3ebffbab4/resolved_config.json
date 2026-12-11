@@ -1,0 +1,58 @@
+{
+ "dataset": {
+  "id": "m4_monthly",
+  "subset": {
+   "n_series": 1000,
+   "seed": 20261112
+  }
+ },
+ "frequency": "monthly",
+ "gap": 0,
+ "hierarchy": false,
+ "horizons": [
+  1,
+  3,
+  6,
+  12
+ ],
+ "kind": "calibration",
+ "metrics": [
+  "mae",
+  "mase",
+  "rmsse",
+  "scaled_bias",
+  "skill_mase_vs_snaive",
+  "coverage_80"
+ ],
+ "models": [
+  "naive",
+  "seasonal_naive_12",
+  "ets"
+ ],
+ "name": "rq2_calibration_m4_monthly_n1000_final",
+ "origins": {
+  "count": 25,
+  "spacing": 1
+ },
+ "params": {
+  "gamma": 0.05,
+  "n_boot": 2000,
+  "n_jobs": 4,
+  "regime": {
+   "last_obs": 36,
+   "rule": "per series: sd of monthly log changes over the last 36 observations available at the FIRST scored origin; terciles across the subset; low = bottom third, high = top third",
+   "type": "volatility_terciles"
+  },
+  "report_regimes": [
+   "low_vol",
+   "high_vol"
+  ],
+  "warmup_origins": 18,
+  "window": 36
+ },
+ "reserved": {
+  "periods": 18,
+  "start": "2018-07-01"
+ },
+ "seed": 20261112
+}

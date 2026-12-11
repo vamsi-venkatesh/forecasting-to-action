@@ -1,0 +1,5799 @@
+{
+ "candidates": {
+  "by_set": {
+   "1": 311,
+   "2": 120,
+   "3": 52,
+   "4": 4
+  },
+  "catalogue": [
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.DE.10.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.DE.10.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.DE.10.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.DE.10.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.DE.10.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.DE.10.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.DE.10.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.DE.10.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.EA.10.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.EA.10.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.EA.10.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.EA.10.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.EA.10.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.EA.10.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "10",
+    "indicator_id": "ecfin:INDU.EA.10.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.DE.11.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.DE.11.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.DE.11.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.DE.11.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.DE.11.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.DE.11.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.DE.11.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.DE.11.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.EA.11.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.EA.11.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.EA.11.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.EA.11.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.EA.11.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.EA.11.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "11",
+    "indicator_id": "ecfin:INDU.EA.11.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.DE.13.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.DE.13.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.DE.13.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.DE.13.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.DE.13.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.DE.13.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.DE.13.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.DE.13.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.EA.13.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.EA.13.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.EA.13.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.EA.13.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.EA.13.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.EA.13.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "13",
+    "indicator_id": "ecfin:INDU.EA.13.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.DE.14.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.DE.14.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.DE.14.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.DE.14.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.DE.14.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.DE.14.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.DE.14.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.DE.14.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.EA.14.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.EA.14.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.EA.14.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.EA.14.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.EA.14.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.EA.14.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "14",
+    "indicator_id": "ecfin:INDU.EA.14.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "15",
+    "indicator_id": "ecfin:INDU.DE.15.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "15",
+    "indicator_id": "ecfin:INDU.DE.15.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "15",
+    "indicator_id": "ecfin:INDU.DE.15.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "15",
+    "indicator_id": "ecfin:INDU.DE.15.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "15",
+    "indicator_id": "ecfin:INDU.DE.15.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "15",
+    "indicator_id": "ecfin:INDU.DE.15.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "15",
+    "indicator_id": "ecfin:INDU.DE.15.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "15",
+    "indicator_id": "ecfin:INDU.DE.15.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.DE.16.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.DE.16.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.DE.16.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.DE.16.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.DE.16.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.DE.16.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.DE.16.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.DE.16.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.EA.16.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.EA.16.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.EA.16.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.EA.16.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.EA.16.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.EA.16.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "16",
+    "indicator_id": "ecfin:INDU.EA.16.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.DE.17.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.DE.17.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.DE.17.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.DE.17.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.DE.17.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.DE.17.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.DE.17.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.DE.17.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.EA.17.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.EA.17.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.EA.17.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.EA.17.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.EA.17.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.EA.17.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "17",
+    "indicator_id": "ecfin:INDU.EA.17.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.DE.18.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.DE.18.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.DE.18.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.DE.18.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.DE.18.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.DE.18.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.DE.18.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.DE.18.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.EA.18.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.EA.18.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.EA.18.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.EA.18.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.EA.18.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.EA.18.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "18",
+    "indicator_id": "ecfin:INDU.EA.18.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.DE.19.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.DE.19.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.DE.19.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.DE.19.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.DE.19.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.DE.19.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.DE.19.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.DE.19.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.EA.19.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.EA.19.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.EA.19.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.EA.19.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.EA.19.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.EA.19.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "19",
+    "indicator_id": "ecfin:INDU.EA.19.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.DE.20.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.DE.20.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.DE.20.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.DE.20.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.DE.20.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.DE.20.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.DE.20.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.DE.20.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.EA.20.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.EA.20.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.EA.20.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.EA.20.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.EA.20.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.EA.20.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.EA.20.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "20",
+    "indicator_id": "ecfin:INDU.EA.20.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.DE.22.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.DE.22.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.DE.22.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.DE.22.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.DE.22.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.DE.22.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.DE.22.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.DE.22.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.EA.22.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.EA.22.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.EA.22.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.EA.22.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.EA.22.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.EA.22.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "22",
+    "indicator_id": "ecfin:INDU.EA.22.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.DE.23.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.DE.23.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.DE.23.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.DE.23.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.DE.23.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.DE.23.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.DE.23.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.DE.23.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.EA.23.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.EA.23.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.EA.23.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.EA.23.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.EA.23.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.EA.23.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "23",
+    "indicator_id": "ecfin:INDU.EA.23.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.DE.24.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.DE.24.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.DE.24.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.DE.24.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.DE.24.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.DE.24.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.DE.24.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.DE.24.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.EA.24.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.EA.24.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.EA.24.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.EA.24.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.EA.24.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.EA.24.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "24",
+    "indicator_id": "ecfin:INDU.EA.24.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.DE.25.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.DE.25.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.DE.25.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.DE.25.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.DE.25.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.DE.25.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.DE.25.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.DE.25.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.EA.25.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.EA.25.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.EA.25.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.EA.25.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.EA.25.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.EA.25.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "25",
+    "indicator_id": "ecfin:INDU.EA.25.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.DE.26.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.DE.26.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.DE.26.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.DE.26.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.DE.26.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.DE.26.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.DE.26.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.DE.26.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.EA.26.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.EA.26.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.EA.26.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.EA.26.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.EA.26.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.EA.26.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "26",
+    "indicator_id": "ecfin:INDU.EA.26.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.DE.27.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.DE.27.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.DE.27.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.DE.27.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.DE.27.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.DE.27.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.DE.27.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.DE.27.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.EA.27.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.EA.27.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.EA.27.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.EA.27.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.EA.27.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.EA.27.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.EA.27.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "27",
+    "indicator_id": "ecfin:INDU.EA.27.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.DE.28.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.DE.28.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.DE.28.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.DE.28.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.DE.28.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.DE.28.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.DE.28.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.DE.28.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.EA.28.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.EA.28.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.EA.28.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.EA.28.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.EA.28.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.EA.28.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.EA.28.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "28",
+    "indicator_id": "ecfin:INDU.EA.28.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.DE.29.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.DE.29.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.DE.29.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.DE.29.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.DE.29.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.DE.29.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.DE.29.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.DE.29.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.EA.29.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.EA.29.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.EA.29.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.EA.29.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.EA.29.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.EA.29.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.EA.29.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "29",
+    "indicator_id": "ecfin:INDU.EA.29.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "30",
+    "indicator_id": "ecfin:INDU.EA.30.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "30",
+    "indicator_id": "ecfin:INDU.EA.30.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "30",
+    "indicator_id": "ecfin:INDU.EA.30.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "30",
+    "indicator_id": "ecfin:INDU.EA.30.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "30",
+    "indicator_id": "ecfin:INDU.EA.30.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "30",
+    "indicator_id": "ecfin:INDU.EA.30.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "30",
+    "indicator_id": "ecfin:INDU.EA.30.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.DE.31.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.DE.31.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.DE.31.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.DE.31.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.DE.31.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.DE.31.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.DE.31.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.DE.31.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.EA.31.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.EA.31.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.EA.31.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.EA.31.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.EA.31.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.EA.31.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "31",
+    "indicator_id": "ecfin:INDU.EA.31.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.DE.32.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.DE.32.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.DE.32.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.DE.32.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.DE.32.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.DE.32.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.DE.32.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.DE.32.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.EA.32.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.EA.32.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.EA.32.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.EA.32.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.EA.32.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.EA.32.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "32",
+    "indicator_id": "ecfin:INDU.EA.32.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "33",
+    "indicator_id": "ecfin:INDU.EA.33.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "33",
+    "indicator_id": "ecfin:INDU.EA.33.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "33",
+    "indicator_id": "ecfin:INDU.EA.33.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "33",
+    "indicator_id": "ecfin:INDU.EA.33.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "33",
+    "indicator_id": "ecfin:INDU.EA.33.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "33",
+    "indicator_id": "ecfin:INDU.EA.33.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "33",
+    "indicator_id": "ecfin:INDU.EA.33.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 1
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.DE.TOT.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.DE.TOT.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.DE.TOT.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.DE.TOT.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.DE.TOT.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.DE.TOT.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.DE.TOT.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.DE.TOT.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.EA.TOT.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.EA.TOT.1.B.M",
+    "question": "1",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.EA.TOT.2.B.M",
+    "question": "2",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.EA.TOT.3.B.M",
+    "question": "3",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.EA.TOT.4.B.M",
+    "question": "4",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.EA.TOT.5.B.M",
+    "question": "5",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.EA.TOT.6.B.M",
+    "question": "6",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "TOT",
+    "indicator_id": "ecfin:INDU.EA.TOT.7.B.M",
+    "question": "7",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.DE.CONS.COF.BS.M",
+    "question": "COF",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.DE.CONS.1.BS.M",
+    "question": "1",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.DE.CONS.2.BS.M",
+    "question": "2",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.DE.CONS.3.BS.M",
+    "question": "3",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.DE.CONS.4.BS.M",
+    "question": "4",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.DE.CONS.5.BS.M",
+    "question": "5",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.DE.CONS.6.BS.M",
+    "question": "6",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.DE.CONS.7.BS.M",
+    "question": "7",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.EA.CONS.COF.BS.M",
+    "question": "COF",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.EA.CONS.1.BS.M",
+    "question": "1",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.EA.CONS.2.BS.M",
+    "question": "2",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.EA.CONS.3.BS.M",
+    "question": "3",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.EA.CONS.4.BS.M",
+    "question": "4",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.EA.CONS.5.BS.M",
+    "question": "5",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.EA.CONS.6.BS.M",
+    "question": "6",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CONS",
+    "indicator_id": "ecfin:INDU.EA.CONS.7.BS.M",
+    "question": "7",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.DE.INTM.COF.BS.M",
+    "question": "COF",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.DE.INTM.1.BS.M",
+    "question": "1",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.DE.INTM.2.BS.M",
+    "question": "2",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.DE.INTM.3.BS.M",
+    "question": "3",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.DE.INTM.4.BS.M",
+    "question": "4",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.DE.INTM.5.BS.M",
+    "question": "5",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.DE.INTM.6.BS.M",
+    "question": "6",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.DE.INTM.7.BS.M",
+    "question": "7",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.EA.INTM.COF.BS.M",
+    "question": "COF",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.EA.INTM.1.BS.M",
+    "question": "1",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.EA.INTM.2.BS.M",
+    "question": "2",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.EA.INTM.3.BS.M",
+    "question": "3",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.EA.INTM.4.BS.M",
+    "question": "4",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.EA.INTM.5.BS.M",
+    "question": "5",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.EA.INTM.6.BS.M",
+    "question": "6",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INTM",
+    "indicator_id": "ecfin:INDU.EA.INTM.7.BS.M",
+    "question": "7",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.DE.INVE.COF.BS.M",
+    "question": "COF",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.DE.INVE.1.BS.M",
+    "question": "1",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.DE.INVE.2.BS.M",
+    "question": "2",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.DE.INVE.3.BS.M",
+    "question": "3",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.DE.INVE.4.BS.M",
+    "question": "4",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.DE.INVE.5.BS.M",
+    "question": "5",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.DE.INVE.6.BS.M",
+    "question": "6",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.DE.INVE.7.BS.M",
+    "question": "7",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.EA.INVE.COF.BS.M",
+    "question": "COF",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.EA.INVE.1.BS.M",
+    "question": "1",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.EA.INVE.2.BS.M",
+    "question": "2",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.EA.INVE.3.BS.M",
+    "question": "3",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.EA.INVE.4.BS.M",
+    "question": "4",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.EA.INVE.5.BS.M",
+    "question": "5",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.EA.INVE.6.BS.M",
+    "question": "6",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "INVE",
+    "indicator_id": "ecfin:INDU.EA.INVE.7.BS.M",
+    "question": "7",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.DE.CDUR.COF.BS.M",
+    "question": "COF",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.DE.CDUR.1.BS.M",
+    "question": "1",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.DE.CDUR.2.BS.M",
+    "question": "2",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.DE.CDUR.3.BS.M",
+    "question": "3",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.DE.CDUR.4.BS.M",
+    "question": "4",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.DE.CDUR.5.BS.M",
+    "question": "5",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.DE.CDUR.6.BS.M",
+    "question": "6",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.DE.CDUR.7.BS.M",
+    "question": "7",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.EA.CDUR.COF.BS.M",
+    "question": "COF",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.EA.CDUR.1.BS.M",
+    "question": "1",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.EA.CDUR.2.BS.M",
+    "question": "2",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.EA.CDUR.3.BS.M",
+    "question": "3",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.EA.CDUR.4.BS.M",
+    "question": "4",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.EA.CDUR.5.BS.M",
+    "question": "5",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.EA.CDUR.6.BS.M",
+    "question": "6",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CDUR",
+    "indicator_id": "ecfin:INDU.EA.CDUR.7.BS.M",
+    "question": "7",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.DE.CNDU.COF.BS.M",
+    "question": "COF",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.DE.CNDU.1.BS.M",
+    "question": "1",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.DE.CNDU.2.BS.M",
+    "question": "2",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.DE.CNDU.3.BS.M",
+    "question": "3",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.DE.CNDU.4.BS.M",
+    "question": "4",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.DE.CNDU.5.BS.M",
+    "question": "5",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.DE.CNDU.6.BS.M",
+    "question": "6",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.DE.CNDU.7.BS.M",
+    "question": "7",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.EA.CNDU.COF.BS.M",
+    "question": "COF",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.EA.CNDU.1.BS.M",
+    "question": "1",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.EA.CNDU.2.BS.M",
+    "question": "2",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.EA.CNDU.3.BS.M",
+    "question": "3",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.EA.CNDU.4.BS.M",
+    "question": "4",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.EA.CNDU.5.BS.M",
+    "question": "5",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.EA.CNDU.6.BS.M",
+    "question": "6",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CNDU",
+    "indicator_id": "ecfin:INDU.EA.CNDU.7.BS.M",
+    "question": "7",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.DE.FOBE.COF.BS.M",
+    "question": "COF",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.DE.FOBE.1.BS.M",
+    "question": "1",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.DE.FOBE.2.BS.M",
+    "question": "2",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.DE.FOBE.3.BS.M",
+    "question": "3",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.DE.FOBE.4.BS.M",
+    "question": "4",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.DE.FOBE.5.BS.M",
+    "question": "5",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.DE.FOBE.6.BS.M",
+    "question": "6",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.DE.FOBE.7.BS.M",
+    "question": "7",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.EA.FOBE.COF.BS.M",
+    "question": "COF",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.EA.FOBE.1.BS.M",
+    "question": "1",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.EA.FOBE.2.BS.M",
+    "question": "2",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.EA.FOBE.3.BS.M",
+    "question": "3",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.EA.FOBE.4.BS.M",
+    "question": "4",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.EA.FOBE.5.BS.M",
+    "question": "5",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.EA.FOBE.6.BS.M",
+    "question": "6",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "FOBE",
+    "indicator_id": "ecfin:INDU.EA.FOBE.7.BS.M",
+    "question": "7",
+    "sa": true,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "SERV",
+    "indicator_id": "ecfin:SERV.DE.TOT.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "SERV",
+    "indicator_id": "ecfin:SERV.EA.TOT.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "RETA",
+    "indicator_id": "ecfin:RETA.DE.TOT.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "RETA",
+    "indicator_id": "ecfin:RETA.EA.TOT.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "BUIL",
+    "indicator_id": "ecfin:BUIL.DE.TOT.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "BUIL",
+    "indicator_id": "ecfin:BUIL.EA.TOT.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "DE",
+    "group": "CONS",
+    "indicator_id": "ecfin:CONS.DE.TOT.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "level",
+    "geo": "EA",
+    "group": "CONS",
+    "indicator_id": "ecfin:CONS.EA.TOT.COF.B.M",
+    "question": "COF",
+    "sa": false,
+    "set": 2
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "POILBREUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "POILWTIUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "POILDUBUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PNGASEUUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PNGASUSUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PNGASJPUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PCOALAUUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PCOPPUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PALUMUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PIORECRUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PNICKUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PZINCUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PLEADUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PTINUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PRUBBUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PWHEAMTUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PMAIZMTUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PSOYBUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PSUGAISAUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PCOTTINDUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PPOILUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PLOGSKUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PSAWMALUSDM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PALLFNFINDEXM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PNRGINDEXM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PMETAINDEXM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PFOODINDEXM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PRAWMINDEXM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PINDUINDEXM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "PPIACO",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "WPU0561",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "commodities_energy",
+    "indicator_id": "WPU101",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "exchange_rates",
+    "indicator_id": "EXUSEU",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "exchange_rates",
+    "indicator_id": "EXCHUS",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "exchange_rates",
+    "indicator_id": "EXJPUS",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "exchange_rates",
+    "indicator_id": "EXUSUK",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "exchange_rates",
+    "indicator_id": "EXSZUS",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "exchange_rates",
+    "indicator_id": "EXKOUS",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "exchange_rates",
+    "indicator_id": "RBXMBIS",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "exchange_rates",
+    "indicator_id": "NBDEBIS",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "car_registrations",
+    "indicator_id": "TOTALNSA",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "trade_partner_activity",
+    "indicator_id": "IPB50001N",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "trade_partner_activity",
+    "indicator_id": "IPGMFN",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "trade_partner_activity",
+    "indicator_id": "UMTMNO",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "trade_partner_activity",
+    "indicator_id": "DGORDER",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "trade_partner_activity",
+    "indicator_id": "USALOLITOAASTSAM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "trade_partner_activity",
+    "indicator_id": "CHNLOLITOAASTSAM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "trade_partner_activity",
+    "indicator_id": "FRALOLITOAASTSAM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "trade_partner_activity",
+    "indicator_id": "GBRLOLITOAASTSAM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "trade_partner_activity",
+    "indicator_id": "ITALOLITOAASTSAM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "",
+    "group": "trade_partner_activity",
+    "indicator_id": "DEULOLITOAASTSAM",
+    "question": "",
+    "sa": null,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "I9",
+    "group": "car_registrations_ecb",
+    "indicator_id": "ecb:STS.M.I9.Y.CREG.PC0000.3.ABS",
+    "question": "",
+    "sa": true,
+    "set": 3
+   },
+   {
+    "form": "logchange",
+    "geo": "DE",
+    "group": "bundesbank",
+    "indicator_id": "bbk-orders-domestic",
+    "question": "",
+    "sa": true,
+    "set": 4
+   },
+   {
+    "form": "logchange",
+    "geo": "DE",
+    "group": "bundesbank",
+    "indicator_id": "bbk-orders-foreign",
+    "question": "",
+    "sa": true,
+    "set": 4
+   },
+   {
+    "form": "logchange",
+    "geo": "DE",
+    "group": "bundesbank",
+    "indicator_id": "bbk-orders-industry",
+    "question": "",
+    "sa": true,
+    "set": 4
+   },
+   {
+    "form": "logchange",
+    "geo": "DE",
+    "group": "bundesbank",
+    "indicator_id": "bbk-production",
+    "question": "",
+    "sa": true,
+    "set": 4
+   }
+  ],
+  "total": 487
+ },
+ "columns_per_variant": {
+  "L": {
+   "DE_C10": 25,
+   "DE_C11": 25,
+   "DE_C12": 25,
+   "DE_C13": 25,
+   "DE_C14": 25,
+   "DE_C15": 25,
+   "DE_C16": 25,
+   "DE_C17": 25,
+   "DE_C18": 25,
+   "DE_C19": 25,
+   "DE_C20": 25,
+   "DE_C21": 25,
+   "DE_C22": 25,
+   "DE_C23": 25,
+   "DE_C24": 25,
+   "DE_C25": 25,
+   "DE_C26": 25,
+   "DE_C27": 25,
+   "DE_C28": 25,
+   "DE_C29": 25,
+   "DE_C30": 25,
+   "DE_C31": 25,
+   "DE_C32": 25,
+   "DE_C33": 25
+  },
+  "L+I_all": {
+   "DE_C10": 5869,
+   "DE_C11": 5869,
+   "DE_C12": 5869,
+   "DE_C13": 5869,
+   "DE_C14": 5869,
+   "DE_C15": 5869,
+   "DE_C16": 5869,
+   "DE_C17": 5869,
+   "DE_C18": 5869,
+   "DE_C19": 5869,
+   "DE_C20": 5869,
+   "DE_C21": 5869,
+   "DE_C22": 5869,
+   "DE_C23": 5869,
+   "DE_C24": 5869,
+   "DE_C25": 5869,
+   "DE_C26": 5869,
+   "DE_C27": 5869,
+   "DE_C28": 5869,
+   "DE_C29": 5869,
+   "DE_C30": 5869,
+   "DE_C31": 5869,
+   "DE_C32": 5869,
+   "DE_C33": 5869
+  },
+  "L+I_tied": {
+   "DE_C10": 1261,
+   "DE_C11": 1261,
+   "DE_C12": 1081,
+   "DE_C13": 1261,
+   "DE_C14": 1261,
+   "DE_C15": 1177,
+   "DE_C16": 1261,
+   "DE_C17": 1261,
+   "DE_C18": 1261,
+   "DE_C19": 1069,
+   "DE_C20": 1273,
+   "DE_C21": 1081,
+   "DE_C22": 1261,
+   "DE_C23": 1261,
+   "DE_C24": 1261,
+   "DE_C25": 1261,
+   "DE_C26": 1261,
+   "DE_C27": 1273,
+   "DE_C28": 1273,
+   "DE_C29": 1273,
+   "DE_C30": 1165,
+   "DE_C31": 1261,
+   "DE_C32": 1261,
+   "DE_C33": 1165
+  },
+  "L+I_tied:placebo1": {
+   "DE_C10": 1261,
+   "DE_C11": 1261,
+   "DE_C12": 1081,
+   "DE_C13": 1261,
+   "DE_C14": 1261,
+   "DE_C15": 1177,
+   "DE_C16": 1261,
+   "DE_C17": 1261,
+   "DE_C18": 1261,
+   "DE_C19": 1069,
+   "DE_C20": 1273,
+   "DE_C21": 1081,
+   "DE_C22": 1261,
+   "DE_C23": 1261,
+   "DE_C24": 1261,
+   "DE_C25": 1261,
+   "DE_C26": 1261,
+   "DE_C27": 1273,
+   "DE_C28": 1273,
+   "DE_C29": 1273,
+   "DE_C30": 1165,
+   "DE_C31": 1261,
+   "DE_C32": 1261,
+   "DE_C33": 1165
+  },
+  "L+I_tied:placebo2": {
+   "DE_C10": 1261,
+   "DE_C11": 1261,
+   "DE_C12": 1081,
+   "DE_C13": 1261,
+   "DE_C14": 1261,
+   "DE_C15": 1177,
+   "DE_C16": 1261,
+   "DE_C17": 1261,
+   "DE_C18": 1261,
+   "DE_C19": 1069,
+   "DE_C20": 1273,
+   "DE_C21": 1081,
+   "DE_C22": 1261,
+   "DE_C23": 1261,
+   "DE_C24": 1261,
+   "DE_C25": 1261,
+   "DE_C26": 1261,
+   "DE_C27": 1273,
+   "DE_C28": 1273,
+   "DE_C29": 1273,
+   "DE_C30": 1165,
+   "DE_C31": 1261,
+   "DE_C32": 1261,
+   "DE_C33": 1165
+  },
+  "L+I_tied:shift24": {
+   "DE_C10": 1261,
+   "DE_C11": 1261,
+   "DE_C12": 1081,
+   "DE_C13": 1261,
+   "DE_C14": 1261,
+   "DE_C15": 1177,
+   "DE_C16": 1261,
+   "DE_C17": 1261,
+   "DE_C18": 1261,
+   "DE_C19": 1069,
+   "DE_C20": 1273,
+   "DE_C21": 1081,
+   "DE_C22": 1261,
+   "DE_C23": 1261,
+   "DE_C24": 1261,
+   "DE_C25": 1261,
+   "DE_C26": 1261,
+   "DE_C27": 1273,
+   "DE_C28": 1273,
+   "DE_C29": 1273,
+   "DE_C30": 1165,
+   "DE_C31": 1261,
+   "DE_C32": 1261,
+   "DE_C33": 1165
+  }
+ },
+ "data_report": {
+  "dropped_coverage": {
+   "FRAPROINDMISMEI": "4 months missing in 2000-01-01..2024-07-01 (first 2024-04-01, last 2024-07-01)",
+   "GBRPROINDMISMEI": "4 months missing in 2000-01-01..2024-07-01 (first 2024-04-01, last 2024-07-01)",
+   "ITAPROINDMISMEI": "4 months missing in 2000-01-01..2024-07-01 (first 2024-04-01, last 2024-07-01)",
+   "ecb:STS.M.DE.Y.CREG.PC0000.3.ABS": "19 months missing in 2000-01-01..2024-07-01 (first 2023-01-01, last 2024-07-01)",
+   "ecfin:INDU.DE.12.1.B.M": "247 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.DE.12.2.B.M": "247 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.DE.12.3.B.M": "247 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.DE.12.4.B.M": "247 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.DE.12.5.B.M": "247 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.DE.12.6.B.M": "248 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.DE.12.7.B.M": "247 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.DE.12.COF.B.M": "247 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.DE.21.1.B.M": "44 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2003-08-01)",
+   "ecfin:INDU.DE.21.2.B.M": "44 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2003-08-01)",
+   "ecfin:INDU.DE.21.3.B.M": "44 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2003-08-01)",
+   "ecfin:INDU.DE.21.4.B.M": "44 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2003-08-01)",
+   "ecfin:INDU.DE.21.5.B.M": "44 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2003-08-01)",
+   "ecfin:INDU.DE.21.6.B.M": "44 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2003-08-01)",
+   "ecfin:INDU.DE.21.7.B.M": "44 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2003-08-01)",
+   "ecfin:INDU.DE.21.COF.B.M": "44 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2003-08-01)",
+   "ecfin:INDU.DE.30.1.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.30.2.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.30.3.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.30.4.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.30.5.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.30.6.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.30.7.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.30.COF.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.33.1.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.33.2.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.33.3.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.33.4.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.33.5.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.33.6.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.33.7.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.DE.33.COF.B.M": "235 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2019-07-01)",
+   "ecfin:INDU.EA.10.7.B.M": "7 months missing in 2000-01-01..2024-07-01 (first 2000-02-01, last 2001-08-01)",
+   "ecfin:INDU.EA.11.7.B.M": "16 months missing in 2000-01-01..2024-07-01 (first 2000-02-01, last 2001-12-01)",
+   "ecfin:INDU.EA.12.1.B.M": "247 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.EA.12.2.B.M": "247 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.EA.12.3.B.M": "247 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.EA.12.4.B.M": "247 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.EA.12.5.B.M": "247 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.EA.12.6.B.M": "248 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.EA.12.7.B.M": "247 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.EA.12.COF.B.M": "247 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2024-07-01)",
+   "ecfin:INDU.EA.13.7.B.M": "20 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2002-05-01)",
+   "ecfin:INDU.EA.14.7.B.M": "29 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2002-05-01)",
+   "ecfin:INDU.EA.15.1.B.M": "1 months missing in 2000-01-01..2024-07-01 (first 2020-04-01, last 2020-04-01)",
+   "ecfin:INDU.EA.15.2.B.M": "1 months missing in 2000-01-01..2024-07-01 (first 2020-04-01, last 2020-04-01)",
+   "ecfin:INDU.EA.15.3.B.M": "1 months missing in 2000-01-01..2024-07-01 (first 2020-04-01, last 2020-04-01)",
+   "ecfin:INDU.EA.15.4.B.M": "1 months missing in 2000-01-01..2024-07-01 (first 2020-04-01, last 2020-04-01)",
+   "ecfin:INDU.EA.15.5.B.M": "1 months missing in 2000-01-01..2024-07-01 (first 2020-04-01, last 2020-04-01)",
+   "ecfin:INDU.EA.15.6.B.M": "1 months missing in 2000-01-01..2024-07-01 (first 2020-04-01, last 2020-04-01)",
+   "ecfin:INDU.EA.15.7.B.M": "30 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2020-04-01)",
+   "ecfin:INDU.EA.15.COF.B.M": "1 months missing in 2000-01-01..2024-07-01 (first 2020-04-01, last 2020-04-01)",
+   "ecfin:INDU.EA.16.7.B.M": "15 months missing in 2000-01-01..2024-07-01 (first 2000-02-01, last 2001-11-01)",
+   "ecfin:INDU.EA.17.7.B.M": "7 months missing in 2000-01-01..2024-07-01 (first 2000-02-01, last 2001-08-01)",
+   "ecfin:INDU.EA.18.7.B.M": "8 months missing in 2000-01-01..2024-07-01 (first 2000-02-01, last 2001-08-01)",
+   "ecfin:INDU.EA.19.7.B.M": "18 months missing in 2000-01-01..2024-07-01 (first 2000-02-01, last 2002-05-01)",
+   "ecfin:INDU.EA.21.1.B.M": "1 months missing in 2000-01-01..2024-07-01 (first 2002-03-01, last 2002-03-01)",
+   "ecfin:INDU.EA.21.2.B.M": "1 months missing in 2000-01-01..2024-07-01 (first 2002-06-01, last 2002-06-01)",
+   "ecfin:INDU.EA.21.3.B.M": "1 months missing in 2000-01-01..2024-07-01 (first 2003-08-01, last 2003-08-01)",
+   "ecfin:INDU.EA.21.4.B.M": "2 months missing in 2000-01-01..2024-07-01 (first 2002-08-01, last 2003-08-01)",
+   "ecfin:INDU.EA.21.5.B.M": "1 months missing in 2000-01-01..2024-07-01 (first 2001-11-01, last 2001-11-01)",
+   "ecfin:INDU.EA.21.6.B.M": "3 months missing in 2000-01-01..2024-07-01 (first 2000-07-01, last 2002-08-01)",
+   "ecfin:INDU.EA.21.7.B.M": "35 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2002-12-01)",
+   "ecfin:INDU.EA.21.COF.B.M": "4 months missing in 2000-01-01..2024-07-01 (first 2001-11-01, last 2003-08-01)",
+   "ecfin:INDU.EA.22.7.B.M": "7 months missing in 2000-01-01..2024-07-01 (first 2000-02-01, last 2001-08-01)",
+   "ecfin:INDU.EA.23.7.B.M": "14 months missing in 2000-01-01..2024-07-01 (first 2000-02-01, last 2001-11-01)",
+   "ecfin:INDU.EA.24.7.B.M": "7 months missing in 2000-01-01..2024-07-01 (first 2000-02-01, last 2001-08-01)",
+   "ecfin:INDU.EA.25.7.B.M": "7 months missing in 2000-01-01..2024-07-01 (first 2000-02-01, last 2001-08-01)",
+   "ecfin:INDU.EA.26.7.B.M": "18 months missing in 2000-01-01..2024-07-01 (first 2000-02-01, last 2002-03-01)",
+   "ecfin:INDU.EA.30.7.B.M": "24 months missing in 2000-01-01..2024-07-01 (first 2000-02-01, last 2002-12-01)",
+   "ecfin:INDU.EA.31.7.B.M": "16 months missing in 2000-01-01..2024-07-01 (first 2000-02-01, last 2001-12-01)",
+   "ecfin:INDU.EA.32.7.B.M": "8 months missing in 2000-01-01..2024-07-01 (first 2000-02-01, last 2002-02-01)",
+   "ecfin:INDU.EA.33.7.B.M": "33 months missing in 2000-01-01..2024-07-01 (first 2000-01-01, last 2002-12-01)"
+  },
+  "fred_backfill": {
+   "CHNLOLITOAASTSAM": {
+    "backfilled_periods": 341,
+    "first_vintage": "2018-07-19",
+    "last_period_first_vintage": "2018-05-01",
+    "max_lag_days": 48,
+    "new_periods": 101
+   },
+   "DEULOLITOAASTSAM": {
+    "backfilled_periods": 689,
+    "first_vintage": "2018-07-19",
+    "last_period_first_vintage": "2018-05-01",
+    "max_lag_days": 48,
+    "new_periods": 101
+   },
+   "DGORDER": {
+    "backfilled_periods": 497,
+    "first_vintage": "1999-08-06",
+    "last_period_first_vintage": "1999-06-01",
+    "max_lag_days": 30,
+    "new_periods": 327
+   },
+   "EXCHUS": {
+    "backfilled_periods": 200,
+    "first_vintage": "1997-10-03",
+    "last_period_first_vintage": "1997-09-01",
+    "max_lag_days": 7,
+    "new_periods": 349
+   },
+   "EXJPUS": {
+    "backfilled_periods": 317,
+    "first_vintage": "1997-07-03",
+    "last_period_first_vintage": "1997-06-01",
+    "max_lag_days": 7,
+    "new_periods": 352
+   },
+   "EXKOUS": {
+    "backfilled_periods": 197,
+    "first_vintage": "1997-10-03",
+    "last_period_first_vintage": "1997-09-01",
+    "max_lag_days": 7,
+    "new_periods": 349
+   },
+   "EXSZUS": {
+    "backfilled_periods": 317,
+    "first_vintage": "1997-07-03",
+    "last_period_first_vintage": "1997-06-01",
+    "max_lag_days": 7,
+    "new_periods": 352
+   },
+   "EXUSEU": {
+    "backfilled_periods": 0,
+    "first_vintage": "1999-02-03",
+    "last_period_first_vintage": "1999-01-01",
+    "max_lag_days": 7,
+    "new_periods": 333
+   },
+   "EXUSUK": {
+    "backfilled_periods": 317,
+    "first_vintage": "1997-07-03",
+    "last_period_first_vintage": "1997-06-01",
+    "max_lag_days": 7,
+    "new_periods": 352
+   },
+   "FRALOLITOAASTSAM": {
+    "backfilled_periods": 673,
+    "first_vintage": "2018-07-19",
+    "last_period_first_vintage": "2018-05-01",
+    "max_lag_days": 48,
+    "new_periods": 101
+   },
+   "FRAPROINDMISMEI": {
+    "backfilled_periods": 657,
+    "first_vintage": "2011-01-13",
+    "last_period_first_vintage": "2010-10-01",
+    "max_lag_days": 102,
+    "new_periods": 161
+   },
+   "GBRLOLITOAASTSAM": {
+    "backfilled_periods": 726,
+    "first_vintage": "2018-07-19",
+    "last_period_first_vintage": "2018-05-01",
+    "max_lag_days": 48,
+    "new_periods": 101
+   },
+   "GBRPROINDMISMEI": {
+    "backfilled_periods": 752,
+    "first_vintage": "2011-01-13",
+    "last_period_first_vintage": "2010-10-01",
+    "max_lag_days": 105,
+    "new_periods": 161
+   },
+   "IPB50001N": {
+    "backfilled_periods": 1152,
+    "first_vintage": "2015-02-20",
+    "last_period_first_vintage": "2015-01-01",
+    "max_lag_days": 20,
+    "new_periods": 141
+   },
+   "IPGMFN": {
+    "backfilled_periods": 516,
+    "first_vintage": "2015-02-20",
+    "last_period_first_vintage": "2015-01-01",
+    "max_lag_days": 20,
+    "new_periods": 141
+   },
+   "ITALOLITOAASTSAM": {
+    "backfilled_periods": 678,
+    "first_vintage": "2018-07-19",
+    "last_period_first_vintage": "2018-05-01",
+    "max_lag_days": 48,
+    "new_periods": 101
+   },
+   "ITAPROINDMISMEI": {
+    "backfilled_periods": 668,
+    "first_vintage": "2011-01-13",
+    "last_period_first_vintage": "2010-10-01",
+    "max_lag_days": 108,
+    "new_periods": 161
+   },
+   "NBDEBIS": {
+    "backfilled_periods": 240,
+    "first_vintage": "2014-02-20",
+    "last_period_first_vintage": "2014-01-01",
+    "max_lag_days": 24,
+    "new_periods": 153
+   },
+   "PALLFNFINDEXM": {
+    "backfilled_periods": 276,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PALUMUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PCOALAUUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PCOPPUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PCOTTINDUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PFOODINDEXM": {
+    "backfilled_periods": 288,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PINDUINDEXM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PIORECRUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PLEADUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PLOGSKUSDM": {
+    "backfilled_periods": 416,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 416,
+    "new_periods": 131
+   },
+   "PMAIZMTUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PMETAINDEXM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PNGASEUUSDM": {
+    "backfilled_periods": 360,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PNGASJPUSDM": {
+    "backfilled_periods": 276,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PNGASUSUSDM": {
+    "backfilled_periods": 288,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PNICKUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PNRGINDEXM": {
+    "backfilled_periods": 276,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "POILBREUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "POILDUBUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "POILWTIUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PPIACO": {
+    "backfilled_periods": 1006,
+    "first_vintage": "1996-12-13",
+    "last_period_first_vintage": "1996-11-01",
+    "max_lag_days": 20,
+    "new_periods": 359
+   },
+   "PPOILUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PRAWMINDEXM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PRUBBUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PSAWMALUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PSOYBUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PSUGAISAUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PTINUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PWHEAMTUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "PZINCUSDM": {
+    "backfilled_periods": 420,
+    "first_vintage": "2015-11-08",
+    "last_period_first_vintage": "2015-10-01",
+    "max_lag_days": 293,
+    "new_periods": 131
+   },
+   "RBXMBIS": {
+    "backfilled_periods": 240,
+    "first_vintage": "2014-02-20",
+    "last_period_first_vintage": "2014-01-01",
+    "max_lag_days": 24,
+    "new_periods": 153
+   },
+   "TOTALNSA": {
+    "backfilled_periods": 444,
+    "first_vintage": "2013-02-02",
+    "last_period_first_vintage": "2012-12-01",
+    "max_lag_days": 15,
+    "new_periods": 166
+   },
+   "UMTMNO": {
+    "backfilled_periods": 231,
+    "first_vintage": "2011-06-26",
+    "last_period_first_vintage": "2011-04-01",
+    "max_lag_days": 39,
+    "new_periods": 185
+   },
+   "USALOLITOAASTSAM": {
+    "backfilled_periods": 761,
+    "first_vintage": "2018-07-19",
+    "last_period_first_vintage": "2018-05-01",
+    "max_lag_days": 48,
+    "new_periods": 101
+   },
+   "WPU0561": {
+    "backfilled_periods": 817,
+    "first_vintage": "2015-03-15",
+    "last_period_first_vintage": "2015-02-01",
+    "max_lag_days": 18,
+    "new_periods": 140
+   },
+   "WPU101": {
+    "backfilled_periods": 1069,
+    "first_vintage": "2015-03-15",
+    "last_period_first_vintage": "2015-02-01",
+    "max_lag_days": 18,
+    "new_periods": 140
+   }
+  },
+  "fred_not_obtained": [
+   "SLRTCR03DEM661N",
+   "SLRTCR03EZM661N",
+   "SLRTCR03FRM661N",
+   "SLRTCR03GBM661N",
+   "SLRTCR03ITM661N"
+  ]
+ },
+ "divisions_without_own_de_survey": [
+  "12",
+  "21",
+  "30",
+  "33"
+ ],
+ "divisions_without_own_survey": [
+  "12",
+  "21"
+ ],
+ "fit_stats": [
+  {
+   "columns_max": 25,
+   "columns_min": 25,
+   "conv_warnings": 0,
+   "fits": 5568,
+   "nonzero_ind_mean": 0.0,
+   "nonzero_mean": 8.312141,
+   "seconds_mean": 0.040872,
+   "seconds_sum": 227.577,
+   "share_nonzero": 0.332486,
+   "variant": "L"
+  },
+  {
+   "columns_max": 5869,
+   "columns_min": 5869,
+   "conv_warnings": 0,
+   "fits": 5568,
+   "nonzero_ind_mean": 19.131286,
+   "nonzero_mean": 23.465158,
+   "seconds_mean": 5.53002,
+   "seconds_sum": 30791.153,
+   "share_nonzero": 0.003998,
+   "variant": "L+I_all"
+  },
+  {
+   "columns_max": 1273,
+   "columns_min": 1069,
+   "conv_warnings": 0,
+   "fits": 5568,
+   "nonzero_ind_mean": 13.963542,
+   "nonzero_mean": 19.751796,
+   "seconds_mean": 3.1438,
+   "seconds_sum": 17504.681,
+   "share_nonzero": 0.015946,
+   "variant": "L+I_tied"
+  },
+  {
+   "columns_max": 1273,
+   "columns_min": 1069,
+   "conv_warnings": 0,
+   "fits": 5568,
+   "nonzero_ind_mean": 16.842493,
+   "nonzero_mean": 23.268858,
+   "seconds_mean": 2.04708,
+   "seconds_sum": 11398.143,
+   "share_nonzero": 0.018837,
+   "variant": "L+I_tied:placebo1"
+  },
+  {
+   "columns_max": 1273,
+   "columns_min": 1069,
+   "conv_warnings": 0,
+   "fits": 5568,
+   "nonzero_ind_mean": 19.517421,
+   "nonzero_mean": 26.259519,
+   "seconds_mean": 1.874416,
+   "seconds_sum": 10436.748,
+   "share_nonzero": 0.021188,
+   "variant": "L+I_tied:placebo2"
+  },
+  {
+   "columns_max": 1273,
+   "columns_min": 1069,
+   "conv_warnings": 0,
+   "fits": 5568,
+   "nonzero_ind_mean": 15.043822,
+   "nonzero_mean": 20.892421,
+   "seconds_mean": 3.415898,
+   "seconds_sum": 19019.722,
+   "share_nonzero": 0.016892,
+   "variant": "L+I_tied:shift24"
+  }
+ ],
+ "gain_check": [
+  {
+   "below_every_control": true,
+   "gain_at_least_pct": false,
+   "gain_found": false,
+   "horizon": "1",
+   "interval_below_zero": false,
+   "mase_L": 0.799879,
+   "mase_controls_min": 0.931248,
+   "mase_ets": 0.812951,
+   "mase_tied": 0.817561,
+   "not_above_ets": false,
+   "pct_hi": 6.964479,
+   "pct_lo": -2.407671,
+   "pct_vs_L": 2.210623
+  },
+  {
+   "below_every_control": true,
+   "gain_at_least_pct": false,
+   "gain_found": false,
+   "horizon": "3",
+   "interval_below_zero": false,
+   "mase_L": 0.880581,
+   "mase_controls_min": 1.011579,
+   "mase_ets": 0.805443,
+   "mase_tied": 0.922514,
+   "not_above_ets": false,
+   "pct_hi": 9.61529,
+   "pct_lo": -0.301919,
+   "pct_vs_L": 4.76194
+  },
+  {
+   "below_every_control": true,
+   "gain_at_least_pct": false,
+   "gain_found": false,
+   "horizon": "6",
+   "interval_below_zero": false,
+   "mase_L": 1.078942,
+   "mase_controls_min": 1.150357,
+   "mase_ets": 0.946184,
+   "mase_tied": 1.063271,
+   "not_above_ets": false,
+   "pct_hi": 4.260233,
+   "pct_lo": -6.912273,
+   "pct_vs_L": -1.452428
+  },
+  {
+   "below_every_control": true,
+   "gain_at_least_pct": false,
+   "gain_found": false,
+   "horizon": "12",
+   "interval_below_zero": false,
+   "mase_L": 1.333384,
+   "mase_controls_min": 1.493627,
+   "mase_ets": 1.220674,
+   "mase_tied": 1.452772,
+   "not_above_ets": false,
+   "pct_hi": 18.036636,
+   "pct_lo": -0.16414,
+   "pct_vs_L": 8.953698
+  },
+  {
+   "below_every_control": true,
+   "gain_at_least_pct": false,
+   "gain_found": false,
+   "horizon": "all",
+   "interval_below_zero": false,
+   "mase_L": 1.023197,
+   "mase_controls_min": 1.147858,
+   "mase_ets": 0.946313,
+   "mase_tied": 1.064029,
+   "not_above_ets": false,
+   "pct_hi": 8.272033,
+   "pct_lo": 0.213543,
+   "pct_vs_L": 3.990714
+  }
+ ],
+ "headline": [
+  {
+   "horizon": "1",
+   "mase": 0.799879,
+   "method": "L",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.17652,
+   "series": 24
+  },
+  {
+   "horizon": "12",
+   "mase": 1.333384,
+   "method": "L",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.108141,
+   "series": 24
+  },
+  {
+   "horizon": "3",
+   "mase": 0.880581,
+   "method": "L",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.102819,
+   "series": 24
+  },
+  {
+   "horizon": "6",
+   "mase": 1.078942,
+   "method": "L",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.076872,
+   "series": 24
+  },
+  {
+   "horizon": "all",
+   "mase": 1.023197,
+   "method": "L",
+   "n": 5568,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.116088,
+   "series": 24
+  },
+  {
+   "horizon": "1",
+   "mase": 0.837096,
+   "method": "L+I_all",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.175615,
+   "series": 24
+  },
+  {
+   "horizon": "12",
+   "mase": 1.357262,
+   "method": "L+I_all",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.191709,
+   "series": 24
+  },
+  {
+   "horizon": "3",
+   "mase": 0.912726,
+   "method": "L+I_all",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.081115,
+   "series": 24
+  },
+  {
+   "horizon": "6",
+   "mase": 1.013313,
+   "method": "L+I_all",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.07518,
+   "series": 24
+  },
+  {
+   "horizon": "all",
+   "mase": 1.030099,
+   "method": "L+I_all",
+   "n": 5568,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.130905,
+   "series": 24
+  },
+  {
+   "horizon": "1",
+   "mase": 0.817561,
+   "method": "L+I_tied",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.148744,
+   "series": 24
+  },
+  {
+   "horizon": "12",
+   "mase": 1.452772,
+   "method": "L+I_tied",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": 0.030547,
+   "series": 24
+  },
+  {
+   "horizon": "3",
+   "mase": 0.922514,
+   "method": "L+I_tied",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.058975,
+   "series": 24
+  },
+  {
+   "horizon": "6",
+   "mase": 1.063271,
+   "method": "L+I_tied",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": 0.002774,
+   "series": 24
+  },
+  {
+   "horizon": "all",
+   "mase": 1.064029,
+   "method": "L+I_tied",
+   "n": 5568,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.0436,
+   "series": 24
+  },
+  {
+   "horizon": "1",
+   "mase": 0.93587,
+   "method": "L+I_tied:placebo1",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.240004,
+   "series": 24
+  },
+  {
+   "horizon": "12",
+   "mase": 1.493627,
+   "method": "L+I_tied:placebo1",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.08407,
+   "series": 24
+  },
+  {
+   "horizon": "3",
+   "mase": 1.011579,
+   "method": "L+I_tied:placebo1",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.126206,
+   "series": 24
+  },
+  {
+   "horizon": "6",
+   "mase": 1.150357,
+   "method": "L+I_tied:placebo1",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.035939,
+   "series": 24
+  },
+  {
+   "horizon": "all",
+   "mase": 1.147858,
+   "method": "L+I_tied:placebo1",
+   "n": 5568,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.121555,
+   "series": 24
+  },
+  {
+   "horizon": "1",
+   "mase": 0.960654,
+   "method": "L+I_tied:placebo2",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.246858,
+   "series": 24
+  },
+  {
+   "horizon": "12",
+   "mase": 1.553265,
+   "method": "L+I_tied:placebo2",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.079357,
+   "series": 24
+  },
+  {
+   "horizon": "3",
+   "mase": 1.014184,
+   "method": "L+I_tied:placebo2",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.105758,
+   "series": 24
+  },
+  {
+   "horizon": "6",
+   "mase": 1.201615,
+   "method": "L+I_tied:placebo2",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.036395,
+   "series": 24
+  },
+  {
+   "horizon": "all",
+   "mase": 1.182429,
+   "method": "L+I_tied:placebo2",
+   "n": 5568,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.117092,
+   "series": 24
+  },
+  {
+   "horizon": "1",
+   "mase": 0.931248,
+   "method": "L+I_tied:shift24",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.300295,
+   "series": 24
+  },
+  {
+   "horizon": "12",
+   "mase": 1.549897,
+   "method": "L+I_tied:shift24",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.293771,
+   "series": 24
+  },
+  {
+   "horizon": "3",
+   "mase": 1.028286,
+   "method": "L+I_tied:shift24",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.18076,
+   "series": 24
+  },
+  {
+   "horizon": "6",
+   "mase": 1.174216,
+   "method": "L+I_tied:shift24",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.233628,
+   "series": 24
+  },
+  {
+   "horizon": "all",
+   "mase": 1.170912,
+   "method": "L+I_tied:shift24",
+   "n": 5568,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.252114,
+   "series": 24
+  },
+  {
+   "horizon": "1",
+   "mase": 0.812951,
+   "method": "ets",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.118457,
+   "series": 24
+  },
+  {
+   "horizon": "12",
+   "mase": 1.220674,
+   "method": "ets",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.199774,
+   "series": 24
+  },
+  {
+   "horizon": "3",
+   "mase": 0.805443,
+   "method": "ets",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.124264,
+   "series": 24
+  },
+  {
+   "horizon": "6",
+   "mase": 0.946184,
+   "method": "ets",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.160533,
+   "series": 24
+  },
+  {
+   "horizon": "all",
+   "mase": 0.946313,
+   "method": "ets",
+   "n": 5568,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.150757,
+   "series": 24
+  },
+  {
+   "horizon": "1",
+   "mase": 0.756435,
+   "method": "sarima",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.131364,
+   "series": 24
+  },
+  {
+   "horizon": "12",
+   "mase": 1.173784,
+   "method": "sarima",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.187308,
+   "series": 24
+  },
+  {
+   "horizon": "3",
+   "mase": 0.801332,
+   "method": "sarima",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.113741,
+   "series": 24
+  },
+  {
+   "horizon": "6",
+   "mase": 0.915417,
+   "method": "sarima",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.143814,
+   "series": 24
+  },
+  {
+   "horizon": "all",
+   "mase": 0.911742,
+   "method": "sarima",
+   "n": 5568,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.144057,
+   "series": 24
+  },
+  {
+   "horizon": "1",
+   "mase": 1.16395,
+   "method": "snaive",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.283574,
+   "series": 24
+  },
+  {
+   "horizon": "12",
+   "mase": 1.673215,
+   "method": "snaive",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.578461,
+   "series": 24
+  },
+  {
+   "horizon": "3",
+   "mase": 1.183408,
+   "method": "snaive",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.317837,
+   "series": 24
+  },
+  {
+   "horizon": "6",
+   "mase": 1.174711,
+   "method": "snaive",
+   "n": 1392,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.292217,
+   "series": 24
+  },
+  {
+   "horizon": "all",
+   "mase": 1.298821,
+   "method": "snaive",
+   "n": 5568,
+   "origins": 58,
+   "regime": "all",
+   "scaled_bias": -0.368022,
+   "series": 24
+  }
+ ],
+ "kind": "rq1_de_leading",
+ "mig_of": {
+  "10": "CNDU",
+  "11": "CNDU",
+  "12": "CNDU",
+  "13": "INTM",
+  "14": "CNDU",
+  "15": "CNDU",
+  "16": "INTM",
+  "17": "INTM",
+  "18": "CNDU",
+  "19": null,
+  "20": "INTM",
+  "21": "CNDU",
+  "22": "INTM",
+  "23": "INTM",
+  "24": "INTM",
+  "25": "INTM",
+  "26": "INVE",
+  "27": "INVE",
+  "28": "INVE",
+  "29": "INVE",
+  "30": "INVE",
+  "31": "CDUR",
+  "32": "CNDU",
+  "33": "INVE"
+ },
+ "origins": [
+  "2010-04-01",
+  "2010-07-01",
+  "2010-10-01",
+  "2011-01-01",
+  "2011-04-01",
+  "2011-07-01",
+  "2011-10-01",
+  "2012-01-01",
+  "2012-04-01",
+  "2012-07-01",
+  "2012-10-01",
+  "2013-01-01",
+  "2013-04-01",
+  "2013-07-01",
+  "2013-10-01",
+  "2014-01-01",
+  "2014-04-01",
+  "2014-07-01",
+  "2014-10-01",
+  "2015-01-01",
+  "2015-04-01",
+  "2015-07-01",
+  "2015-10-01",
+  "2016-01-01",
+  "2016-04-01",
+  "2016-07-01",
+  "2016-10-01",
+  "2017-01-01",
+  "2017-04-01",
+  "2017-07-01",
+  "2017-10-01",
+  "2018-01-01",
+  "2018-04-01",
+  "2018-07-01",
+  "2018-10-01",
+  "2019-01-01",
+  "2019-04-01",
+  "2019-07-01",
+  "2019-10-01",
+  "2020-01-01",
+  "2020-04-01",
+  "2020-07-01",
+  "2020-10-01",
+  "2021-01-01",
+  "2021-04-01",
+  "2021-07-01",
+  "2021-10-01",
+  "2022-01-01",
+  "2022-04-01",
+  "2022-07-01",
+  "2022-10-01",
+  "2023-01-01",
+  "2023-04-01",
+  "2023-07-01",
+  "2023-10-01",
+  "2024-01-01",
+  "2024-04-01",
+  "2024-07-01"
+ ],
+ "protocol": null,
+ "pseudo_origins_dropped_missing_feature": [
+  "2002-01-01",
+  "2002-02-01",
+  "2002-03-01",
+  "2002-04-01",
+  "2002-05-01",
+  "2002-06-01",
+  "2002-07-01",
+  "2002-08-01",
+  "2002-09-01",
+  "2002-10-01",
+  "2002-11-01",
+  "2002-12-01",
+  "2003-01-01",
+  "2003-02-01",
+  "2003-03-01",
+  "2003-04-01",
+  "2003-05-01",
+  "2003-06-01",
+  "2003-07-01",
+  "2003-08-01",
+  "2003-09-01",
+  "2003-10-01",
+  "2003-11-01",
+  "2003-12-01"
+ ],
+ "pseudo_origins_used": [
+  "2004-01-01",
+  "2024-07-01",
+  247
+ ],
+ "reference_check": {
+  "matched": 5568,
+  "max_abs_diff_s_m": 0.0,
+  "max_abs_diff_snaive": 0.0,
+  "max_abs_diff_y": 0.0,
+  "points": 5568
+ },
+ "series": [
+  "DE_C10",
+  "DE_C11",
+  "DE_C12",
+  "DE_C13",
+  "DE_C14",
+  "DE_C15",
+  "DE_C16",
+  "DE_C17",
+  "DE_C18",
+  "DE_C19",
+  "DE_C20",
+  "DE_C21",
+  "DE_C22",
+  "DE_C23",
+  "DE_C24",
+  "DE_C25",
+  "DE_C26",
+  "DE_C27",
+  "DE_C28",
+  "DE_C29",
+  "DE_C30",
+  "DE_C31",
+  "DE_C32",
+  "DE_C33"
+ ],
+ "timing_probe": {
+  "columns": 5844,
+  "cutoff": "2017-09-01 00:00:00+00:00",
+  "identical": true,
+  "late_rows_moved": 575139,
+  "origin": "2017-07-01",
+  "rows": 37
+ },
+ "timing_seconds": {
+  "features": 50.3,
+  "fits": 15248.6
+ }
+}

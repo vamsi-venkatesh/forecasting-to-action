@@ -1,0 +1,133 @@
+{
+ "config": {
+  "kind": "rq1_early_cost2",
+  "name": "rq1_early_cost2",
+  "params": {
+   "adaptive": {
+    "alpha_bounds": [
+     0.5,
+     0.999
+    ],
+    "errors": "all own past log errors known at the order date",
+    "gamma": 0.05,
+    "min_errors": 12
+   },
+   "backlog": false,
+   "band_pool": 24,
+   "bootstrap": {
+    "block": 12,
+    "n_boot": 2000,
+    "seed": 0
+   },
+   "dm_lags": 1,
+   "forecast_file_sha256": "8619a9304ff2d01ab639b94479ceeef900349f0b074e9e4750b6cc8960955ba3",
+   "forecast_run": "runs/rq1_early-a5fc20b6e0c6",
+   "holding_cost": 1.0,
+   "issue_day": 8,
+   "k": 2,
+   "matched_fill_rate": 0.99,
+   "min_order": 0,
+   "order_cost": 0.0,
+   "pack_size": 1,
+   "pair": "A",
+   "qr": {
+    "max_iter": 5000,
+    "models": [
+     "M0",
+     "M1"
+    ],
+    "signal": "GASREGW",
+    "solver": "statsmodels QuantReg",
+    "train_start": "2006-01-01",
+    "weekly": true
+   },
+   "reference_cost_run": "runs/rq1_early_cost-cbab464b6907",
+   "review_period": 1,
+   "shock_window": [
+    "2020-03-01",
+    "2021-06-01"
+   ],
+   "shortage_to_holding": 10,
+   "sim_months": [
+    "2016-01-01",
+    "2025-09-01"
+   ],
+   "sources": {
+    "M0": "M0",
+    "M1": "M1",
+    "ets": "ets",
+    "snaive": "snaive"
+   },
+   "start_stock_trail": 28,
+   "target": "RSGASSN",
+   "target_source": "us_retail_alfred",
+   "targets": [
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.975
+   ]
+  },
+  "protocol": "docs/forecast/thesis/PROTOCOL.md section 15.8 (commit 2b2d845)",
+  "seed": 0
+ },
+ "config_sha256": "3d9227d4d1a146434a6cfea806363933fc9cc1c46416f56a9a91109de669d308",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "rq1_early_cost2",
+ "git": {
+  "commit": "2b2d8458f4cb971ebccad4bdad23f3a09cd6f753",
+  "dirty_forecast_worker": true
+ },
+ "inputs": {
+  "<THESIS_DATA_DIR>/early_signals_20261119/alfred_GASREGW/raw/GASREGW.p00.json": "0598a0760c0ef59bb92c88705284ef1c8b1dea2aee3e30b9b9ad2e3a6e3933b0",
+  "<THESIS_DATA_DIR>/runs/rq1_early-a5fc20b6e0c6/forecasts_dev.csv": "8619a9304ff2d01ab639b94479ceeef900349f0b074e9e4750b6cc8960955ba3",
+  "<THESIS_DATA_DIR>/runs/rq1_early-a5fc20b6e0c6/manifest.json": "11269336ab9b0dc76fa1662bb853b4b12a75f56399457a992bbd004d64056bfd",
+  "<THESIS_DATA_DIR>/runs/rq1_early_cost-cbab464b6907/manifest.json": "a3b83cbecc9b4f643061c4dc47e762080c13fbfc3492c996dfd87bc5efa28a5a",
+  "<THESIS_DATA_DIR>/runs/rq1_early_cost-cbab464b6907/metrics.csv": "cfa92612c0ca9a75cc38611af7da24feb7bb82990a7f0fed1d6b5da4892118fd",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSAFSNA.p00.json": "091cdcd6f967d90c0bfae7cb41ed32dc4c49bb46073fbf7cb86eacf72119b020",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSCCASN.p00.json": "26c2b755c643dbff3eb9fb0f8988affbe5ca665fbb83a32f1243a491d88a8f15",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSDBSN.p00.json": "f8dc60b94e8256b9480d9b1fa777bcfef99c4195473ce741005f39ef8af64a2e",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSEASN.p00.json": "1a9dc57ff3ee0a064a1839c55802bb5243a29f909e5d845513c878cabe139b2c",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSFHFSN.p00.json": "f080854520420641677f5c9c702324e99a0b4f4dbc1339a17f3c50670d9b4e2f",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSFSDPN.p00.json": "36027bc41151fd8c66a80c406a4305b4e470083ad677a7f0d121bd4203a0ce54",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSGASSN.p00.json": "3f59c34fff23705e90dd62d8ae7d8ee66daf37d83c3c13f65f809601e05287ff",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSGMSN.p00.json": "657371711ea40daa5ceb69a2ba2b144b4eb1ac883b99dc5f4c96fff656c08abc",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSHPCSN.p00.json": "9b527987711b7bacb4a80c01d2a8abbe1c6e535a5bd44a75395914e9ada87637",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSMVPDN.p00.json": "74599d98e6e54a178f993620cc1292f94134262101ed334cd827afb169b14ea8",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSNSRN.p00.json": "8aee02346138b2127e6fc29fa8d44f70500ec3808b5c4e37218c343f1e214594",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSSGHBMSN.p00.json": "52a924861dd7ea481299f6493d75507e8d51c4d6640ecbee5d09d64ab5ec063b",
+  "<THESIS_DATA_DIR>/us_retail_alfred/raw/RSXFSN.p00.json": "2ea6df949719297f27cbfa96c81a2f2dc91271da2fc38783b9a41f67b55f7abe"
+ },
+ "outputs": {
+  "alpha_updates.csv": "37ed43b350bf693c8b2c5346987e8194e6c979b925873385faeec01f8bc0c5e6",
+  "comparison_10_11.csv": "00240dd22c649bc2330d4f75d48254771625dc505bf7248ab2fc97c9e5c87188",
+  "matched_fill.csv": "c2151d2321a47bc143e5b11811192d57a540cef38f47a7f2166dce5c1c1f1783",
+  "metrics.csv": "ec5065d5599982c49bb167c51b8aa59665e809ff9747195273517b5935928ff7",
+  "monthly.csv": "b30f285a60f3f65f827947dc9db7abb823123989d6d69ffbccd683cd747c5dd7",
+  "qr_fits.csv": "e00b1c40b4ecb7bad3c731c96815e69d838f155fe2bb0ab2d581b9e26cd9dffc",
+  "resolved_config.json": "5bac57199075ff1bb989364a6adc929b314df6a6333aed113f8d498ca4bd7eec",
+  "revision_by_year.csv": "3ee63b73ac1e338af77682569e8734fe643ac520271b76d05ed551d7d19ff1b2",
+  "summary.json": "5bf3033429c764aa665b22e1f8566fb3d7352a4956dac10a931397e1d01a39bb"
+ },
+ "peak_rss_mb": 195.2,
+ "run": {
+  "status": "exploratory follow-up (PROTOCOL 15.8); no pass or fail verdict; the 15.7 verdict stands"
+ },
+ "started_utc": "2026-11-19T22:09:45+00:00",
+ "wall_seconds": 12.34
+}

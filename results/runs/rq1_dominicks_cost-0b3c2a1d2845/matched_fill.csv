@@ -1,0 +1,6 @@
+source,fill_target,stock_at_fill,status,segment,fill_min,fill_max
+H,0.99,,not reached,,0.7522665535,0.9746383297
+H+P,0.99,,not reached,,0.8802685462,0.9693885383
+H+Pchain,0.99,,not reached,,0.8904166738,0.977944162
+ets,0.99,,not reached,,0.7460121099,0.9750829341
+seasonal_naive_52,0.99,21749.23494,interpolated,0.95..0.975,0.8594342813,0.9915190749

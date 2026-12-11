@@ -1,0 +1,58 @@
+{
+ "items": 1958,
+ "categories": 42,
+ "weeks": [
+  "2026-10-26",
+  "2026-11-02",
+  "2026-11-09",
+  "2026-11-16",
+  "2026-11-23",
+  "2026-11-30",
+  "2026-12-07",
+  "2026-12-14",
+  "2026-12-21",
+  "2026-12-28"
+ ],
+ "driver": "H+P",
+ "factor_table_columns": [
+  "p:log_price",
+  "p:dlog_4",
+  "p:dlog_13",
+  "p:dlog_52",
+  "p:log_rel_category",
+  "p:weeks_since_change"
+ ],
+ "price_rows_last_target_week": "2026-10-26",
+ "price_from_weeks_up_to": "2026-10-19",
+ "rows": {
+  "item": 19580,
+  "category": 420
+ },
+ "points_missing": 0,
+ "sealed_forecast_driver_sha256": "eeecc9f261677b1c21c19e567231c2db156675e28ad073ec16774d1efd5737e6",
+ "scale_runs": {
+  "items": {
+   "seconds": 226.93,
+   "rule": "scale-rule-3",
+   "calibration": "v3",
+   "selected": {
+    "smooth": "r3_fast",
+    "erratic": "r3_fast",
+    "intermittent": "r3_slow",
+    "lumpy": "r3_slow"
+   }
+  },
+  "categories": {
+   "seconds": 17.18,
+   "rule": "scale-rule-3",
+   "calibration": "v3",
+   "selected": {
+    "smooth": "r3_fast",
+    "erratic": "r3_fast"
+   }
+  }
+ },
+ "categories_note": "category totals: history forecast H (no own price)",
+ "first_seal_untouched": "iowa_ops_seal-b89b64284d5f (sha256 2a955950c7deac87b88a7407891c815a783c509e83561c4b018d11714199336f)",
+ "label": "post hoc, exploratory, second attempt"
+}

@@ -1,0 +1,31 @@
+{
+ "caveat": "STATED INPUTS, NOT DATA: costs, lead times and the starting stock are assumptions; the national series RSGASSN (latest vintage, US $ million per month) stands in for a fuel retailer's monthly demand.",
+ "forecast_file_sha256": "8619a9304ff2d01ab639b94479ceeef900349f0b074e9e4750b6cc8960955ba3",
+ "forecast_run": "<THESIS_DATA_DIR>/runs/rq1_early-a5fc20b6e0c6",
+ "max_conservation_error_units": 0.0,
+ "orders_from_forecasts": {
+  "L1": 116,
+  "L2": 115
+ },
+ "pool_size_first_last": {
+  "L1": [
+   23,
+   24
+  ],
+  "L2": [
+   22,
+   24
+  ]
+ },
+ "simulated_months": [
+  "2016-01-01",
+  "2025-09-01",
+  117
+ ],
+ "starting_stock": {
+  "L1": 41532.0,
+  "L2": 83063.0
+ },
+ "starting_stock_rule": "rq3.py: ceil(mean of the latest-vintage demand of the 28 months ending at the first simulated month 2016-01-01 x window W = L), the same for every source",
+ "verdict": "not shown that M1 lowers cost"
+}

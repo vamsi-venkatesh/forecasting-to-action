@@ -1,0 +1,19 @@
+run,method,group,n,series,msse,rmsse
+rq1_t1_m5-e647ea176a8d,ets,event_day=0,202820,1000,0.698828,0.763221
+rq1_t1_m5-e647ea176a8d,lgbm:H,event_day=0,202820,1000,0.710553,0.774346
+rq1_t1_m5-e647ea176a8d,lgbm:H+E,event_day=0,202820,1000,0.708805,0.773866
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S,event_day=0,202820,1000,0.706828,0.773426
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S+P_last,event_day=0,202820,1000,0.706916,0.773495
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S+P_real (planned-price scenario / oracle),event_day=0,202820,1000,0.706883,0.773468
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S~shift14,event_day=0,202820,1000,0.709900,0.774202
+rq1_t1_m5-e647ea176a8d,lgbm:H+S,event_day=0,202820,1000,0.709253,0.774203
+rq1_t1_m5-e647ea176a8d,seasonal_naive_7,event_day=0,202820,1000,1.212080,1.016147
+rq1_t1_m5-e647ea176a8d,ets,event_day=1,20984,1000,0.724777,0.722931
+rq1_t1_m5-e647ea176a8d,lgbm:H,event_day=1,20984,1000,0.688372,0.722085
+rq1_t1_m5-e647ea176a8d,lgbm:H+E,event_day=1,20984,1000,0.684149,0.718114
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S,event_day=1,20984,1000,0.683370,0.718093
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S+P_last,event_day=1,20984,1000,0.683039,0.717866
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S+P_real (planned-price scenario / oracle),event_day=1,20984,1000,0.682999,0.717834
+rq1_t1_m5-e647ea176a8d,lgbm:H+E+S~shift14,event_day=1,20984,1000,0.688838,0.722364
+rq1_t1_m5-e647ea176a8d,lgbm:H+S,event_day=1,20984,1000,0.686432,0.721982
+rq1_t1_m5-e647ea176a8d,seasonal_naive_7,event_day=1,20984,1000,1.225473,0.979867

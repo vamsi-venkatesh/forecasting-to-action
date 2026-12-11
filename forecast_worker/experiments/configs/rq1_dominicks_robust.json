@@ -1,0 +1,73 @@
+{
+ "name": "rq1_dominicks_robust",
+ "kind": "rq1_dominicks",
+ "protocol": "docs/forecast/thesis/PROTOCOL.md section 16.5 (commit f140f0e); robustness readings added after the Part A result of run rq1_dominicks-958f2a5a1120",
+ "_note": "Dominick's Finer Foods (Kilts Center for Marketing, University of Chicago Booth School of Business), academic research use, acknowledgement required. param_sets = the four param sets of configs/rq2_inner_validation.json. Robustness mode: same series, weeks, models, parameter choice, scales and bootstrap as Part A; H and H+P refit in this run.",
+ "seed": 0,
+ "params": {
+  "categories": [
+   "che",
+   "sna",
+   "sdr",
+   "bjc",
+   "ana",
+   "fre"
+  ],
+  "train_start": [
+   1992,
+   9
+  ],
+  "first_target": [
+   1995,
+   12
+  ],
+  "windows": 6,
+  "horizon": 8,
+  "n_series": 300,
+  "min_valid_share": 0.8,
+  "regular_price_weeks": 12,
+  "price_outlier_factor": 5,
+  "price_outlier_min_stores": 3,
+  "shift_weeks": 26,
+  "exchange_seeds": [
+   1,
+   2,
+   3
+  ],
+  "inner_weeks": 8,
+  "param_sets": {
+   "product": {},
+   "deeper": {
+    "num_leaves": 31,
+    "n_estimators": 300,
+    "min_child_samples": 20
+   },
+   "shallow": {
+    "num_leaves": 7,
+    "n_estimators": 400,
+    "learning_rate": 0.03
+   },
+   "fast": {
+    "learning_rate": 0.1,
+    "n_estimators": 100,
+    "min_child_samples": 5
+   }
+  },
+  "test": {
+   "lags": 7,
+   "block": 8,
+   "n_boot": 2000,
+   "seed": 0
+  },
+  "workers": 8,
+  "mode": "robustness",
+  "variants": [
+   "H",
+   "H+P",
+   "H+D",
+   "H+Pchain",
+   "H+Pcut"
+  ],
+  "part_a_pooled_H": 0.785423094
+ }
+}

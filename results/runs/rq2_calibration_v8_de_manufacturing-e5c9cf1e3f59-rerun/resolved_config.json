@@ -1,0 +1,72 @@
+{
+ "dataset": {
+  "id": "de_manufacturing",
+  "subset": {}
+ },
+ "frequency": "monthly",
+ "gap": 1,
+ "hierarchy": false,
+ "horizons": [
+  1,
+  3,
+  6,
+  12
+ ],
+ "kind": "calibration_v8",
+ "metrics": [
+  "mae",
+  "mase",
+  "rmsse",
+  "scaled_bias",
+  "skill_mase_vs_snaive",
+  "coverage_80"
+ ],
+ "models": [
+  "naive",
+  "seasonal_naive_12",
+  "ets"
+ ],
+ "name": "rq2_calibration_v8_de_manufacturing",
+ "origins": {
+  "count": 96,
+  "last": "2023-07-01",
+  "spacing": 1
+ },
+ "params": {
+  "gamma": 0.05,
+  "half_life": 12,
+  "n_boot": 2000,
+  "n_jobs": 1,
+  "note": "P5c: candidates and rule fixed in docs/forecast/RANGE_CALIBRATION_2026-11-13.md section 2 before this run",
+  "origins_note": "last origin 2023-07 so every target is <= 2024-08: no development target overlaps the product holdout (2024-09 .. 2026-08)",
+  "regimes": [
+   {
+    "rule": "by TARGET month, fixed before any P1 run: shock = 2020-03..2021-06 (pandemic collapse and rebound), calm = 2016-01..2019-12; other targets = 'other'",
+    "type": "target_window",
+    "windows": {
+     "calm": [
+      "2016-01-01",
+      "2019-12-01"
+     ],
+     "shock": [
+      "2020-03-01",
+      "2021-06-01"
+     ]
+    }
+   },
+   {
+    "last_obs": 36,
+    "rule": "per series: sd of monthly log changes over the last 36 observations available at the FIRST scored origin; terciles across the set",
+    "type": "volatility_terciles"
+   }
+  ],
+  "selection_model": "ets",
+  "warmup_origins": 24,
+  "window": 36
+ },
+ "reserved": {
+  "periods": 12,
+  "start": "2025-09-01"
+ },
+ "seed": 20261112
+}

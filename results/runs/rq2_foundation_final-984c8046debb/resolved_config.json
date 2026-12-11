@@ -1,0 +1,49 @@
+{
+ "dataset": {
+  "id": "m4_monthly",
+  "subset": {
+   "n_series": 300,
+   "seed": 20261112
+  }
+ },
+ "frequency": "monthly",
+ "gap": 0,
+ "hierarchy": false,
+ "horizons": [
+  1,
+  3,
+  6,
+  12
+ ],
+ "kind": "foundation",
+ "metrics": [
+  "mae",
+  "mase",
+  "rmsse",
+  "scaled_bias",
+  "skill_mase_vs_snaive",
+  "coverage_80"
+ ],
+ "models": [
+  "seasonal_naive_12",
+  "ets",
+  "chronos_bolt",
+  "chronos2"
+ ],
+ "name": "rq2_foundation_final",
+ "origins": {
+  "count": 3,
+  "spacing": 3
+ },
+ "params": {
+  "context": 512,
+  "n_boot": 2000,
+  "n_jobs": 4,
+  "training_overlap_note": "Hugging Face model card amazon/chronos-2 (rev 29ec3766, read 2026-11-12), 'Training data': 'Subset of Chronos Datasets (excluding test portion of datasets that overlap with GIFT-Eval)' and 'Subset of GIFT-Eval Pretrain'. The Chronos Datasets collection (autogluon/chronos_datasets) has m4_monthly and m5 configurations; GIFT-Eval Pretrain has m5. Which subsets were used is not stated on the card, so M4 monthly and M5 values (including those scored here) may have been seen in training. Chronos-Bolt is tagged with the same chronos_datasets collection. Zero-shot scores on M4/M5 are therefore not clean out-of-sample evidence."
+ },
+ "reserved": {
+  "periods": 18,
+  "start": "2018-07-01"
+ },
+ "seed": 20261112
+}

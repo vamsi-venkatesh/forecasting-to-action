@@ -1,0 +1,20 @@
+{
+ "baselines": {
+  "fill": {
+   "fixed": 2.75,
+   "spreadsheet": 1.25
+  },
+  "lowest_cost": {
+   "fixed": 4.0,
+   "spreadsheet": 3.0
+  }
+ },
+ "driver": {
+  "fill": 0.85,
+  "lowest_cost": 0.99
+ },
+ "recorded_system": {
+  "fill": 0.85,
+  "lowest_cost": 0.99
+ }
+}

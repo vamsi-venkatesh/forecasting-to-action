@@ -1,0 +1,22 @@
+{
+ "name": "iowa_ops_posthoc_inactive",
+ "protocol": "docs/forecast/thesis/PROTOCOL_IOWA_OPS.md addition D7 (commit 2d38611); post hoc, exploratory",
+ "base_config": "configs/iowa_ops.json",
+ "forecasts_run": "iowa_ops_forecasts-c230a810976b",
+ "inactive_weeks": 26,
+ "rule": "system only: a recorded forecast (yhat, every horizon 1-3) at origin o is set to 0 when the item has no week with demand > 0 in the 26 weeks o-25 .. o (weeks without a row count as 0; the D6.2 definition of forecast_worker.guards); forecasts that were missing stay missing",
+ "choices_on_ambiguous_points": {
+  "order_level_of_an_inactive_item": "unchanged existing year-1 code path (value.system_levels): point forecast 0 plus the tau-quantile of the item's past two-week errors, floored at 0. D7 names only the forecast; the product's extra 'no order at an inactive decision' (value.run_window) is not applied. The count of inactive decisions with an order level above 0 is reported.",
+  "error_pool": "window_errors of the changed forecasts (D7)",
+  "ranges_of_changed_forecasts": "lo_80 and hi_80 set to missing where the rule applies (guards.apply: 'range not available'); coverage is computed on the rest and its n is reported",
+  "origins": "the rule is applied to every origin of the forecast file; each period uses its decisions t = -1 .. T-1 (origins start-1 .. end) as in the recorded runs",
+  "system_grid": "section 4 grid tau 0.50-0.99 for both selections (the D3 extended grid is not used)",
+  "selection_fill": "smallest tau with tuning-year fill rate >= 0.95 (section 4 rule)",
+  "selection_lowest_cost": "tau with the lowest tuning-year total cost on the section 4 grid",
+  "baselines": "recorded settings, not re-chosen: fill rule fixed 2.75 / spreadsheet 1.25 (iowa_ops_chosen.json); lowest tuning-year cost fixed 4.0 / spreadsheet 3.0 (RESULTS_IOWA_OPS.md section 12b)",
+  "comparisons": "the section 5 test (confirm: DM-HLN lags 1, block bootstrap block 2, n_boot 2000, seed 20261117, Holm over the two) in every period: system with the rule at the fill-rule tau vs spreadsheet 1.25 and fixed 2.75; system with the rule at the lowest-cost tau vs spreadsheet 3.0 and fixed 4.0",
+  "rule_off_check": "every period is also run with the rule off; the run stops unless the rule-off system and the baselines equal the recorded curve.csv rows (and, for year 1 and year 2, the recorded comparisons.csv and accuracy.csv)"
+ },
+ "baseline_settings": {"fill": {"spreadsheet": 1.25, "fixed": 2.75}, "lowest_cost": {"spreadsheet": 3.0, "fixed": 4.0}},
+ "recorded_runs": {"tuning": "iowa_ops_tuning-6c62b7f214c1", "year1": "iowa_ops_year1-7a649569aca2", "year2": "iowa_ops_year2-882a69fe11a7"}
+}

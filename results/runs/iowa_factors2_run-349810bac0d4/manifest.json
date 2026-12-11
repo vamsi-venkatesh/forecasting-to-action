@@ -1,0 +1,98 @@
+{
+ "config": {
+  "amendment": "D11.1 (commit 6a06293)",
+  "block": 8,
+  "config": {
+   "base_config": "configs/iowa_ops.json",
+   "forecasts_run": "iowa_ops_forecasts-c230a810976b",
+   "label": "post hoc, exploratory, second attempt",
+   "min_free_gb": 1.2,
+   "min_start_gb": 3.0,
+   "n_boot": 2000,
+   "name": "iowa_factors2",
+   "protocol": "docs/forecast/thesis/PROTOCOL_IOWA_OPS.md addition D11 Part A (commit 16c7b87)",
+   "seed": 20261118
+  },
+  "driver_spec": {
+   "p": "real"
+  },
+  "protocol": "PROTOCOL_IOWA_OPS.md addition D11 Part A (commit 16c7b87)",
+  "selected": {
+   "driver": "H+P",
+   "passed": [
+    "P",
+    "W1+P"
+   ],
+   "selection_run": "iowa_factors2_select-96d04201be58"
+  },
+  "selected_sha256": "3a3e9a12a8782341d250ee45ca72b558b37bb39e22f620106f6dad69cf7063ed",
+  "stage": "factors2_run",
+  "system": {
+   "answers": {
+    "missing_weeks": "zero",
+    "quantity_columns": {
+     "qty": "units"
+    }
+   },
+   "frequency": "weekly",
+   "gap": 0,
+   "holdout": 8,
+   "horizon": 3
+  },
+  "warmup": "2022-11-07"
+ },
+ "config_sha256": "349810bac0d41e5ade45070ccd79a2760103db1d9246adfc11411a46d906617c",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "iowa_factors2_run",
+ "git": {
+  "commit": "fcc44cd0aec2e8ec078507a01096d3a0493a96d1",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<REPO>/forecast_worker/experiments/configs/iowa_factors2.json": "c85d89e8bae3133432296e5dbc2002e3274022e36e731d150c953172b5089820",
+  "<REPO>/forecast_worker/experiments/configs/iowa_factors2_selected.json": "3a3e9a12a8782341d250ee45ca72b558b37bb39e22f620106f6dad69cf7063ed",
+  "<REPO>/forecast_worker/experiments/configs/iowa_ops_chosen.json": "416d369870f96df90cb0fc240a5e1d0818cf59ae6b16269287e07e151c54e11a",
+  "<REPO>/forecast_worker/experiments/configs/iowa_ops_posthoc_inactive.json": "078affb1a4b515e4e7b8fde5028ed41829a7682edc4657057cd7f87cbd3f10f2",
+  "<IOWA_DATA_DIR>/derived/item_attributes.parquet": "8f35b38107a8849947e543494a6c0ff075a952b1a1fa3b46ca9f2e8067ca749a",
+  "<IOWA_DATA_DIR>/derived/item_cost_history.parquet": "a7f53772c7f5fbbf4020bf0a1ec2a378de0d1ac6ecc022a8a3895a127649f8a9",
+  "<IOWA_DATA_DIR>/derived/warehouse_weekly_item.parquet": "d42cda3627405b1c086fa6fc26d748b85ef71aa6914acf2c47b028d824c2b603",
+  "<IOWA_DATA_DIR>/derived/weekly_store_item.parquet": "17b6718d70c234b2e7d2ffe5b6955c56ad61f9876230b46408ec2aa5d37af5a3",
+  "<THESIS_DATA_DIR>/runs/iowa_ops_forecasts-c230a810976b/system_forecasts.parquet": "ac6e6bb9e8586fbd21530da87c2406eed7c0b55d0e9ff64dbb80250769b63deb",
+  "<THESIS_DATA_DIR>/runs/iowa_ops_tuning-6c62b7f214c1/manifest.json": "72daca48d06da0bb476c8629ee3f719a7cd64968f8c571fbafb3419612ffa0ab",
+  "<THESIS_DATA_DIR>/runs/iowa_ops_year1-7a649569aca2/manifest.json": "3b4242873338130c7e1321bbfd42df8832e8afefd92ea1f6c475aa56ae210e2a",
+  "<THESIS_DATA_DIR>/runs/iowa_ops_year2-882a69fe11a7/manifest.json": "3b2c9bf7b9522b687ffd85042769c6c1afbdbaa95e94d6bf3a589157ce2e62bc"
+ },
+ "outputs": {
+  "accuracy.csv": "058c82903f538434c8621e6d15d696995d21830451bc34e4929d6c77ecf3e81d",
+  "blocks.json": "379d24ea6a109b62bb2d5af050483e12ad4bf84d6b35bcc4da78c3899e9ddf20",
+  "comparisons.csv": "56256fb504d54eb46af9cd5c722845abd703228e06821dd04ba821ca0335f8cb",
+  "driver_forecasts.parquet": "8848fbe3d2497af29870275c0d9d53d5aa32354f6d2ac98a49307920fe22d221",
+  "live_chosen_driver.json": "392d839c579382e1e268d0bfebd3bfb94f045613d64a1304aa0bc91997fe1b6f",
+  "recorded_rows_check.json": "b917f1f7151183fd17f2ebabf08ea8cdfed3d7fc6a75bf37e0dd1e3c28701b82",
+  "rows.csv": "5ec2d39624f03b0c57774332a7d0cf157a58b5f5d97edbb37a1231c9aac23f6d",
+  "selection.json": "6161019efe3ec360eb23eaeaee0e33c407da25717c51735e96fb8c571b16a9c6",
+  "tuning_curve_driver.csv": "0e5e51a2b6ba03c7a574311bc0537229e37216e8fa2a6d0c9f3b61247fcd3654",
+  "year2_curve_driver_d3_grid.csv": "5c6fe4b345bcdb54f0ed8ea52a3321b2f5868b62e4b4d364ba2bba41ec3db0b4"
+ },
+ "peak_rss_mb": 1489.0,
+ "run": {
+  "label": "post hoc, exploratory, second attempt",
+  "scale_seconds_sum": 4169.9
+ },
+ "started_utc": "2026-11-18T21:18:19+00:00",
+ "wall_seconds": 4198.61
+}

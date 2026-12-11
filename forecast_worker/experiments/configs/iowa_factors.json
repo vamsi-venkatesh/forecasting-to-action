@@ -1,0 +1,8 @@
+{
+ "name": "iowa_factors",
+ "protocol": "docs/forecast/thesis/PROTOCOL_IOWA_OPS.md addition D9 (commit 125b7ed)",
+ "forecasts_run": "iowa_ops_forecasts-c230a810976b",
+ "base_config": "configs/iowa_ops.json",
+ "n_boot": 2000,
+ "seed": 20261117
+}

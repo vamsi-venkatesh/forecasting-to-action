@@ -1,0 +1,5 @@
+horizon,a,b,dev_origins,dev_pooled_mean_d,dev_single_origin_q05,dev_single_origin_median,dev_single_origin_q95,dev_share_origins_d_gt_0,final_origins,final_mean_d,final_percentile_among_dev_origins,final_inside_dev_5_95
+1,lgbm:realtime,lgbm:history,35,-0.0613005,-1.27548,0.0129975,0.785427,0.514286,1,-0.00471091,0.428571,True
+3,lgbm:realtime,lgbm:history,35,-0.00562161,-0.386037,0.00883952,0.441874,0.514286,1,-0.165126,0.142857,True
+6,lgbm:realtime,lgbm:history,35,0.216126,-0.325661,0.0245923,1.32187,0.571429,1,-0.0082177,0.428571,True
+12,lgbm:realtime,lgbm:history,35,0.315649,-0.546417,0.0052413,2.39791,0.514286,1,-0.0882792,0.371429,True

@@ -1,0 +1,99 @@
+{
+ "kind": "rq1_early",
+ "name": "rq1_early",
+ "params": {
+  "alpha": 0.05,
+  "assumed_target_release_before_first_vintage": "period month end + 16 days (US targets only: months whose first stored row is the first ALFRED vintage)",
+  "bootstrap": {
+   "block": 12,
+   "n_boot": 2000,
+   "seed": 0
+  },
+  "dev_months": {
+   "DE": [
+    "2012-01-01",
+    "2025-09-01"
+   ],
+   "US": [
+    "2014-01-01",
+    "2025-09-01"
+   ]
+  },
+  "ets": "statsforecast AutoETS(season_length=12) on the target history 2005-01 .. L as known at the issue date",
+  "history_start": "2005-01-01",
+  "k": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "pairs": {
+   "A": {
+    "issue_day": 8,
+    "signal": "GASREGW",
+    "target": "RSGASSN",
+    "target_source": "us_retail_alfred",
+    "weekly": true
+   },
+   "B1": {
+    "issue_day": 8,
+    "signal": "TOTALNSA",
+    "target": "RSMVPDN",
+    "target_source": "us_retail_alfred",
+    "weekly": false
+   },
+   "B2": {
+    "issue_day": 8,
+    "signal": "TRENDS",
+    "target": "RSMVPDN",
+    "target_source": "us_retail_alfred",
+    "weekly": false
+   },
+   "C": {
+    "issue_day": 15,
+    "signal": "TOLL",
+    "target": "bbk-production",
+    "target_source": "de_indicators_bbkrt",
+    "units_to_latest_vintage": true,
+    "weekly": false
+   }
+  },
+  "placebo_seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": {
+   "A": "US",
+   "B1": "US",
+   "B2": "US",
+   "C": "DE"
+  },
+  "scale": "mean |y_t - y_(t-12)| over the target history 2005-01 .. L as known at the issue date",
+  "second_reading": [
+   "2025-10-01",
+   "2026-09-01"
+  ],
+  "shifts_months": [
+   7,
+   13,
+   17,
+   23,
+   29
+  ],
+  "shock_window": [
+   "2020-03-01",
+   "2021-06-01"
+  ],
+  "train_start": "2006-01-01"
+ },
+ "protocol": "docs/forecast/thesis/PROTOCOL.md section 15 (commit 118d8ed)",
+ "seed": 0
+}

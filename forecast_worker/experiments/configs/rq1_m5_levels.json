@@ -1,0 +1,92 @@
+{
+ "name": "rq1_m5_levels",
+ "kind": "rq1_m5_levels",
+ "protocol": "docs/forecast/thesis/PROTOCOL.md section 18 (commit 23cbb44) and 18.5.1 (commit 5d5dcfa)",
+ "_note": "P13: events and SNAP by M5 hierarchy level 1-9 (154 nodes summed from all 30,490 item x store series). Same 8 origins as rq1_t1_m5 (28 days apart, last window ends 2016-05-22). Development only.",
+ "dataset": {
+  "id": "m5_levels"
+ },
+ "frequency": "daily",
+ "horizons": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28
+ ],
+ "origins": {
+  "count": 8,
+  "spacing": 28
+ },
+ "gap": 0,
+ "models": [
+  "seasonal_naive",
+  "ets",
+  "arima"
+ ],
+ "seed": 20261120,
+ "hierarchy": false,
+ "params": {
+  "train_days": 730,
+  "workers": 8,
+  "n_boot": 2000,
+  "lgbm_grid": {
+   "lag_sets": {
+    "product": [
+     1,
+     2,
+     3,
+     7,
+     14
+    ],
+    "weekly": [
+     1,
+     7,
+     14,
+     21,
+     28
+    ]
+   },
+   "transforms": [
+    "none",
+    "log1p"
+   ],
+   "param_sets": {
+    "product": {},
+    "shallow": {
+     "num_leaves": 7,
+     "n_estimators": 400,
+     "learning_rate": 0.03
+    }
+   },
+   "inner_windows": 3,
+   "inner_step": 7
+  },
+  "random_event_seeds": [
+   20261120
+  ]
+ }
+}

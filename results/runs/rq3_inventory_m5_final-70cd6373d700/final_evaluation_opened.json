@@ -1,0 +1,16 @@
+{
+ "config_sha256": "70cd6373d7004d6551a3f6869f3b402a66f0cdbb11210125b919c1d36624edf8",
+ "dataset": "m5",
+ "event": "final evaluation opened",
+ "git": {
+  "commit": "256e652524b854f343fc53b6a1fb2121c10c9fbf",
+  "dirty_forecast_worker": false
+ },
+ "opened_utc": "2026-11-13T16:09:06+00:00",
+ "output_dir": "<THESIS_DATA_DIR>/runs/rq3_inventory_m5_final-70cd6373d700",
+ "reserved": {
+  "periods": 28,
+  "start": "2016-05-23"
+ },
+ "sha256": "d03262281ab432a4cd12d12a821ddfc88b3d8c2728711f1006302c423ed32d9e"
+}

@@ -1,0 +1,16 @@
+{
+ "config_sha256": "55601e343fb1e2d726a732534e69ca878cf705167ecf00add443ef8ff86a705b",
+ "dataset": "de_manufacturing",
+ "event": "final evaluation opened",
+ "git": {
+  "commit": "043d0d73b1ff10b51960bf91aebf30f001090bcf",
+  "dirty_forecast_worker": false
+ },
+ "opened_utc": "2026-11-13T16:22:20+00:00",
+ "output_dir": "<THESIS_DATA_DIR>/runs/rq2_calibration_v8_de_manufacturing_final-55601e343fb1",
+ "reserved": {
+  "periods": 12,
+  "start": "2025-09-01"
+ },
+ "sha256": "3fa5de3ca51afb7c6ff93059d4797e84e31c45881bbce87b74fef7a70d01aefd"
+}

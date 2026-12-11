@@ -1,0 +1,11 @@
+{
+ "name": "iowa_factors2",
+ "protocol": "docs/forecast/thesis/PROTOCOL_IOWA_OPS.md addition D11 Part A (commit 16c7b87)",
+ "label": "post hoc, exploratory, second attempt",
+ "forecasts_run": "iowa_ops_forecasts-c230a810976b",
+ "base_config": "configs/iowa_ops.json",
+ "n_boot": 2000,
+ "seed": 20261118,
+ "min_start_gb": 3.0,
+ "min_free_gb": 1.2
+}

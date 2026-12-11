@@ -63,4 +63,3 @@ def run(data: Path, out: Path, params: dict) -> dict:
     (out / "context_reads.json").write_text(json.dumps(doc, indent=1) + "\n")
     counts = {s: sum(m["status"] == s for m in messages) for s in ("included", "excluded", "duplicate", "unreadable")}
     return {"outputs": ["context_reads.json"], "summary": {"cutoff": doc["cutoff"], **counts}}
-

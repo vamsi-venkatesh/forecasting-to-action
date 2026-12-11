@@ -1,0 +1,8 @@
+{
+ "name": "iowa_leading",
+ "protocol": "docs/forecast/thesis/PROTOCOL_IOWA_OPS.md addition D11 Part B (commit 16c7b87)",
+ "label": "post hoc, exploratory, second attempt",
+ "n_boot": 2000,
+ "seed": 20261118,
+ "min_free_mb": 300
+}

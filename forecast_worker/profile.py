@@ -17,13 +17,17 @@ from collections import Counter, defaultdict
 from datetime import date, timedelta
 from pathlib import Path
 
-PROFILE_VERSION = "profile-2"          # v2: daily or weekly periods; a mapping to confirm for any dataset
+PROFILE_VERSION = "profile-3"          # v2: daily or weekly periods; a mapping to confirm for any dataset
 QTY_COLUMNS = ("qty", "quantity", "units", "menge")
 NOT_A_TARGET = {"returned", "source_revision", "instant", "yr", "mnth", "season", "holiday", "weekday", "workingday"}
 
 
 def _sha(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    digest = hashlib.sha256()
+    with path.open("rb") as fh:                               # D5.3: in parts
+        for part in iter(lambda: fh.read(1024 * 1024), b""):
+            digest.update(part)
+    return digest.hexdigest()
 
 
 def _rows(path: Path) -> tuple[list[str], list[dict[str, str]]]:
@@ -43,15 +47,14 @@ def profile(data_dir: Path, *, sales_glob: str = "sales_*.csv", inventory: str =
     if not sales_files:
         raise SystemExit(f"no sales files matching {sales_glob} in {data_dir}")
     inputs = {p.name: _sha(p) for p in sales_files}
-    files, questions, all_rows = [], [], []
+    files, questions, all_rows = [], [], []          # D5.3: all_rows keeps only the first 200 rows (the target check)
     schemas = {}
-    for p in sales_files:
-        cols, rows = _rows(p)
+    for p in sales_files:                             # headers first; the rows are read once, in parts, below
+        with p.open(newline="", encoding="utf-8") as fh:
+            cols = list(csv.DictReader(fh).fieldnames or [])
         qty_cols = [c for c in cols if c.lower() in QTY_COLUMNS]
         schemas[p.name] = cols
-        files.append({"file": p.name, "rows": len(rows), "columns": cols, "quantity_column": qty_cols[0] if len(qty_cols) == 1 else None})
-        for r in rows:
-            all_rows.append((p.name, qty_cols[0] if len(qty_cols) == 1 else None, r))
+        files.append({"file": p.name, "rows": 0, "columns": cols, "quantity_column": qty_cols[0] if len(qty_cols) == 1 else None})
     # a column present in one export and a similar one in another: a mapping to confirm, never assumed
     names = [set(c) for c in schemas.values()]
     renamed = []
@@ -66,32 +69,46 @@ def profile(data_dir: Path, *, sales_glob: str = "sales_*.csv", inventory: str =
                               "evidence": {"columns": {f: [c for c in schemas[f] if c.lower() in QTY_COLUMNS] for f in schemas}}})
     # keys and duplicates
     date_col = "week_start" if all("week_start" in c for c in schemas.values()) else "period_start"
-    keys = Counter((r.get("series_id"), r.get(date_col)) for _, _, r in all_rows)
+    keys, units = Counter(), Counter()
+    by: dict[str, dict[date, dict]] = defaultdict(dict)
+    unparsed = 0
+    for f in files:                                   # one pass over every row, file by file, in file order
+        fname, qcol = f["file"], f["quantity_column"]
+        with (data_dir / fname).open(newline="", encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                f["rows"] += 1
+                if len(all_rows) < 200:
+                    all_rows.append((fname, qcol, r))
+                keys[(r.get("series_id"), r.get(date_col))] += 1
+                units[r.get("unit")] += 1
+                # per series: coverage, missing weeks (no row) vs zero weeks (row with 0), returns
+                try:
+                    wk = date.fromisoformat(r[date_col])
+                    v = float(r[qcol]) if qcol else None
+                    q = (int(v) if v.is_integer() else v) if v is not None else None   # decimals are quantities too (kg, hours)
+                except (KeyError, ValueError, TypeError):
+                    unparsed += 1
+                    continue
+                by[r["series_id"]][wk] = {"qty": q, "returned": int(r.get("returned") or 0), "file": fname}
     duplicates = sorted([{"series_id": k[0], date_col: k[1], "rows": n} for k, n in keys.items() if n > 1],
                         key=lambda d: (d["series_id"], d[date_col]))
-    units = Counter(r.get("unit") for _, _, r in all_rows)
+    del keys
     if len(units) > 1:
         questions.append({"id": "Q-units", "blocks": ["prepare", "train"],
                           "question": f"Rows use more than one unit ({', '.join(f'{u}: {n}' for u, n in units.items())}).",
                           "evidence": {"units": dict(units)}})
-    # per series: coverage, missing weeks (no row) vs zero weeks (row with 0), returns
-    by: dict[str, dict[date, dict]] = defaultdict(dict)
-    unparsed = 0
-    for fname, qcol, r in all_rows:
-        try:
-            wk = date.fromisoformat(r[date_col])
-            v = float(r[qcol]) if qcol else None
-            q = (int(v) if v.is_integer() else v) if v is not None else None      # decimals are quantities too (kg, hours)
-        except (KeyError, ValueError, TypeError):
-            unparsed += 1
-            continue
-        by[r["series_id"]][wk] = {"qty": q, "returned": int(r.get("returned") or 0), "file": fname}
     last_week = max(w for s in by.values() for w in s)
     # the period is measured from the data: the most common gap between consecutive dates of a series
     gaps = Counter((b - a).days for s_ in by.values() for a, b in zip(sorted(s_), sorted(s_)[1:]))
     step_days = gaps.most_common(1)[0][0] if gaps else 7
-    frequency = {7: "weekly", 1: "daily"}.get(step_days)
-    season, per_year = (52, 104) if step_days == 7 else (7, 14)
+    monthly = bool(by) and all(w.day == 1 for rows in by.values() for w in rows) and step_days >= 28
+    frequency = "monthly" if monthly else {7: "weekly", 1: "daily"}.get(step_days)
+    season, per_year = (12, 24) if monthly else (52, 104) if step_days == 7 else (7, 14)
+    def advance(day, count=1):
+        if not monthly:
+            return day + timedelta(days=step_days * count)
+        index = day.year * 12 + day.month - 1 + count
+        return date(index // 12, index % 12 + 1, 1)
     stock = _inventory(data_dir / inventory) if (data_dir / inventory).exists() else {}
     if stock:
         inputs[inventory] = _sha(data_dir / inventory)
@@ -99,7 +116,8 @@ def profile(data_dir: Path, *, sales_glob: str = "sales_*.csv", inventory: str =
     for sid in sorted(by):
         weeks = by[sid]
         first = min(weeks)
-        expected = [first + timedelta(days=step_days * i) for i in range((last_week - first).days // step_days + 1)]
+        count = (last_week.year - first.year) * 12 + last_week.month - first.month if monthly else (last_week - first).days // step_days
+        expected = [advance(first, i) for i in range(count + 1)]
         missing = [w.isoformat() for w in expected if w not in weeks]
         zeros = [w.isoformat() for w, v in weeks.items() if v["qty"] == 0]
         censored = [w.isoformat() for w in sorted(weeks) if stock.get((sid, w)) == 0]
@@ -114,10 +132,13 @@ def profile(data_dir: Path, *, sales_glob: str = "sales_*.csv", inventory: str =
     short = [s["series_id"] for s in series if not s["history_ok_for_52w_seasonality"]]
     # a series that stops while another starts in the very next period: possibly one product under a new id
     last_all = max(date.fromisoformat(x["last_week"]) for x in series)
+    # D5.3: series indexed by first period (the pairwise scan took minutes for 16,156 series); same pairs, same order
+    starts: dict[date, list] = defaultdict(list)
+    for b in series:
+        starts[date.fromisoformat(b["first_week"])].append(b)
     handovers = [{"ended": a["series_id"], "last": a["last_week"], "started": b["series_id"], "first": b["first_week"]}
-                 for a in series for b in series
-                 if a is not b and date.fromisoformat(a["last_week"]) < last_all
-                 and date.fromisoformat(b["first_week"]) == date.fromisoformat(a["last_week"]) + timedelta(days=step_days)]
+                 for a in series if date.fromisoformat(a["last_week"]) < last_all
+                 for b in starts.get(advance(date.fromisoformat(a["last_week"])), ()) if a is not b]
     if handovers:
         questions.append({"id": "Q-series-continuity", "blocks": [],
                           "question": f"{len(handovers)} series stop exactly when another starts. Is each pair one product "
@@ -187,4 +208,3 @@ if __name__ == "__main__":
     Path(sys.argv[2]).write_text(json.dumps(result, indent=1) + "\n")
     print(json.dumps({k: result[k] for k in ("profile_version", "inputs_sha256", "series_count", "unparsed_rows")}
                      | {"duplicates": len(result["duplicate_keys"]), "questions": [q["id"] for q in result["questions"]]}))
-

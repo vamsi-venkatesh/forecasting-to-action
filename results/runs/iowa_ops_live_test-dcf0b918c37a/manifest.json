@@ -1,0 +1,50 @@
+{
+ "config": {
+  "end": "2026-11-23",
+  "protocol": "PROTOCOL_IOWA_OPS.md addition D3",
+  "settings": {
+   "fixed": 4.5,
+   "spreadsheet": 3.5,
+   "system": 0.99
+  },
+  "stage": "live_test",
+  "weekly": "<THESIS_DATA_DIR>/iowa_live_20261210/derived/weekly_store_item.parquet"
+ },
+ "config_sha256": "dcf0b918c37a177b3704d3f9b318617c7e48b5875dba959a722d4c6c38d84ad8",
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "iowa_ops_live_test",
+ "git": {
+  "commit": "2c6cd64c29530462387b89caaa85e65a2bfbf1d0",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<REPO>/forecast_worker/experiments/configs/iowa_ops_live_chosen.json": "d0583acbff6969e749b90ea4f63a1cf31f9f57c7de66727397f7a272c2ed22b7",
+  "<IOWA_DATA_DIR>/derived/item_attributes.parquet": "8f35b38107a8849947e543494a6c0ff075a952b1a1fa3b46ca9f2e8067ca749a",
+  "<THESIS_DATA_DIR>/iowa_live_20261210/derived/weekly_store_item.parquet": "4ab8db5e6ac4f6195611cc69a3d493ac837d03e0261dfe98c1d8c19cb38db843",
+  "<THESIS_DATA_DIR>/runs/iowa_ops_forecasts-c230a810976b/system_forecasts.parquet": "ac6e6bb9e8586fbd21530da87c2406eed7c0b55d0e9ff64dbb80250769b63deb"
+ },
+ "outputs": {
+  "live_comparisons.csv": "0dd16a826fb4920c85f59e57c6d431e09a6bf474d07ecf3c9a6123ba3d699781",
+  "live_comparisons_driver.csv": "beaf5ca9345bda5f039fc3414a5f2f08ccbc384e7fa904655130c15f23de1deb",
+  "live_info.json": "cd369b6a36ebf0ef6ec68cd42d1ab05d022f5f6533953d86f5fae7f311dd922d",
+  "live_results.csv": "1d2ce686292b8497683862d2b69912cbf600dc64b770f64dbd59b5ddc302ce90",
+  "live_results_driver.csv": "06f999a359eaf6af637cbcea85a40c5ea714052d28f2f80965f1f433065f2cda"
+ },
+ "peak_rss_mb": 3839.8,
+ "started_utc": "2026-12-10T17:34:54+00:00",
+ "wall_seconds": 265.66
+}

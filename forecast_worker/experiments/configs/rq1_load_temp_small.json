@@ -1,0 +1,37 @@
+{
+ "kind": "rq1_load_temp",
+ "protocol": "docs/forecast/thesis/PROTOCOL.md section 21 (commit aa4cb0e)",
+ "dataset": {
+  "id": "gefcom2012_load"
+ },
+ "frequency": "daily",
+ "horizons": [
+  1
+ ],
+ "gap": 0,
+ "models": [
+  "seasonal_naive"
+ ],
+ "seed": 0,
+ "hierarchy": false,
+ "name": "rq1_load_temp_small",
+ "_note": "PROTOCOL \u00a721.10 step 4 small check: zones 1, 9, 18; scored days 2006-01-01..2006-03-31; warm-up from 2005-01-01. Read for faults only; no figure is a result.",
+ "origins": {
+  "count": 90,
+  "spacing": 1,
+  "last": "2006-03-30"
+ },
+ "params": {
+  "zones": [
+   1,
+   9,
+   18
+  ],
+  "score_start": "2006-01-01",
+  "score_end": "2006-03-31",
+  "perm_seed": 20261121,
+  "sim_seed": 20261122,
+  "n_boot": 2000,
+  "workers": 8
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "chosen": {
+  "fixed": 2.75,
+  "spreadsheet": 1.25,
+  "system": 0.85
+ },
+ "fill_rates": {
+  "fixed": 0.9517439524698651,
+  "spreadsheet": 0.95164629423526,
+  "system": 0.9510066936822061
+ },
+ "rule": "smallest setting with tuning-year fill rate >= 0.95"
+}

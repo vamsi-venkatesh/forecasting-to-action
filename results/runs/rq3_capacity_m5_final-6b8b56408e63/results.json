@@ -1,0 +1,123 @@
+{
+ "base_level": 1.5,
+ "capacity_rule": {
+  "_rule": "C = round(level x D), D = sum of the items' 28-day mean sales visible at the window's first decision; O = round(0.5 x C), hard cap; overtime 2 per unit",
+  "base_level": 1.5,
+  "levels": [
+   2.0,
+   1.5,
+   1.25
+  ],
+  "overtime_cost": 2.0,
+  "overtime_fraction": 0.5
+ },
+ "capacity_used": [
+  {
+   "D_units_per_day": 320.35714285714283,
+   "level": 2.0,
+   "overtime_capacity": 320.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 641.0,
+   "window": "w1"
+  },
+  {
+   "D_units_per_day": 320.35714285714283,
+   "level": 1.5,
+   "overtime_capacity": 240.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 481.0,
+   "window": "w1"
+  },
+  {
+   "D_units_per_day": 320.35714285714283,
+   "level": 1.25,
+   "overtime_capacity": 200.0,
+   "overtime_cost": 2.0,
+   "receive_capacity": 400.0,
+   "window": "w1"
+  }
+ ],
+ "caveat": "STATED SIMULATION INPUTS: M5 records no stock, costs, lead times, pack sizes, budgets or storage; every such value here is an assumption set in the config. Observed M5 sales are censored by stockouts and are used as demand ONLY under that caveat: a policy cannot sell more than the historical sales path, and sales lost in history are invisible. All savings are simulated savings on development data.",
+ "item_rule": "P3a rule (selling since before the training window, random.Random(seed).sample) applied to the earliest window's training start; the same items in every window",
+ "kind": "rq3_capacity",
+ "max_conservation_error_units": 0.0,
+ "ordering_checks_by_level": {
+  "1.25": {
+   "w1": {
+    "cheapest_deployable": "quantile_cycle|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": false
+   }
+  },
+  "1.5": {
+   "w1": {
+    "cheapest_deployable": "quantile_cycle|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": false
+   }
+  },
+  "2": {
+   "w1": {
+    "cheapest_deployable": "quantile_cycle|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": false
+   }
+  },
+  "none": {
+   "w1": {
+    "cheapest_deployable": "quantile_cycle|lgbm_tuned",
+    "every_point_lt_fixed_rule": true,
+    "point_lgbm_lt_ets_lt_snaive": true,
+    "point_lt_quantile_every_source": true,
+    "quantile_lgbm_lt_ets_lt_snaive": true,
+    "quantile_snaive_gt_fixed_rule": false
+   }
+  }
+ },
+ "series": 300,
+ "series_eligible_in_earliest_window": 855,
+ "stated_inputs": {
+  "base": {
+   "lead_time": 7,
+   "shortage_to_holding": 10
+  },
+  "holding_cost": 1.0,
+  "order_cost": 5.0,
+  "review_period": 7,
+  "safety_k": 1.0
+ },
+ "violations_capacity_periods": 0,
+ "window_spacing_days": 105,
+ "windows": [
+  {
+   "decision_origins": [
+    "2016-05-23",
+    "2016-05-30"
+   ],
+   "forecast_cutoffs": [
+    "2016-03-09",
+    "2016-05-30",
+    83
+   ],
+   "last_target": "2016-06-19",
+   "lgbm_chosen": {
+    "lags": "weekly",
+    "params": "shallow",
+    "transform": "log1p"
+   },
+   "sim_end": "2016-06-05",
+   "sim_start": "2016-05-23",
+   "train_start": "2014-03-10",
+   "window": "w1"
+  }
+ ]
+}

@@ -1,0 +1,492 @@
+{
+ "accuracy_window": [
+  {
+   "mase_window": 0.43271,
+   "n": 3600,
+   "pinball_tau_scaled": 0.134147,
+   "scaled_bias_window": -0.048213,
+   "share_le_q_tau": 0.844722,
+   "source": "ets_ana7"
+  },
+  {
+   "mase_window": 0.544642,
+   "n": 3600,
+   "pinball_tau_scaled": 0.134407,
+   "scaled_bias_window": -0.16089,
+   "share_le_q_tau": 0.852778,
+   "source": "lgbm_tuned"
+  },
+  {
+   "mase_window": 0.566458,
+   "n": 3600,
+   "pinball_tau_scaled": 0.141984,
+   "scaled_bias_window": -0.016689,
+   "share_le_q_tau": 0.895556,
+   "source": "snaive7"
+  }
+ ],
+ "base": {
+  "lead_time": 7,
+  "shortage_to_holding": 10.0
+ },
+ "base_table": [
+  {
+   "avg_inventory_units": 4880.833333,
+   "cycle_service_level": 0.932778,
+   "demand_units": 29677.0,
+   "expedite_cost": 0.0,
+   "fill_rate": 0.962732,
+   "holding_cost": 409990.0,
+   "items": 300,
+   "items_below_target_service": 56,
+   "lead_time": 7,
+   "ordering_cost": 8455.0,
+   "policy": "fixed_rule",
+   "shortage_cost": 11060.0,
+   "shortage_to_holding": 10.0,
+   "shortage_units": 1106.0,
+   "total_cost": 429505.0,
+   "units_cut_budget": 0.0,
+   "units_cut_storage": 0.0,
+   "variant": "all",
+   "violations_budget_reviews": 0,
+   "violations_negative_stock": 0,
+   "violations_storage_periods": 0
+  },
+  {
+   "avg_inventory_units": 1473.190476,
+   "cycle_service_level": 0.9925,
+   "demand_units": 29677.0,
+   "expedite_cost": 0.0,
+   "fill_rate": 0.9938,
+   "holding_cost": 123748.0,
+   "items": 300,
+   "items_below_target_service": 0,
+   "lead_time": 7,
+   "ordering_cost": 13945.0,
+   "policy": "oracle_perfect_foresight",
+   "shortage_cost": 1840.0,
+   "shortage_to_holding": 10.0,
+   "shortage_units": 184.0,
+   "total_cost": 139533.0,
+   "units_cut_budget": 0.0,
+   "units_cut_storage": 0.0,
+   "variant": "all",
+   "violations_budget_reviews": 0,
+   "violations_negative_stock": 0,
+   "violations_storage_periods": 0
+  },
+  {
+   "avg_inventory_units": 3627.559524,
+   "cycle_service_level": 0.883889,
+   "demand_units": 29677.0,
+   "expedite_cost": 0.0,
+   "fill_rate": 0.91886,
+   "holding_cost": 304715.0,
+   "items": 300,
+   "items_below_target_service": 126,
+   "lead_time": 7,
+   "ordering_cost": 9770.0,
+   "policy": "point|snaive7",
+   "shortage_cost": 24080.0,
+   "shortage_to_holding": 10.0,
+   "shortage_units": 2408.0,
+   "total_cost": 338565.0,
+   "units_cut_budget": 0.0,
+   "units_cut_storage": 0.0,
+   "variant": "all",
+   "violations_budget_reviews": 0,
+   "violations_negative_stock": 0,
+   "violations_storage_periods": 0
+  },
+  {
+   "avg_inventory_units": 5122.809524,
+   "cycle_service_level": 0.946389,
+   "demand_units": 29677.0,
+   "expedite_cost": 0.0,
+   "fill_rate": 0.969404,
+   "holding_cost": 430316.0,
+   "items": 300,
+   "items_below_target_service": 46,
+   "lead_time": 7,
+   "ordering_cost": 10310.0,
+   "policy": "quantile|snaive7",
+   "shortage_cost": 9080.0,
+   "shortage_to_holding": 10.0,
+   "shortage_units": 908.0,
+   "total_cost": 449706.0,
+   "units_cut_budget": 0.0,
+   "units_cut_storage": 0.0,
+   "variant": "all",
+   "violations_budget_reviews": 0,
+   "violations_negative_stock": 0,
+   "violations_storage_periods": 0
+  },
+  {
+   "avg_inventory_units": 3018.440476,
+   "cycle_service_level": 0.822222,
+   "demand_units": 29677.0,
+   "expedite_cost": 0.0,
+   "fill_rate": 0.882333,
+   "holding_cost": 253549.0,
+   "items": 300,
+   "items_below_target_service": 202,
+   "lead_time": 7,
+   "ordering_cost": 9640.0,
+   "policy": "quantile_cycle|snaive7",
+   "shortage_cost": 34920.0,
+   "shortage_to_holding": 10.0,
+   "shortage_units": 3492.0,
+   "total_cost": 298109.0,
+   "units_cut_budget": 0.0,
+   "units_cut_storage": 0.0,
+   "variant": "all",
+   "violations_budget_reviews": 0,
+   "violations_negative_stock": 0,
+   "violations_storage_periods": 0
+  },
+  {
+   "avg_inventory_units": 3096.285714,
+   "cycle_service_level": 0.873056,
+   "demand_units": 29677.0,
+   "expedite_cost": 0.0,
+   "fill_rate": 0.921151,
+   "holding_cost": 260088.0,
+   "items": 300,
+   "items_below_target_service": 141,
+   "lead_time": 7,
+   "ordering_cost": 13025.0,
+   "policy": "point|ets_ana7",
+   "shortage_cost": 23400.0,
+   "shortage_to_holding": 10.0,
+   "shortage_units": 2340.0,
+   "total_cost": 296513.0,
+   "units_cut_budget": 0.0,
+   "units_cut_storage": 0.0,
+   "variant": "all",
+   "violations_budget_reviews": 0,
+   "violations_negative_stock": 0,
+   "violations_storage_periods": 0
+  },
+  {
+   "avg_inventory_units": 4252.297619,
+   "cycle_service_level": 0.913889,
+   "demand_units": 29677.0,
+   "expedite_cost": 0.0,
+   "fill_rate": 0.959396,
+   "holding_cost": 357193.0,
+   "items": 300,
+   "items_below_target_service": 89,
+   "lead_time": 7,
+   "ordering_cost": 13325.0,
+   "policy": "quantile|ets_ana7",
+   "shortage_cost": 12050.0,
+   "shortage_to_holding": 10.0,
+   "shortage_units": 1205.0,
+   "total_cost": 382568.0,
+   "units_cut_budget": 0.0,
+   "units_cut_storage": 0.0,
+   "variant": "all",
+   "violations_budget_reviews": 0,
+   "violations_negative_stock": 0,
+   "violations_storage_periods": 0
+  },
+  {
+   "avg_inventory_units": 2531.654762,
+   "cycle_service_level": 0.775278,
+   "demand_units": 29677.0,
+   "expedite_cost": 0.0,
+   "fill_rate": 0.872359,
+   "holding_cost": 212659.0,
+   "items": 300,
+   "items_below_target_service": 234,
+   "lead_time": 7,
+   "ordering_cost": 12565.0,
+   "policy": "quantile_cycle|ets_ana7",
+   "shortage_cost": 37880.0,
+   "shortage_to_holding": 10.0,
+   "shortage_units": 3788.0,
+   "total_cost": 263104.0,
+   "units_cut_budget": 0.0,
+   "units_cut_storage": 0.0,
+   "variant": "all",
+   "violations_budget_reviews": 0,
+   "violations_negative_stock": 0,
+   "violations_storage_periods": 0
+  },
+  {
+   "avg_inventory_units": 2243.392857,
+   "cycle_service_level": 0.784444,
+   "demand_units": 29677.0,
+   "expedite_cost": 0.0,
+   "fill_rate": 0.826701,
+   "holding_cost": 188445.0,
+   "items": 300,
+   "items_below_target_service": 180,
+   "lead_time": 7,
+   "ordering_cost": 12250.0,
+   "policy": "point|lgbm_tuned",
+   "shortage_cost": 51430.0,
+   "shortage_to_holding": 10.0,
+   "shortage_units": 5143.0,
+   "total_cost": 252125.0,
+   "units_cut_budget": 0.0,
+   "units_cut_storage": 0.0,
+   "variant": "all",
+   "violations_budget_reviews": 0,
+   "violations_negative_stock": 0,
+   "violations_storage_periods": 0
+  },
+  {
+   "avg_inventory_units": 4150.190476,
+   "cycle_service_level": 0.916944,
+   "demand_units": 29677.0,
+   "expedite_cost": 0.0,
+   "fill_rate": 0.954342,
+   "holding_cost": 348616.0,
+   "items": 300,
+   "items_below_target_service": 80,
+   "lead_time": 7,
+   "ordering_cost": 13075.0,
+   "policy": "quantile|lgbm_tuned",
+   "shortage_cost": 13550.0,
+   "shortage_to_holding": 10.0,
+   "shortage_units": 1355.0,
+   "total_cost": 375241.0,
+   "units_cut_budget": 0.0,
+   "units_cut_storage": 0.0,
+   "variant": "all",
+   "violations_budget_reviews": 0,
+   "violations_negative_stock": 0,
+   "violations_storage_periods": 0
+  },
+  {
+   "avg_inventory_units": 2449.488095,
+   "cycle_service_level": 0.7825,
+   "demand_units": 29677.0,
+   "expedite_cost": 0.0,
+   "fill_rate": 0.869326,
+   "holding_cost": 205757.0,
+   "items": 300,
+   "items_below_target_service": 219,
+   "lead_time": 7,
+   "ordering_cost": 12255.0,
+   "policy": "quantile_cycle|lgbm_tuned",
+   "shortage_cost": 38780.0,
+   "shortage_to_holding": 10.0,
+   "shortage_units": 3878.0,
+   "total_cost": 256792.0,
+   "units_cut_budget": 0.0,
+   "units_cut_storage": 0.0,
+   "variant": "all",
+   "violations_budget_reviews": 0,
+   "violations_negative_stock": 0,
+   "violations_storage_periods": 0
+  }
+ ],
+ "bootstrap": "moving blocks of 3 consecutive review cycles, all items resampled jointly; loss = cost per item per review cycle",
+ "caveat": "STATED SIMULATION INPUTS: M5 records no stock, costs, lead times, pack sizes, budgets or storage; every such value here is an assumption set in the config. Observed M5 sales are censored by stockouts and are used as demand ONLY under that caveat: a policy cannot sell more than the historical sales path, and sales lost in history are invisible. All savings are simulated savings on development data.",
+ "data_lag_periods": 1,
+ "decision_origins": [
+  "2016-02-15",
+  "2016-02-22",
+  "2016-02-29",
+  "2016-03-07",
+  "2016-03-14",
+  "2016-03-21",
+  "2016-03-28",
+  "2016-04-04",
+  "2016-04-11",
+  "2016-04-18",
+  "2016-04-25",
+  "2016-05-02"
+ ],
+ "error_pool": 56,
+ "error_pool_audit": [
+  {
+   "last_error_cutoff": "2016-01-26",
+   "last_error_target": "2016-02-15",
+   "origin": "2016-02-15",
+   "pool": 56
+  },
+  {
+   "last_error_cutoff": "2016-02-02",
+   "last_error_target": "2016-02-22",
+   "origin": "2016-02-22",
+   "pool": 56
+  },
+  {
+   "last_error_cutoff": "2016-02-09",
+   "last_error_target": "2016-02-29",
+   "origin": "2016-02-29",
+   "pool": 56
+  },
+  {
+   "last_error_cutoff": "2016-02-16",
+   "last_error_target": "2016-03-07",
+   "origin": "2016-03-07",
+   "pool": 56
+  },
+  {
+   "last_error_cutoff": "2016-02-23",
+   "last_error_target": "2016-03-14",
+   "origin": "2016-03-14",
+   "pool": 56
+  },
+  {
+   "last_error_cutoff": "2016-03-01",
+   "last_error_target": "2016-03-21",
+   "origin": "2016-03-21",
+   "pool": 56
+  },
+  {
+   "last_error_cutoff": "2016-03-08",
+   "last_error_target": "2016-03-28",
+   "origin": "2016-03-28",
+   "pool": 56
+  },
+  {
+   "last_error_cutoff": "2016-03-15",
+   "last_error_target": "2016-04-04",
+   "origin": "2016-04-04",
+   "pool": 56
+  },
+  {
+   "last_error_cutoff": "2016-03-22",
+   "last_error_target": "2016-04-11",
+   "origin": "2016-04-11",
+   "pool": 56
+  },
+  {
+   "last_error_cutoff": "2016-03-29",
+   "last_error_target": "2016-04-18",
+   "origin": "2016-04-18",
+   "pool": 56
+  },
+  {
+   "last_error_cutoff": "2016-04-05",
+   "last_error_target": "2016-04-25",
+   "origin": "2016-04-25",
+   "pool": 56
+  },
+  {
+   "last_error_cutoff": "2016-04-12",
+   "last_error_target": "2016-05-02",
+   "origin": "2016-05-02",
+   "pool": 56
+  }
+ ],
+ "forecast_cutoffs": [
+  "2015-12-02",
+  "2016-05-02",
+  153
+ ],
+ "kind": "rq3_inventory",
+ "lgbm_chosen": {
+  "lags": "weekly",
+  "params": "shallow",
+  "transform": "log1p"
+ },
+ "lgbm_inner_audit": {
+  "inner_cutoffs": [
+   "2015-10-29",
+   "2015-11-05",
+   "2015-11-12"
+  ],
+  "max_ds_seen": "2015-12-02",
+  "max_validation_ds": "2015-12-02"
+ },
+ "lgbm_inner_scores": [
+  {
+   "inner_mase": 1.6985393614394653,
+   "lags": "product",
+   "params": "product",
+   "transform": "none"
+  },
+  {
+   "inner_mase": 1.732039626320942,
+   "lags": "product",
+   "params": "shallow",
+   "transform": "none"
+  },
+  {
+   "inner_mase": 1.3846275256953868,
+   "lags": "product",
+   "params": "product",
+   "transform": "log1p"
+  },
+  {
+   "inner_mase": 1.3617611759365285,
+   "lags": "product",
+   "params": "shallow",
+   "transform": "log1p"
+  },
+  {
+   "inner_mase": 1.5210131891483416,
+   "lags": "weekly",
+   "params": "product",
+   "transform": "none"
+  },
+  {
+   "inner_mase": 1.552845700283207,
+   "lags": "weekly",
+   "params": "shallow",
+   "transform": "none"
+  },
+  {
+   "inner_mase": 1.2717734894285055,
+   "lags": "weekly",
+   "params": "product",
+   "transform": "log1p"
+  },
+  {
+   "inner_mase": 1.241663714190924,
+   "lags": "weekly",
+   "params": "shallow",
+   "transform": "log1p"
+  }
+ ],
+ "max_conservation_error_units": 0.0,
+ "multiple_testing": "BH (q=0.05) is exploratory on development runs; Holm (alpha=0.05) is the confirmatory correction (PROTOCOL section 6). Both reported per family.",
+ "series": 300,
+ "series_eligible": 836,
+ "simulated_days": [
+  "2016-02-15",
+  "2016-05-08"
+ ],
+ "simulated_periods": 84,
+ "skipped_sources": {
+  "chronos2": "not run in P3a: zero-shot Chronos-2 at all 160 daily cutoffs x 300 series on CPU exceeds the package time budget; the error-pool method needs forecasts at every cutoff"
+ },
+ "stated_inputs": {
+  "base": {
+   "lead_time": 7,
+   "shortage_to_holding": 10
+  },
+  "holding_cost": 1.0,
+  "order_cost": 5.0,
+  "review_period": 7,
+  "safety_k": 1.0,
+  "sensitivity": {
+   "lead_times": [
+    3,
+    7,
+    14
+   ],
+   "shortage_to_holding": [
+    2,
+    5,
+    10,
+    20
+   ]
+  }
+ },
+ "stockout_rule": {
+  "items_flagged": 33,
+  "items_kept": 267,
+  "min_trailing_rate": 1.0,
+  "run_zero_days": 7,
+  "trailing_days": 28
+ },
+ "train_start": "2013-12-02"
+}

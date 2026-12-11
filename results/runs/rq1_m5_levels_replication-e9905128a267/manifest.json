@@ -1,0 +1,94 @@
+{
+ "config_sha256": "e9905128a2670c2b8bd57b54f35372aae8f19ce036ed2d09d4306dfc87f0d81b",
+ "config_source": "<REPO>/forecast_worker/experiments/configs/rq1_m5_levels_replication.json",
+ "dataset": {
+  "id": "m5_levels",
+  "levels": [
+   "m5_level_node"
+  ],
+  "licence": "As m5 (same files, same checksums).",
+  "note": "M5 levels 1-9 (154 nodes for the full set), summed from all 30,490 item x store series (PROTOCOL \u00a718.1). RESERVED as m5: d_1942-d_1969 (2016-05-23..2016-06-19).",
+  "series_nodes": 154,
+  "source_url": "https://github.com/Nixtla/m5-forecasts/raw/main/datasets/m5.zip",
+  "subset": {}
+ },
+ "environment": {
+  "PyYAML": "6.0.3",
+  "chronos-forecasting": "2.0.1",
+  "lightgbm": "4.7.0",
+  "mlforecast": "1.1.0",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "pyarrow": "25.0.1",
+  "python": "3.12.13",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "statsforecast": "2.1.1",
+  "torch": "2.14.1"
+ },
+ "experiment": "rq1_m5_levels_replication",
+ "gap": {
+  "measured_gap": 0,
+  "measured_lag_days": 0.0
+ },
+ "git": {
+  "commit": "a0e024e3033fe8cfc88cb4a2b3d49d6c6712e330",
+  "dirty_forecast_worker": false
+ },
+ "inputs": {
+  "<THESIS_DATA_DIR>/m5/extracted/calendar.csv": "568d0fe5f41790142379698732908e4e57432c1c6396f3f59fb880a9c2b54231",
+  "<THESIS_DATA_DIR>/m5/extracted/sales_test_evaluation.csv": "73773250dd7f7464f7a1bf3a54874dc7fc8cbb49885cd0bf1efe09bf48fd930d",
+  "<THESIS_DATA_DIR>/m5/extracted/sales_train_evaluation.csv": "c21a519596680feb86f27a9e62f6c8b583f8be60c2c195f080ae8ca2990af2b7",
+  "<THESIS_DATA_DIR>/m5/extracted/sell_prices.csv": "5c7cf045b1abbdc8d5007809c40b3682c5216075937f93e2cef01caddc4a30d9",
+  "<THESIS_DATA_DIR>/m5/raw/m5.zip": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774"
+ },
+ "origins": [
+  "2016-05-22"
+ ],
+ "outputs": {
+  "arima_orders.jsonl": "f49465783779f12c2b52aad96d2a45b565629b0a0aa97e8ef430c806f4997e15",
+  "comparisons.csv": "692adcb8256b2e601b930ba07a6eb93dc31f2f9fac79544e13fc82e1c48e0012",
+  "final_evaluation_opened.json": "5ced239646f86bd3cd4bdf2ea8998ede659f0232fcb84a3c3bd8013ec029884f",
+  "forecasts.parquet": "27a54bd4cd276cd81975f909ce33193a96b2b66c94debc19c94390de1b815148",
+  "lgbm_inner_scores.csv": "64e77d49070576b5b613684f19408a2f110fdff5e94569e0931338d2b80a719f",
+  "metrics.csv": "ce94f9a101d90fd575db1e2ab4f03972512d433f64801cf5cb0db95118ab152a",
+  "resolved_config.json": "8e75f616d27371ed88bc1f8da7e87878b347b8f4f6e69d65556e9d64cc78276f",
+  "results.json": "0ad5ebb791121ddf57ea3920304e7bbef3a8b656f365d892b51b6e02d1826884",
+  "rmsse_series_origin.csv": "407d2f3c3998739862dad40e26b235a9c002154b051a1d6bc230165bee720982",
+  "skipped.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ },
+ "peak_rss_mb": 2118.0,
+ "population": {
+  "methods": 13,
+  "points_per_method": 4312,
+  "series": 154,
+  "series_origin_dropped": 0
+ },
+ "reserved": {
+  "development_end": "2016-05-22",
+  "final_record_sha256": "6713b6e160bc910c5d48f220cccababf801ae3c0159db6ae02dea8899d97a26c",
+  "opened": true,
+  "periods": 28,
+  "start": "2016-05-23"
+ },
+ "run": {
+  "tasks": {
+   "lgbm": 36,
+   "stat": 154
+  },
+  "timing_seconds": {
+   "lgbm": 50.6,
+   "lgbm_task_seconds_max": 17.8,
+   "lgbm_task_seconds_mean": 8.72,
+   "prep": 3.1,
+   "stat": 3479.7,
+   "stat_task_seconds_max": 560.86,
+   "stat_task_seconds_mean": 172.18,
+   "total_kind": 3554.8
+  },
+  "workers": 8
+ },
+ "started_utc": "2026-11-20T20:47:34+00:00",
+ "wall_seconds": 3565.16
+}

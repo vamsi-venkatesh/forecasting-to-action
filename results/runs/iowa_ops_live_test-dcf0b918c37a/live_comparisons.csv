@@ -1,0 +1,3 @@
+a,b,loss,n,origins,series,mean_a,mean_b,mean_diff,ci_lo,ci_hi,p_boot,dm_stat,dm_p,dm_variance,lags,block,total_a,total_b,total_diff,diff_pct_of_b,ci_total_lo,ci_total_hi,dm_p_holm,holm_reject,verdict
+system=0.99,spreadsheet=3.5,cost,9790,5,1958,38.39858479,39.99247219,-1.593887393,-11.75224992,6.052238537,0.621,-0.843222102,0.4465761973,hac,1,2,375922.1451,391526.3027,-15604.15758,-3.985468529,-115054.5267,59251.41527,0.4465761973,False,not distinguishable
+system=0.99,fixed=4.5,cost,9790,5,1958,38.39858479,56.77236283,-18.37377804,-34.11802146,-0.9491227547,0,-3.56655763,0.02344788102,hac,1,2,375922.1451,555801.4321,-179879.287,-32.36394809,-334015.43,-9291.911769,0.04689576204,True,system=0.99 better

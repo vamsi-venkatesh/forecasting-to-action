@@ -139,4 +139,3 @@ if __name__ == "__main__":
     a = ap.parse_args()
     m = build(Path(a.out), a.seed)
     print(json.dumps({k: m[k] for k in ("fixture", "series", "weeks")} | {"files": {k: v["rows"] for k, v in m["files"].items()}}))
-

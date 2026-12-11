@@ -15,7 +15,7 @@ import pandas as pd
 class Calendar:
     name: str                  # "weekly" | "daily"
     freq: str                  # pandas / Nixtla frequency
-    step: pd.Timedelta         # one period
+    step: pd.Timedelta | pd.DateOffset  # calendar offset for variable-length months
     season: int                # seasonal period of the seasonal-naive baseline
     min_seasonal: int          # periods of history needed before the seasonal baseline runs (two full seasons)
     lags: tuple[int, ...]      # LightGBM lags
@@ -30,13 +30,20 @@ class Calendar:
     def seasonal_model(self) -> str:
         return f"seasonal_naive_{self.season}"
 
-    def periods(self, n: int) -> pd.Timedelta:
+    def periods(self, n: int):
         return self.step * n
+
+    def distance(self, start, end) -> int:
+        start, end = pd.Timestamp(start), pd.Timestamp(end)
+        if self.name == "monthly":
+            return (end.year - start.year) * 12 + end.month - start.month
+        return int((end - start) / self.step)
 
 
 WEEKLY = Calendar("weekly", "W-MON", pd.Timedelta(weeks=1), 52, 104, (1, 2, 3, 4), 52, 4, ("week",), 30, 8, "week")
 DAILY = Calendar("daily", "D", pd.Timedelta(days=1), 7, 14, (1, 2, 3, 7, 14), None, 7, ("dayofweek",), 60, 14, "day")
-CALENDARS = {c.name: c for c in (WEEKLY, DAILY)}
+MONTHLY = Calendar("monthly", "MS", pd.offsets.MonthBegin(), 12, 24, (1, 2, 3, 6, 12), 24, 3, ("month",), 48, 18, "month")
+CALENDARS = {c.name: c for c in (WEEKLY, DAILY, MONTHLY)}
 
 
 def of(params: dict) -> Calendar:
@@ -51,7 +58,9 @@ def horizon(params: dict, cal: Calendar) -> tuple[int, int, int, int]:
     p = params or {}
     def get(generic: str, weekly: str, default: int) -> int:
         return int(p.get(generic, p.get(weekly, default) if cal.name == "weekly" else default))
-    d = {"weekly": (4, 1, 8, 12), "daily": (7, 1, 28, 12)}[cal.name]
-    return (get("horizon", "horizon_weeks", d[0]), get("gap", "gap_weeks", d[1]),
-            get("holdout", "holdout_weeks", d[2]), int(p.get("origins", d[3])))
-
+    d = {"weekly": (4, 1, 8, 12), "daily": (7, 1, 28, 12), "monthly": (12, 1, 24, 12)}[cal.name]
+    values = (get("horizon", "horizon_weeks", d[0]), get("gap", "gap_weeks", d[1]),
+              get("holdout", "holdout_weeks", d[2]), int(p.get("origins", d[3])))
+    if not 1 <= values[0] <= 52 or not 0 <= values[1] <= 365 or values[2] < values[0] or values[3] < 1:
+        raise SystemExit("horizon must be 1–52, gap 0–365, holdout at least one horizon, origins at least 1")
+    return values

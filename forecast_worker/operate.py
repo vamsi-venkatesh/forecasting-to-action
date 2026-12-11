@@ -25,10 +25,11 @@ from .calendar import horizon, of
 from .evaluate import INTERVAL_METHOD, INTERVALS, _forecast_at
 from .planning import Receipt, Rule, plan
 
-MODELS = {"naive", "seasonal_naive_52", "seasonal_naive_7", "ets", "lgbm_lags"}
+MODELS = {"naive", "seasonal_naive_52", "seasonal_naive_7", "seasonal_naive_12", "ets", "theta", "arima", "ces", "combo", "mstl", "chronos", "lgbm_lags", "driver_direct"}
 
 
 def issue(data: Path, out: Path, params: dict) -> dict:
+    from . import calibration, driver_model
     model = params.get("model")
     if model not in MODELS:
         raise SystemExit("issue needs the approved model (a promotion) - none was given")
@@ -46,11 +47,34 @@ def issue(data: Path, out: Path, params: dict) -> dict:
     # every week after the last known one: the data-lag weeks (horizon 0) are not scored as forecasts, but
     # planning needs them, because their sales consume stock before the first scored week
     targets = [origin + cal.periods(k) for k in range(1, gap + h + 1)]
-    lag = int((origin - last_known.min()) / cal.step)
-    fc, skipped = _forecast_at(panel, origin, h + gap + lag, 0, {model}, cal,
-                               params.get("interval_method") or INTERVAL_METHOD)
+    lag = cal.distance(last_known.min(), origin)
+    contract=json.loads((data/'driver_model.json').read_text()) if (data/'driver_model.json').exists() else None
+    base=contract['base_model'] if model=='driver_direct' and contract else model
+    if model=='driver_direct' and (not contract or not contract['validation']['eligible']):raise SystemExit('driver model has no approved passing holdout contract')
+    # P5a: the LightGBM setting the evaluation chose (absent in runs before P5a: the fixed LGBM_PARAMS, as then)
+    lgbm = json.loads((data/'lgbm_settings.json').read_text()).get('settings') if (data/'lgbm_settings.json').exists() else None
+    fc, skipped = _forecast_at(panel, origin, h + gap + lag, 0, {base}, cal,
+                               params.get("interval_method") or INTERVAL_METHOD, available_by=issued_at, lgbm=lgbm)
     fc = fc[fc["ds"].isin(targets)].copy()
     fc["horizon"] = fc["ds"].map({t: max(0, i + 1 - gap) for i, t in enumerate(targets)})
+    driver_use=[]
+    if model=='driver_direct':
+        indicators=pd.read_csv(data/'indicators.csv') if (data/'indicators.csv').exists() else pd.DataFrame()
+        fc,driver_use=driver_model.augment(fc,panel,indicators,cal,gap,available_by=issued_at,allowed=contract['indicator_ids'])
+        if not driver_use:raise SystemExit('no approved published driver features are available; review the source and model before issuing')
+    uncertainty=None;range_files=[]
+    if (data/'uncertainty_frozen.json').exists():
+        frozen=json.loads((data/'uncertainty_frozen.json').read_text());uncertainty=json.loads((data/'uncertainty_report.json').read_text())
+        digest=frozen.pop('sha256');actual=hashlib.sha256(json.dumps(frozen,sort_keys=True).encode()).hexdigest();frozen['sha256']=digest
+        if actual!=digest or uncertainty['frozen_sha256']!=digest or any(frozen[k]!=v for k,v in [('model',model),('frequency',cal.name),('horizon',h),('gap',gap)]):raise SystemExit('uncertainty contract differs from the approved model, calendar or horizon')
+        if any(params.get(k)!=v for k,v in frozen.get('context',{}).items()):raise SystemExit('uncertainty target, unit, currency or specification changed; evaluate and approve again')
+        if calibration.needs_sigma(frozen.get('policy',{}).get('version',4),frozen.get('policy')):fc=calibration.attach_sigma(fc,panel,cal,0,available_by=issued_at)
+        # policy v9 (item 12): the ranges use the radii refitted at evaluation end on the latest published errors
+        ranges=calibration.issue_contract_v9(frozen,uncertainty['issue_calibration']) if uncertainty.get('issue_calibration') else frozen
+        fc=calibration.apply_leaf(fc,ranges)
+        calibration.issue_ranges(fc,ranges,uncertainty,data).to_csv(out/'issued_ranges.csv',index=False,float_format='%.6f')
+        (out/'issue_uncertainty.json').write_text(json.dumps(uncertainty,indent=1)+'\n')
+        range_files=['issued_ranges.csv','issue_uncertainty.json']
     inputs = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(data.glob("*.csv"))}
     fc = fc.sort_values(["unique_id", "ds"])
     rows = [{"issued_at": issued_at, "model": model, "origin_week": str(origin.date()), "series_id": r["unique_id"],
@@ -62,15 +86,16 @@ def issue(data: Path, out: Path, params: dict) -> dict:
         w.writerows(rows)
     manifest = {"issued_at": issued_at, "replay": bool(params.get("replay")), "model": model, "origin_week": str(origin.date()), "horizon_weeks": h,
                 "frequency": cal.name,
-                "intervals": INTERVALS["lgbm_lags"] if model == "lgbm_lags" else INTERVALS["baselines"],
+                "intervals": uncertainty or (INTERVALS["lgbm_lags"] if model == "lgbm_lags" else INTERVALS["baselines"]),
+                'driver_model':contract,'driver_use':driver_use,
                 "rule": "each series fit on its own rows whose available_at <= issued_at; common target weeks",
                 "last_known_week": {k: str(v.date()) for k, v in last_known.items()},
                 "gap_weeks": gap, "inputs": inputs, "series": sorted({r["series_id"] for r in rows}), "skipped": skipped,
                 "forecast_sha256": hashlib.sha256((out / "issued_forecast.csv").read_bytes()).hexdigest(), **info}
     (out / "issue_manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
-    return {"outputs": ["issued_forecast.csv", "issue_manifest.json"],
+    return {"outputs": ["issued_forecast.csv", "issue_manifest.json"]+range_files,
             "summary": {"model": model, "issued_at": issued_at, "replay": bool(params.get("replay")), "origin_week": manifest["origin_week"],
-                        "series": len(manifest["series"]), "forecast_sha256": manifest["forecast_sha256"]}}
+                        "series": len(manifest["series"]), "frequency": cal.name, "horizon": h, "gap": gap, "forecast_sha256": manifest["forecast_sha256"]}}
 
 
 def _csv(path: Path) -> list[dict]:
@@ -201,4 +226,3 @@ def run_scenario(data: Path, out: Path, params: dict) -> dict:
     shutil.rmtree(stage, ignore_errors=True)
     return {"outputs": ["plan.json", "scenario_diff.json"],
             "summary": {**res["summary"], "changed_series": len(rows), "moved": [m["receipt_id"] for m in moved]}}
-
